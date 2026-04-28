@@ -51,7 +51,7 @@ function MiniNiftyChart() {
 
   return (
     <div 
-      className="relative w-full bg-[#f8fafc] py-2 rounded-[2px] border border-[#f1f5f9] overflow-hidden group cursor-crosshair" 
+      className="relative w-full bg-[#f8fafc] py-2 rounded-[2px] border border-[#f1f5f9] group cursor-crosshair" 
       style={{ height: 178 }}
       onMouseMove={handleMouseMove}
       onMouseLeave={() => setHoverData(null)}
@@ -68,42 +68,107 @@ function MiniNiftyChart() {
           <span key={v} className="leading-none">{v}</span>
         ))}
       </div>
-      {/* Chart SVG */}
+      {/* Chart area with padding */}
       <div className="absolute inset-0 pl-8 pt-3 pb-6 pr-1">
-        <svg className="w-full h-full" viewBox="0 0 325.255 125.994" preserveAspectRatio="none" fill="none">
-          <defs>
-            <linearGradient id={gradId} x1="325.341" x2="325.341" y1="121.513" y2="3.84375" gradientUnits="userSpaceOnUse">
-              <stop stopColor="#BBFFD4" />
-              <stop offset="0.95196" stopColor="#D0DFFF" />
-            </linearGradient>
-          </defs>
-          {/* Filled area */}
-          <path d={svgPaths.p1345a500} fill={`url(#${gradId})`} />
-          {/* Line */}
-          <path d={svgPaths.p170dde80} stroke="#22C55E" strokeWidth="1.3" />
-          {/* Data-point circles matching Figma */}
-          {([
-            [4.467, 121.526],
-            [84.276, 101.081],
-            [164.734, 70.609],
-            [245.191, 37.17],
-            [319.044, 4.467],
-          ] as [number, number][]).map(([cx, cy], i) => (
-            <g key={i}>
-              <circle cx={cx} cy={cy} r="2.233" fill="#22C55E" />
-              <circle cx={cx} cy={cy} r="4.143" stroke="#D7F5E2" strokeWidth="0.649" fill="none" />
-            </g>
-          ))}
-        </svg>
+        <div className="relative w-full h-full">
+          <svg className="w-full h-full" viewBox="0 0 325.255 125.994" preserveAspectRatio="none" fill="none" style={{ overflow: "visible" }}>
+            <defs>
+              <linearGradient id={gradId} x1="325.341" x2="325.341" y1="121.513" y2="3.84375" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#BBFFD4" />
+                <stop offset="0.95196" stopColor="#D0DFFF" />
+              </linearGradient>
+            </defs>
+            {/* Filled area */}
+            <path d={svgPaths.p1345a500} fill={`url(#${gradId})`} className="animate-fade-area" />
+            {/* Line */}
+            <path d={svgPaths.p170dde80} stroke="#22C55E" strokeWidth="1.3" className="animate-draw" />
+          </svg>
+
+          {/* Milestone Dots - HTML DIVs to prevent oval stretching */}
+          <div className="absolute inset-0 pointer-events-none">
+            {([
+              [4.467, 121.526],
+              [84.276, 101.081],
+              [164.734, 70.609],
+              [245.191, 37.17],
+              [319.044, 4.467],
+            ] as [number, number][]).map(([cx, cy], i) => (
+              <div 
+                key={i} 
+                className="absolute flex items-center justify-center animate-pop"
+                style={{ 
+                  left: `${(cx / 325.255) * 100}%`, 
+                  top: `${(cy / 125.994) * 100}%`,
+                  transform: "translate(-50%, -50%)",
+                  animationDelay: `${0.8 + i * 0.2}s`
+                }}
+              >
+                <div className="absolute w-[18px] h-[18px] rounded-full bg-[#22C55E]/15" />
+                <div className="w-[8px] h-[8px] rounded-full bg-[#22C55E] border-2 border-white shadow-sm" />
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
 
       {/* Hover Indicator Line and Tooltip */}
       {hoverData && (
         <>
+          {/* Vertical Line (To Bottom Side) */}
           <div 
-            className="absolute top-0 bottom-0 border-l border-dashed border-[#105CAB] pointer-events-none" 
-            style={{ left: hoverData.x, zIndex: 20 }}
+            className="absolute border-l border-dashed border-[#105CAB] pointer-events-none" 
+            style={{ 
+              left: hoverData.x, 
+              top: hoverData.y, 
+              bottom: 0,
+              zIndex: 20 
+            }}
           />
+          {/* Horizontal Line (To Left Side) */}
+          <div 
+            className="absolute border-t border-dashed border-[#105CAB] pointer-events-none" 
+            style={{ 
+              left: 0, 
+              width: hoverData.x, 
+              top: hoverData.y,
+              zIndex: 20 
+            }}
+          />
+          {/* Y-Axis Value Badge (Left) */}
+          <div 
+            className="absolute left-[-35px] bg-[#105CAB] text-white text-[8px] px-1 py-0.5 rounded font-bold shadow-md z-30 pointer-events-none"
+            style={{ top: hoverData.y - 6 }}
+          >
+            {hoverData.value}
+          </div>
+          {/* X-Axis Value Badge (Bottom) */}
+          {(() => {
+            const totalMinutes = 375;
+            const currentMinutes = (hoverData.x / (325 * (178/125))) * totalMinutes; // Rough scaling check
+            const h = Math.floor(9 + (currentMinutes + 15) / 60);
+            const m = Math.floor((currentMinutes + 15) % 60);
+            const timeStr = `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}`;
+            return (
+              <div 
+                className="absolute bottom-[-18px] bg-[#105CAB] text-white text-[8px] px-1 py-0.5 rounded font-bold shadow-md z-30 pointer-events-none"
+                style={{ left: hoverData.x - 15 }}
+              >
+                {timeStr}
+              </div>
+            );
+          })()}
+
+          <div 
+            className="absolute w-3 h-3 rounded-full bg-[#105CAB] border border-white shadow-md pointer-events-none flex items-center justify-center"
+            style={{ 
+              left: hoverData.x - 6, 
+              top: hoverData.y - 6,
+              zIndex: 40 
+            }}
+          >
+            <div className="w-1 h-1 rounded-full bg-white opacity-40" />
+          </div>
+
           <div 
             className="absolute bg-[#1e293b] text-white px-2 py-1 rounded text-[10px] font-bold pointer-events-none shadow-lg whitespace-nowrap"
             style={{ 
@@ -112,7 +177,7 @@ function MiniNiftyChart() {
               zIndex: 30
             }}
           >
-            {hoverData.value}
+            NIFTY: {hoverData.value}
           </div>
         </>
       )}
@@ -181,29 +246,32 @@ function MainNiftyChart() {
             <path 
               d={svgPaths.p2716bd00} 
               fill={`url(#${gradId})`} 
+              className="animate-fade-area"
             />
             {/* Main Trend Line */}
             <path 
               d={svgPaths.p31f45400} 
               stroke="#22C55E" 
-              strokeWidth="2.2" 
+              strokeWidth="2.5" 
               strokeLinecap="round" 
-              strokeLinejoin="round"
+              strokeLinejoin="round" 
+              className="animate-draw"
             />
           </svg>
 
-          {/* Milestone Data Points - Placed in same relative container as SVG */}
+          {/* Milestone Dots - High Fidelity circles */}
           <div className="absolute inset-0 pointer-events-none">
             {[
               [0.34, 181.2], [65.6, 147.2], [104.2, 142.7], [186.7, 98.5], [267.3, 80.4], [310.8, 53.2], [490.1, 4.8]
             ].map(([cx, cy], i) => (
               <div 
                 key={i} 
-                className="absolute flex items-center justify-center"
+                className="absolute flex items-center justify-center animate-pop"
                 style={{ 
                   left: `${(cx / 491) * 100}%`, 
                   top: `${(cy / 182) * 100}%`,
-                  transform: "translate(-50%, -50%)"
+                  transform: "translate(-50%, -50%)",
+                  animationDelay: `${0.8 + i * 0.15}s`
                 }}
               >
                 <div className="absolute w-[18px] h-[18px] rounded-full bg-[#22C55E]/15" />

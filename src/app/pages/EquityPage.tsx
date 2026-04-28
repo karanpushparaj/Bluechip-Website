@@ -110,8 +110,8 @@ function PremiumMarketChart({ label, positive }: { label: string; positive: bool
                 <stop offset="100%" stopColor="#BBFFD4" stopOpacity="0.6" />
               </linearGradient>
             </defs>
-            <path d={svgPaths.p2716bd00} fill={`url(#${gradId})`} />
-            <path d={svgPaths.p31f45400} stroke="#22C55E" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+            <path d={svgPaths.p2716bd00} fill={`url(#${gradId})`} className="animate-fade-area" />
+            <path d={svgPaths.p31f45400} stroke="#22C55E" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="animate-draw" />
           </svg>
 
           {/* Milestone Dots */}
@@ -121,11 +121,12 @@ function PremiumMarketChart({ label, positive }: { label: string; positive: bool
             ].map(([cx, cy], i) => (
               <div 
                 key={i} 
-                className="absolute flex items-center justify-center"
+                className="absolute flex items-center justify-center animate-pop"
                 style={{ 
                   left: `${(cx / 491) * 100}%`, 
                   top: `${(cy / 182) * 100}%`,
-                  transform: "translate(-50%, -50%)"
+                  transform: "translate(-50%, -50%)",
+                  animationDelay: `${0.8 + i * 0.15}s`
                 }}
               >
                 <div className="absolute w-[18px] h-[18px] rounded-full bg-[#22C55E]/15" />

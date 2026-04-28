@@ -1,3 +1,47 @@
 @import './fonts.css';
 @import './tailwind.css';
+
+@keyframes drawPath {
+  from { stroke-dashoffset: 1500; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes fadeInArea {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0); }
+  70% { transform: translate(-50%, -50%) scale(1.1); }
+  100% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+@keyframes popInSVG {
+  0% { opacity: 0; transform: scale(0); }
+  70% { transform: scale(1.1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.animate-draw {
+  stroke-dasharray: 1500;
+  stroke-dashoffset: 1500;
+  animation: drawPath 2.5s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.animate-fade-area {
+  animation: fadeInArea 2s ease-out forwards;
+}
+
+.animate-pop {
+  opacity: 0;
+  animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-pop-svg {
+  opacity: 0;
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: popInSVG 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
 @import './theme.css';
