@@ -1,0 +1,2930 @@
+import svgPaths from "./svg-whdhh1ibxa";
+import imgBluechipLogo12 from "./5bb936a66bc42067f91fc1840bd6756920bbe0d8.png";
+
+function Frame() {
+  return (
+    <div className="content-stretch flex font-['Plus_Jakarta_Sans:Medium',sans-serif] gap-[24px] items-start justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[16px] text-center">
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[49px]">
+        <p className="leading-[24px]">Home</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[92px]">
+        <p className="leading-[24px]">Mutual fund</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[92px]">
+        <p className="leading-[24px]">{`FD & Bonds`}</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[49px]">
+        <p className="leading-[24px]">Equity</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[145px]">
+        <p className="leading-[24px]">Knowledge Center</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[92px]">
+        <p className="leading-[24px]">My Account</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[117px]">
+        <p className="leading-[24px]">Branch Locator</p>
+      </div>
+    </div>
+  );
+}
+
+function Container() {
+  return (
+    <div className="-translate-x-1/2 -translate-y-1/2 absolute content-stretch flex h-[80px] items-center justify-between left-[calc(50%-7px)] top-1/2 w-[1108px]" data-name="Container">
+      <div className="h-[40px] relative shrink-0 w-[133px]" data-name="bluechip-logo (1) 2">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[110.09%] left-[-1.89%] max-w-none top-[-5.05%] w-[106.95%]" src={imgBluechipLogo12} />
+        </div>
+      </div>
+      <Frame />
+      <div className="absolute bg-[#0f172a] h-[2px] left-[402px] rounded-[8px] top-[53px] w-[90px]" />
+    </div>
+  );
+}
+
+function Frame1() {
+  return (
+    <div className="absolute bg-white h-[80px] left-0 overflow-clip top-[32px] w-[1280px]">
+      <Container />
+    </div>
+  );
+}
+
+function Container3() {
+  return (
+    <div className="relative shrink-0 size-[12px]" data-name="Container">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 12 12">
+        <g id="Container">
+          <path d={svgPaths.p2a4a7600} fill="var(--fill-0, white)" id="Icon" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container4() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-white w-[134.44px]">
+        <p className="leading-[16px]">Helpline: 1800-222-123</p>
+      </div>
+    </div>
+  );
+}
+
+function Container2() {
+  return (
+    <div className="content-stretch flex gap-[4px] items-center relative self-stretch shrink-0" data-name="Container">
+      <Container3 />
+      <Container4 />
+    </div>
+  );
+}
+
+function Container6() {
+  return (
+    <div className="h-[10.667px] relative shrink-0 w-[13.333px]" data-name="Container">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 13.3333 10.6667">
+        <g id="Container">
+          <path d={svgPaths.p1ddd3340} fill="var(--fill-0, white)" id="Icon" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container7() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-white w-[172.63px]">
+        <p className="leading-[16px]">helpdesk@bluechipindia.co.in</p>
+      </div>
+    </div>
+  );
+}
+
+function Container5() {
+  return (
+    <div className="content-stretch flex gap-[4px] items-center relative self-stretch shrink-0" data-name="Container">
+      <Container6 />
+      <Container7 />
+    </div>
+  );
+}
+
+function Container1() {
+  return (
+    <div className="content-stretch flex gap-[24px] h-[16px] items-start relative shrink-0" data-name="Container">
+      <Container2 />
+      <Container5 />
+    </div>
+  );
+}
+
+function Link() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Link">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-white w-[45.23px]">
+        <p className="leading-[16px]">Careers</p>
+      </div>
+    </div>
+  );
+}
+
+function Link1() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Link">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-white w-[63.78px]">
+        <p className="leading-[16px]">Contact Us</p>
+      </div>
+    </div>
+  );
+}
+
+function Container8() {
+  return (
+    <div className="content-stretch flex gap-[16px] h-[16px] items-start relative shrink-0" data-name="Container">
+      <Link />
+      <Link1 />
+    </div>
+  );
+}
+
+function TopUtilityBar() {
+  return (
+    <div className="absolute content-stretch flex items-center justify-between left-0 px-[80px] py-[8px] right-0 top-0" style={{ backgroundImage: "linear-gradient(177.35deg, rgb(16, 92, 171) 0%, rgb(30, 27, 75) 100%)" }} data-name="Top Utility Bar">
+      <Container1 />
+      <Container8 />
+    </div>
+  );
+}
+
+function Frame2() {
+  return (
+    <div className="absolute h-[9.167px] left-[935px] top-[682px] w-[55px]">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 55 9.16667">
+        <g id="Frame 5" opacity="0.75">
+          <circle cx="4.58333" cy="4.58333" fill="var(--fill-0, white)" id="Ellipse 4" r="4.58333" />
+          <circle cx="16.0417" cy="4.58333" fill="var(--fill-0, white)" id="Ellipse 5" r="4.58333" />
+          <circle cx="27.5" cy="4.58333" fill="var(--fill-0, white)" id="Ellipse 6" r="4.58333" />
+          <circle cx="38.9583" cy="4.58333" fill="var(--fill-0, white)" id="Ellipse 7" r="4.58333" />
+          <circle cx="50.4167" cy="4.58333" fill="var(--fill-0, white)" id="Ellipse 8" r="4.58333" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Heading() {
+  return (
+    <div className="absolute content-stretch flex flex-col items-start left-0 right-0 top-[48px]" data-name="Heading 1">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[40px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[36px] w-[533.91px]">
+        <p className="leading-[40px]">Mutual Fund Return Calculator</p>
+      </div>
+    </div>
+  );
+}
+
+function Container10() {
+  return (
+    <div className="absolute content-stretch flex flex-col items-start left-0 max-w-[672px] right-[544px] top-[96px]" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[56px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[18px] w-[561.48px]">
+        <p className="leading-[28px] mb-0">Simulate your potential returns with precision using historical fund</p>
+        <p className="leading-[28px]">performance data.</p>
+      </div>
+    </div>
+  );
+}
+
+function Link2() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-[97px]" data-name="Link">
+      <div className="flex flex-col font-['Public_Sans:Bold',sans-serif] font-bold h-[16px] justify-center leading-[0] relative shrink-0 text-[#94a3b8] text-[12px] tracking-[0.6px] uppercase w-full">
+        <p className="leading-[16px]">Mutual Fund</p>
+      </div>
+    </div>
+  );
+}
+
+function Container12() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Public_Sans:Bold',sans-serif] font-bold h-[16px] justify-center leading-[0] relative shrink-0 text-[#0f172a] text-[12px] tracking-[0.6px] uppercase w-[168.97px]">
+        <p className="leading-[16px]">Return calculator</p>
+      </div>
+    </div>
+  );
+}
+
+function Container11() {
+  return (
+    <div className="absolute content-stretch flex gap-[8px] items-center left-0 right-0 top-[24px]" data-name="Container">
+      <Link2 />
+      <div className="h-[8px] relative shrink-0 w-[4px]" data-name="Vector">
+        <div className="absolute inset-[-7.07%_-28.28%_-7.07%_-14.14%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 5.69706 9.13137">
+            <path d={svgPaths.p2ef38080} id="Vector" stroke="var(--stroke-0, black)" strokeWidth="1.6" />
+          </svg>
+        </div>
+      </div>
+      <Container12 />
+    </div>
+  );
+}
+
+function Container9() {
+  return (
+    <div className="absolute h-[152px] left-[80px] top-[154px] w-[1200px]" data-name="Container">
+      <Heading />
+      <Container10 />
+      <Container11 />
+    </div>
+  );
+}
+
+function Button() {
+  return (
+    <div className="relative shrink-0" data-name="Button">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-center justify-center px-[16px] py-[10px] relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#2563eb] text-[14px] text-center w-[130px]">
+          <p className="leading-[20px]">View details report</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Button1() {
+  return (
+    <div className="bg-[#105cab] relative rounded-tl-[8px] rounded-tr-[8px] shrink-0" data-name="Button">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-center justify-center px-[24px] py-[10px] relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-center text-white w-[124.73px]">
+          <p className="leading-[20px]">View graph</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function HorizontalBorder() {
+  return (
+    <div className="relative shrink-0 w-full" data-name="HorizontalBorder">
+      <div aria-hidden="true" className="absolute border-[#f1f5f9] border-b border-solid inset-0 pointer-events-none" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[24px] items-center pb-px pt-[24px] px-[32px] relative size-full">
+          <Button />
+          <Button1 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Heading1() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-[300px]" data-name="Heading 2">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[26px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[18.914px] w-[300px]">
+        <p className="leading-[26.48px]">Investment Growth Chart</p>
+      </div>
+    </div>
+  );
+}
+
+function Container16() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[18.914px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[13.24px] w-[70.277px]">
+        <p className="leading-[18.914px]">Fund Value</p>
+      </div>
+    </div>
+  );
+}
+
+function Container15() {
+  return (
+    <div className="content-stretch flex gap-[7.566px] items-center relative shrink-0" data-name="Container">
+      <div className="bg-[#22c55e] rounded-[9456.291px] shrink-0 size-[11.349px]" data-name="Background" />
+      <Container16 />
+    </div>
+  );
+}
+
+function Container18() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[19px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[13.24px] w-[110px]">
+        <p className="leading-[18.914px]">Invested Amount</p>
+      </div>
+    </div>
+  );
+}
+
+function Container17() {
+  return (
+    <div className="content-stretch flex gap-[7.566px] items-center relative shrink-0" data-name="Container">
+      <div className="bg-[#2563eb] rounded-[9456.291px] shrink-0 size-[11.349px]" data-name="Background" />
+      <Container18 />
+    </div>
+  );
+}
+
+function Container14() {
+  return (
+    <div className="content-stretch flex gap-[15.141px] items-center relative shrink-0" data-name="Container">
+      <Container15 />
+      <Container17 />
+    </div>
+  );
+}
+
+function Container13() {
+  return (
+    <div className="relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex items-center justify-between px-[30.263px] py-[22.697px] relative size-full">
+          <Heading1 />
+          <Container14 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container19() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[33px]">
+        <p className="leading-[14.186px]">₹15L</p>
+      </div>
+    </div>
+  );
+}
+
+function Container20() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[15px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[27px]">
+        <p className="leading-[14.186px]">₹12L</p>
+      </div>
+    </div>
+  );
+}
+
+function Container21() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[27px]">
+        <p className="leading-[14.186px]">₹9L</p>
+      </div>
+    </div>
+  );
+}
+
+function Container22() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[22px]">
+        <p className="leading-[14.186px]">₹6L</p>
+      </div>
+    </div>
+  );
+}
+
+function Container23() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[23px]">
+        <p className="leading-[14.186px]">₹3L</p>
+      </div>
+    </div>
+  );
+}
+
+function Container24() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-full">
+        <p className="leading-[14.186px]">0</p>
+      </div>
+    </div>
+  );
+}
+
+function Margin() {
+  return (
+    <div className="content-stretch flex flex-col items-start pb-[22.697px] relative shrink-0 w-full" data-name="Margin">
+      <Container24 />
+    </div>
+  );
+}
+
+function YAxisLabels() {
+  return (
+    <div className="absolute bottom-0 content-stretch flex flex-col items-start justify-between left-0 pb-[0.057px] pr-[15.132px] top-[15.13px] w-[48.132px]" data-name="Y-Axis Labels">
+      <Container19 />
+      <Container20 />
+      <Container21 />
+      <Container22 />
+      <Container23 />
+      <Margin />
+    </div>
+  );
+}
+
+function GridLines() {
+  return (
+    <div className="absolute content-stretch flex flex-col inset-0 items-start justify-between pb-[22.697px]" data-name="Grid Lines">
+      <div className="h-[0.946px] relative shrink-0 w-full" data-name="Horizontal Divider">
+        <div aria-hidden="true" className="absolute border-[#f1f5f9] border-solid border-t-[0.946px] inset-0 pointer-events-none" />
+      </div>
+      <div className="h-[0.946px] relative shrink-0 w-full" data-name="Horizontal Divider">
+        <div aria-hidden="true" className="absolute border-[#f1f5f9] border-solid border-t-[0.946px] inset-0 pointer-events-none" />
+      </div>
+      <div className="h-[0.946px] relative shrink-0 w-full" data-name="Horizontal Divider">
+        <div aria-hidden="true" className="absolute border-[#f1f5f9] border-solid border-t-[0.946px] inset-0 pointer-events-none" />
+      </div>
+      <div className="h-[0.946px] relative shrink-0 w-full" data-name="Horizontal Divider">
+        <div aria-hidden="true" className="absolute border-[#f1f5f9] border-solid border-t-[0.946px] inset-0 pointer-events-none" />
+      </div>
+      <div className="h-[0.946px] relative shrink-0 w-full" data-name="Horizontal Divider">
+        <div aria-hidden="true" className="absolute border-[#f1f5f9] border-solid border-t-[0.946px] inset-0 pointer-events-none" />
+      </div>
+      <div className="h-[0.946px] relative shrink-0 w-full" data-name="Horizontal Divider">
+        <div aria-hidden="true" className="absolute border-[#e2e8f0] border-solid border-t-[0.946px] inset-0 pointer-events-none" />
+      </div>
+    </div>
+  );
+}
+
+function Group() {
+  return (
+    <div className="absolute h-[292.198px] left-[-0.09px] top-[1.89px] w-[1037px]">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1037.4 292.198">
+        <g id="Group 12">
+          <path d={svgPaths.p2deac1b0} fill="url(#paint0_linear_2_5059)" id="Vector 2" />
+          <g id="Group 10">
+            <path d={svgPaths.pb1dd000} id="Vector 1" stroke="var(--stroke-0, #22C55E)" strokeWidth="2.99539" />
+            <g id="Group 5">
+              <circle cx="10" cy="282.198" fill="var(--fill-0, #22C55E)" id="Ellipse 13" r="5" />
+              <circle cx="10" cy="282.198" id="Ellipse 14" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+            <g id="Group 6">
+              <circle cx="264.651" cy="234.007" fill="var(--fill-0, #22C55E)" id="Ellipse 13_2" r="5" />
+              <circle cx="264.652" cy="234.007" id="Ellipse 14_2" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+            <g id="Group 7">
+              <circle cx="521.373" cy="162.671" fill="var(--fill-0, #22C55E)" id="Ellipse 13_3" r="5" />
+              <circle cx="521.373" cy="162.671" id="Ellipse 14_3" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+            <g id="Group 8">
+              <circle cx="778.096" cy="85.4853" fill="var(--fill-0, #22C55E)" id="Ellipse 13_4" r="5" />
+              <circle cx="778.096" cy="85.4854" id="Ellipse 14_4" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+            <g id="Group 9">
+              <circle cx="1013.74" cy="9.99995" fill="var(--fill-0, #22C55E)" id="Ellipse 13_5" r="5" />
+              <circle cx="1013.74" cy="10" id="Ellipse 14_5" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+          </g>
+        </g>
+        <defs>
+          <linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_2_5059" x1="1038.09" x2="1038.09" y1="280.477" y2="8.87109">
+            <stop stopColor="white" />
+            <stop offset="0.99927" stopColor="#BBFFD4" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+  );
+}
+
+function Group1() {
+  return (
+    <div className="absolute h-[292.198px] left-[-0.09px] top-[60.89px] w-[1037px]">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1037.4 292.198">
+        <g id="Group 13">
+          <path d={svgPaths.p1656ce00} fill="url(#paint0_linear_2_5082)" id="Vector 2" />
+          <g id="Group 10">
+            <path d={svgPaths.pb1dd000} id="Vector 1" stroke="var(--stroke-0, #2563EB)" strokeWidth="2.99539" />
+            <g id="Group 5">
+              <circle cx="10" cy="282.198" fill="var(--fill-0, #2563EB)" id="Ellipse 13" r="5" />
+              <circle cx="10" cy="282.198" id="Ellipse 14" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+            <g id="Group 6">
+              <circle cx="264.651" cy="234.007" fill="var(--fill-0, #2563EB)" id="Ellipse 13_2" r="5" />
+              <circle cx="264.652" cy="234.007" id="Ellipse 14_2" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+            <g id="Group 7">
+              <circle cx="521.373" cy="162.671" fill="var(--fill-0, #2563EB)" id="Ellipse 13_3" r="5" />
+              <circle cx="521.373" cy="162.671" id="Ellipse 14_3" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+            <g id="Group 8">
+              <circle cx="778.096" cy="85.4853" fill="var(--fill-0, #2563EB)" id="Ellipse 13_4" r="5" />
+              <circle cx="778.096" cy="85.4854" id="Ellipse 14_4" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+            <g id="Group 9">
+              <circle cx="1013.74" cy="9.99995" fill="var(--fill-0, #2563EB)" id="Ellipse 13_5" r="5" />
+              <circle cx="1013.74" cy="10" id="Ellipse 14_5" r="9.25115" stroke="var(--stroke-0, #D7F5E2)" strokeWidth="1.49769" />
+            </g>
+          </g>
+        </g>
+        <defs>
+          <linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_2_5082" x1="1038.09" x2="1038.09" y1="280.477" y2="8.87109">
+            <stop stopColor="white" />
+            <stop offset="0.99927" stopColor="#D0DFFF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+  );
+}
+
+function Svg() {
+  return (
+    <div className="absolute h-[355.592px] left-0 overflow-clip top-0 w-[1036.513px]" data-name="SVG">
+      <Group />
+      <Group1 />
+    </div>
+  );
+}
+
+function Container25() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[47px]">
+        <p className="leading-[14.186px]">JAN 2020</p>
+      </div>
+    </div>
+  );
+}
+
+function Container26() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[47px]">
+        <p className="leading-[14.186px]">JAN 2021</p>
+      </div>
+    </div>
+  );
+}
+
+function Container27() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14.186px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[46.104px]">
+        <p className="leading-[14.186px]">JAN 2022</p>
+      </div>
+    </div>
+  );
+}
+
+function Container28() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[47px]">
+        <p className="leading-[14.186px]">JAN 2023</p>
+      </div>
+    </div>
+  );
+}
+
+function Container29() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[9.457px] w-[48px]">
+        <p className="leading-[14.186px]">OCT 2023</p>
+      </div>
+    </div>
+  );
+}
+
+function XAxisLabels() {
+  return (
+    <div className="absolute bottom-[-7.57px] content-stretch flex h-[14.186px] items-start justify-between left-0 pr-[0.047px] right-0" data-name="X-Axis Labels">
+      <Container25 />
+      <Container26 />
+      <Container27 />
+      <Container28 />
+      <Container29 />
+    </div>
+  );
+}
+
+function ChartContainer() {
+  return (
+    <div className="flex-[1_0_0] min-h-px relative w-full" data-name="Chart Container">
+      <GridLines />
+      <Svg />
+      <XAxisLabels />
+    </div>
+  );
+}
+
+function HighFidelityChartImplementation() {
+  return (
+    <div className="content-stretch flex flex-col h-[393.421px] items-start justify-center pl-[37.829px] pr-[15.132px] pt-[15.132px] relative shrink-0 w-[1089.474px]" data-name="High-Fidelity Chart Implementation">
+      <YAxisLabels />
+      <ChartContainer />
+    </div>
+  );
+}
+
+function DataTableSection() {
+  return (
+    <div className="-translate-x-1/2 absolute bg-white content-stretch flex flex-col items-center left-1/2 overflow-clip pb-[37.829px] rounded-[15.132px] shadow-[0px_3.783px_18.914px_-1.891px_rgba(15,23,42,0.08)] top-[1053px] w-[1150px]" data-name="DataTableSection">
+      <HorizontalBorder />
+      <Container13 />
+      <HighFidelityChartImplementation />
+    </div>
+  );
+}
+
+function GrommetIconsFormNext() {
+  return <div className="absolute left-[44px] size-[16px] top-[221px]" data-name="grommet-icons:form-next" />;
+}
+
+function Component() {
+  return (
+    <div className="-translate-x-1/2 absolute h-[1641px] left-1/2 overflow-clip top-0 w-[1280px]" style={{ backgroundImage: "linear-gradient(71.7601deg, rgb(255, 255, 255) 22.598%, rgb(225, 237, 255) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} data-name="1">
+      <Frame1 />
+      <TopUtilityBar />
+      <Frame2 />
+      <Container9 />
+      <DataTableSection />
+      <GrommetIconsFormNext />
+    </div>
+  );
+}
+
+function Container33() {
+  return (
+    <div className="content-stretch flex items-center relative shrink-0 w-full" data-name="Container">
+      <div className="h-[49px] relative shrink-0 w-[155px]" data-name="bluechip-logo (1) 1">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[102.41%] left-[-0.38%] max-w-none top-[-1.2%] w-[105.36%]" src={imgBluechipLogo12} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container34() {
+  return (
+    <div className="content-stretch flex flex-col items-start max-w-[384px] relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[16px] w-full">
+        <p className="leading-[26px] mb-0">{`Bluechip Corporate Investment Centre Private Limited is one of India's largest and most respected financial product distributors.`}</p>
+        <p className="leading-[26px]">Serving millions since 1989.</p>
+      </div>
+    </div>
+  );
+}
+
+function Svg1() {
+  return (
+    <div className="relative shrink-0 size-[20px]" data-name="SVG">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 20 20">
+        <g clipPath="url(#clip0_2_5217)" id="SVG">
+          <path d={svgPaths.p330a0740} fill="var(--fill-0, white)" id="Vector" />
+        </g>
+        <defs>
+          <clipPath id="clip0_2_5217">
+            <rect fill="white" height="20" width="20" />
+          </clipPath>
+        </defs>
+      </svg>
+    </div>
+  );
+}
+
+function Link3() {
+  return (
+    <div className="bg-[rgba(30,41,59,0.5)] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[40px]" data-name="Link">
+      <Svg1 />
+    </div>
+  );
+}
+
+function Svg2() {
+  return (
+    <div className="relative shrink-0 size-[20px]" data-name="SVG">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 20 20">
+        <g clipPath="url(#clip0_2_5195)" id="SVG">
+          <path d={svgPaths.p198ba080} fill="var(--fill-0, white)" id="Vector" />
+        </g>
+        <defs>
+          <clipPath id="clip0_2_5195">
+            <rect fill="white" height="20" width="20" />
+          </clipPath>
+        </defs>
+      </svg>
+    </div>
+  );
+}
+
+function Link4() {
+  return (
+    <div className="bg-[rgba(30,41,59,0.5)] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[40px]" data-name="Link">
+      <Svg2 />
+    </div>
+  );
+}
+
+function Svg3() {
+  return (
+    <div className="relative shrink-0 size-[20px]" data-name="SVG">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 20 20">
+        <g clipPath="url(#clip0_2_5192)" id="SVG">
+          <path d={svgPaths.p213de800} fill="var(--fill-0, white)" id="Vector" />
+        </g>
+        <defs>
+          <clipPath id="clip0_2_5192">
+            <rect fill="white" height="20" width="20" />
+          </clipPath>
+        </defs>
+      </svg>
+    </div>
+  );
+}
+
+function Link5() {
+  return (
+    <div className="bg-[rgba(30,41,59,0.5)] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[40px]" data-name="Link">
+      <Svg3 />
+    </div>
+  );
+}
+
+function Container35() {
+  return (
+    <div className="content-stretch flex gap-[16px] items-start pt-[8px] relative shrink-0 w-full" data-name="Container">
+      <Link3 />
+      <Link4 />
+      <Link5 />
+    </div>
+  );
+}
+
+function Container32() {
+  return (
+    <div className="content-stretch flex flex-col gap-[24px] items-start relative self-stretch shrink-0 w-[373.33px]" data-name="Container">
+      <Container33 />
+      <Container34 />
+      <Container35 />
+    </div>
+  );
+}
+
+function Heading2() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Heading 3">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-white tracking-[0.4px] w-full">
+        <p className="leading-[24px]">Company</p>
+      </div>
+    </div>
+  );
+}
+
+function Item() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">About Us</p>
+      </div>
+    </div>
+  );
+}
+
+function Item1() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">Mutual Funds</p>
+      </div>
+    </div>
+  );
+}
+
+function Item2() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">{`FD & Bonds `}</p>
+      </div>
+    </div>
+  );
+}
+
+function Item3() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">Equity</p>
+      </div>
+    </div>
+  );
+}
+
+function Item4() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">Careers</p>
+      </div>
+    </div>
+  );
+}
+
+function Item5() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">Branch Locator</p>
+      </div>
+    </div>
+  );
+}
+
+function List() {
+  return (
+    <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="List">
+      <Item />
+      <Item1 />
+      <Item2 />
+      <Item3 />
+      <Item4 />
+      <Item5 />
+    </div>
+  );
+}
+
+function Container36() {
+  return (
+    <div className="content-stretch flex flex-col gap-[24px] items-start relative self-stretch shrink-0 w-[119px]" data-name="Container">
+      <Heading2 />
+      <List />
+    </div>
+  );
+}
+
+function Heading3() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Heading 3">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-white tracking-[0.4px] w-full">
+        <p className="leading-[24px]">Useful Links</p>
+      </div>
+    </div>
+  );
+}
+
+function Item6() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">NSE</p>
+      </div>
+    </div>
+  );
+}
+
+function Item7() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">BSE</p>
+      </div>
+    </div>
+  );
+}
+
+function Item8() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">CDSL</p>
+      </div>
+    </div>
+  );
+}
+
+function Item9() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">NCDEX</p>
+      </div>
+    </div>
+  );
+}
+
+function Item10() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">MCX</p>
+      </div>
+    </div>
+  );
+}
+
+function List1() {
+  return (
+    <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="List">
+      <Item6 />
+      <Item7 />
+      <Item8 />
+      <Item9 />
+      <Item10 />
+    </div>
+  );
+}
+
+function Container37() {
+  return (
+    <div className="content-stretch flex flex-col gap-[24px] items-start relative self-stretch shrink-0 w-[119px]" data-name="Container">
+      <Heading3 />
+      <List1 />
+    </div>
+  );
+}
+
+function Heading4() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Heading 3">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-white tracking-[0.4px] w-full">
+        <p className="leading-[24px]">Useful Links</p>
+      </div>
+    </div>
+  );
+}
+
+function Item11() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">SEBI</p>
+      </div>
+    </div>
+  );
+}
+
+function Item12() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">RBI</p>
+      </div>
+    </div>
+  );
+}
+
+function Item13() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">RIDA</p>
+      </div>
+    </div>
+  );
+}
+
+function Item14() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Item">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[16px] w-full">
+        <p className="leading-[24px]">AMFI</p>
+      </div>
+    </div>
+  );
+}
+
+function List2() {
+  return (
+    <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="List">
+      <Item11 />
+      <Item12 />
+      <Item13 />
+      <Item14 />
+    </div>
+  );
+}
+
+function Container38() {
+  return (
+    <div className="content-stretch flex flex-col gap-[24px] items-start relative self-stretch shrink-0 w-[119px]" data-name="Container">
+      <Heading4 />
+      <List2 />
+    </div>
+  );
+}
+
+function Heading5() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Heading 3">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-white tracking-[0.4px] w-full">
+        <p className="leading-[24px]">Contact Us</p>
+      </div>
+    </div>
+  );
+}
+
+function Container40() {
+  return (
+    <div className="content-stretch flex flex-col h-[51px] items-start justify-center relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[40px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[14px] w-[248px]">
+        <p className="leading-[20px]">101, 1st Floor, Majithia Chambers, Abdul Razzak Allana Marg, Fort, Mumbai Mumbai City MH IN 400001.</p>
+      </div>
+    </div>
+  );
+}
+
+function Item15() {
+  return (
+    <div className="content-stretch flex gap-[12px] h-[53px] items-start relative shrink-0 w-full" data-name="Item">
+      <div className="h-[16.377px] relative shrink-0 w-[13.359px]" data-name="Icon">
+        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 13.3594 16.377">
+          <path d={svgPaths.p34411a80} fill="var(--fill-0, #105CAB)" id="Icon" />
+        </svg>
+      </div>
+      <Container40 />
+    </div>
+  );
+}
+
+function Container41() {
+  return (
+    <div className="relative shrink-0 size-[14.966px]" data-name="Container">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 14.9663 14.9663">
+        <g id="Container">
+          <path d={svgPaths.p6c85c00} fill="var(--fill-0, #105CAB)" id="Icon" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container42() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[14px] w-[157px]">
+        <p className="leading-[20px]">+1 (800) 555-INVEST</p>
+      </div>
+    </div>
+  );
+}
+
+function Item16() {
+  return (
+    <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-name="Item">
+      <Container41 />
+      <Container42 />
+    </div>
+  );
+}
+
+function Container43() {
+  return (
+    <div className="h-[13.359px] relative shrink-0 w-[16.641px]" data-name="Container">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 16.6406 13.3594">
+        <g id="Container">
+          <path d={svgPaths.p1308f500} fill="var(--fill-0, #105CAB)" id="Icon" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container44() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[14px] w-[158.69px]">
+        <p className="leading-[20px]">support@bluechip.com</p>
+      </div>
+    </div>
+  );
+}
+
+function Item17() {
+  return (
+    <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-name="Item">
+      <Container43 />
+      <Container44 />
+    </div>
+  );
+}
+
+function Container45() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[14px] w-[270px]">
+        <p>
+          <span className="font-['Plus_Jakarta_Sans:Bold',sans-serif] leading-[20px] not-italic">CIN :</span>
+          <span className="leading-[20px]">{` U65990MH1996PTC096899`}</span>
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function Item18() {
+  return (
+    <div className="content-stretch flex items-center relative shrink-0 w-full" data-name="Item">
+      <Container45 />
+    </div>
+  );
+}
+
+function List3() {
+  return (
+    <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="List">
+      <Item15 />
+      <Item16 />
+      <Item17 />
+      <Item18 />
+    </div>
+  );
+}
+
+function Container46() {
+  return (
+    <div className="relative shrink-0 w-full" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[12px] tracking-[1.2px] uppercase w-full">
+          <p className="leading-[16px]">Subscribe to Newsletter</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container47() {
+  return (
+    <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#6b7280] text-[14px] w-full">
+        <p className="leading-[normal]">Email Address</p>
+      </div>
+    </div>
+  );
+}
+
+function Input() {
+  return (
+    <div className="bg-[#1e293b] flex-[1_0_0] min-w-px relative rounded-bl-[6px] rounded-tl-[6px] self-stretch" data-name="Input">
+      <div className="overflow-clip rounded-[inherit] size-full">
+        <div className="content-stretch flex flex-col items-start pb-[14px] pt-[13px] px-[16px] relative size-full">
+          <Container47 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container48() {
+  return (
+    <div className="h-[12.71px] relative shrink-0 w-[14.581px]" data-name="Container">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 14.5811 12.7103">
+        <g id="Container">
+          <path d={svgPaths.p383c8b00} fill="var(--fill-0, white)" id="Icon" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Button2() {
+  return (
+    <div className="bg-[#105cab] content-stretch flex flex-col h-[44px] items-center justify-center px-[16px] py-[8px] relative rounded-br-[6px] rounded-tr-[6px] shrink-0" data-name="Button">
+      <Container48 />
+    </div>
+  );
+}
+
+function Form() {
+  return (
+    <div className="relative shrink-0 w-full" data-name="Form">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-start relative size-full">
+        <Input />
+        <Button2 />
+      </div>
+    </div>
+  );
+}
+
+function HorizontalBorder1() {
+  return (
+    <div className="content-stretch flex flex-col gap-[16px] items-start pt-[41px] relative shrink-0 w-full" data-name="HorizontalBorder">
+      <div aria-hidden="true" className="absolute border-[#1e293b] border-solid border-t inset-0 pointer-events-none" />
+      <Container46 />
+      <Form />
+    </div>
+  );
+}
+
+function Container39() {
+  return (
+    <div className="content-stretch flex flex-col gap-[24px] items-start relative self-stretch shrink-0 w-[268px]" data-name="Container">
+      <Heading5 />
+      <List3 />
+      <HorizontalBorder1 />
+    </div>
+  );
+}
+
+function Container31() {
+  return (
+    <div className="absolute content-stretch flex gap-[48px] h-[351px] items-start justify-center left-[32px] right-[32px] top-0" data-name="Container">
+      <Container32 />
+      <Container36 />
+      <Container37 />
+      <Container38 />
+      <Container39 />
+    </div>
+  );
+}
+
+function Link6() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Link">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[14px] w-[92.58px]">
+        <p className="leading-[20px]">Privacy Policy</p>
+      </div>
+    </div>
+  );
+}
+
+function Link7() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Link">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[14px] w-[112.77px]">
+        <p className="leading-[20px]">Terms of Service</p>
+      </div>
+    </div>
+  );
+}
+
+function Link8() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0 w-[70px]" data-name="Link">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[14px] w-[111px]">
+        <p className="leading-[20px]">Disclaimer</p>
+      </div>
+    </div>
+  );
+}
+
+function Link9() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0 w-[97px]" data-name="Link">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[14px] w-[71px]">
+        <p className="leading-[20px]">Feedback</p>
+      </div>
+    </div>
+  );
+}
+
+function Container49() {
+  return (
+    <div className="h-[20px] relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex gap-[24px] items-start relative size-full">
+        <Link6 />
+        <Link7 />
+        <Link8 />
+        <Link9 />
+      </div>
+    </div>
+  );
+}
+
+function Container50() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[14px] w-[485px]">
+          <p className="leading-[20px]">© 2024 Bluechip Corporate Investment Centre Pvt Ltd. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function HorizontalBorder2() {
+  return (
+    <div className="absolute content-stretch flex items-center justify-between left-[32px] pt-[33px] right-[32px] top-[397px]" data-name="HorizontalBorder">
+      <div aria-hidden="true" className="absolute border-[#1e293b] border-solid border-t inset-0 pointer-events-none" />
+      <Container49 />
+      <Container50 />
+    </div>
+  );
+}
+
+function Container51() {
+  return (
+    <div className="relative shrink-0 w-[1182px]" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-center relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[17px] justify-center leading-[0] not-italic relative shrink-0 text-[#8093ae] text-[14px] text-center w-[1147.42px]">
+          <p className="leading-[16.25px]">AMFI Registered Mutual Fund Distributor. Register Number - ARN-0016, Date of inital Registration - 19/02/2002, Valid upto - 18/02/2027</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayBorder() {
+  return (
+    <div className="absolute bg-[rgba(15,23,42,0.5)] content-stretch flex flex-col h-[56px] items-start left-[32px] p-[17px] right-[32px] rounded-[8px] top-[476px]" data-name="Overlay+Border">
+      <div aria-hidden="true" className="absolute border border-[rgba(30,41,59,0.5)] border-solid inset-0 pointer-events-none rounded-[8px]" />
+      <Container51 />
+    </div>
+  );
+}
+
+function Container30() {
+  return (
+    <div className="h-[532.25px] max-w-[1280px] relative shrink-0 w-full" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
+        <Container31 />
+        <HorizontalBorder2 />
+        <OverlayBorder />
+      </div>
+    </div>
+  );
+}
+
+function Component1() {
+  return (
+    <div className="-translate-x-1/2 absolute bg-[#0b1120] bottom-[-0.25px] content-stretch flex flex-col items-start left-1/2 pb-[32px] pt-[65px] w-[1280px]" data-name="13">
+      <div aria-hidden="true" className="absolute border-[rgba(30,58,138,0.5)] border-solid border-t inset-0 pointer-events-none" />
+      <Container30 />
+    </div>
+  );
+}
+
+function Container54() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[51.72px]">
+          <p className="leading-[16px]">NIFTY 50</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container55() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[56.36px]">
+          <p className="leading-[16px]">22,419.65</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container56() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#059669] text-[12px] w-[98.19px]">
+          <p className="leading-[16px]">+110.20 (0.49%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#10b981] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container54 />
+          <Container55 />
+          <Container56 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container57() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[74.7px]">
+          <p className="leading-[16px]">BAJFINANCE</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container58() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[48.03px]">
+          <p className="leading-[16px]">1,038.15</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container59() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#059669] text-[12px] w-[83.27px]">
+          <p className="leading-[16px]">+7.95 (0.77%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow1() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#10b981] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container57 />
+          <Container58 />
+          <Container59 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container60() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[21.95px]">
+          <p className="leading-[16px]">BEL</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container61() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[43.66px]">
+          <p className="leading-[16px]">436.00</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container62() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#dc2626] text-[12px] w-[82.41px]">
+          <p className="leading-[16px]">-5.15 (-1.17%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow2() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#ef4444] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container60 />
+          <Container61 />
+          <Container62 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container63() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[57.22px]">
+          <p className="leading-[16px]">DRREDDY</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container64() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[50.55px]">
+          <p className="leading-[16px]">1,298.20</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container65() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#059669] text-[12px] w-[91.83px]">
+          <p className="leading-[16px]">+12.40 (0.96%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow3() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#10b981] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container63 />
+          <Container64 />
+          <Container65 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container66() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[72.44px]">
+          <p className="leading-[16px]">BHARTIARTL</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container67() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[49.86px]">
+          <p className="leading-[16px]">1,999.20</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container68() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#059669] text-[12px] w-[86.61px]">
+          <p className="leading-[16px]">+21.80 (1.10%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow4() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#10b981] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container66 />
+          <Container67 />
+          <Container68 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container69() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[35.48px]">
+          <p className="leading-[16px]">CIPLA</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container70() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[47.47px]">
+          <p className="leading-[16px]">1,319.20</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container71() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#dc2626] text-[12px] w-[94.38px]">
+          <p className="leading-[16px]">-21.90 (-1.63%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow5() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#ef4444] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container69 />
+          <Container70 />
+          <Container71 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container72() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[51.72px]">
+          <p className="leading-[16px]">NIFTY 50</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container73() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[56.36px]">
+          <p className="leading-[16px]">22,419.65</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container74() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#059669] text-[12px] w-[98.19px]">
+          <p className="leading-[16px]">+110.20 (0.49%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow6() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#10b981] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container72 />
+          <Container73 />
+          <Container74 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container75() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[74.7px]">
+          <p className="leading-[16px]">BAJFINANCE</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container76() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[48.03px]">
+          <p className="leading-[16px]">1,038.15</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container77() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#059669] text-[12px] w-[83.27px]">
+          <p className="leading-[16px]">+7.95 (0.77%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow7() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#10b981] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container75 />
+          <Container76 />
+          <Container77 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container78() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[21.95px]">
+          <p className="leading-[16px]">BEL</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container79() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[43.66px]">
+          <p className="leading-[16px]">436.00</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container80() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#dc2626] text-[12px] w-[82.41px]">
+          <p className="leading-[16px]">-5.15 (-1.17%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow8() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#ef4444] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container78 />
+          <Container79 />
+          <Container80 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container81() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[57.22px]">
+          <p className="leading-[16px]">DRREDDY</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container82() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[50.55px]">
+          <p className="leading-[16px]">1,298.20</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container83() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#059669] text-[12px] w-[91.83px]">
+          <p className="leading-[16px]">+12.40 (0.96%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow9() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#10b981] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container81 />
+          <Container82 />
+          <Container83 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container84() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[72.44px]">
+          <p className="leading-[16px]">BHARTIARTL</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container85() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[49.86px]">
+          <p className="leading-[16px]">1,999.20</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container86() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#059669] text-[12px] w-[86.61px]">
+          <p className="leading-[16px]">+21.80 (1.10%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow10() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#10b981] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container84 />
+          <Container85 />
+          <Container86 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container87() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#1e293b] text-[12px] w-[35.48px]">
+          <p className="leading-[16px]">CIPLA</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container88() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[12px] w-[47.47px]">
+          <p className="leading-[16px]">1,319.20</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container89() {
+  return (
+    <div className="relative shrink-0" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
+        <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#dc2626] text-[12px] w-[94.38px]">
+          <p className="leading-[16px]">-21.90 (-1.63%)</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OverlayVerticalBorderShadow11() {
+  return (
+    <div className="bg-white flex-[1_0_0] min-w-px relative rounded-[6px]" data-name="Overlay+VerticalBorder+Shadow">
+      <div aria-hidden="true" className="absolute border-[#ef4444] border-l-4 border-solid inset-0 pointer-events-none rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[12px] items-center pl-[16px] pr-[12px] py-[4px] relative size-full">
+          <Container87 />
+          <Container88 />
+          <Container89 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container53() {
+  return (
+    <div className="content-stretch flex gap-[8px] items-start px-[16px] relative shrink-0 w-[3250.92px]" data-name="Container">
+      <OverlayVerticalBorderShadow />
+      <OverlayVerticalBorderShadow1 />
+      <OverlayVerticalBorderShadow2 />
+      <OverlayVerticalBorderShadow3 />
+      <OverlayVerticalBorderShadow4 />
+      <OverlayVerticalBorderShadow5 />
+      <OverlayVerticalBorderShadow6 />
+      <OverlayVerticalBorderShadow7 />
+      <OverlayVerticalBorderShadow8 />
+      <OverlayVerticalBorderShadow9 />
+      <OverlayVerticalBorderShadow10 />
+      <OverlayVerticalBorderShadow11 />
+    </div>
+  );
+}
+
+function Container52() {
+  return (
+    <div className="absolute content-stretch flex flex-col items-start left-0 overflow-clip px-[2px] py-[8px] right-0 top-[112px]" data-name="Container">
+      <Container53 />
+    </div>
+  );
+}
+
+function Heading6() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Heading 2">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[20px] w-full">
+        <p className="leading-[28px]">Investment Parameters</p>
+      </div>
+    </div>
+  );
+}
+
+function Button3() {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-center justify-center px-[24px] py-[8px] relative rounded-[6px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] shrink-0" data-name="Button">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#2563eb] text-[14px] text-center w-[21.84px]">
+        <p className="leading-[20px]">SIP</p>
+      </div>
+    </div>
+  );
+}
+
+function Button4() {
+  return (
+    <div className="content-stretch flex flex-col items-center justify-center px-[24px] py-[8px] relative rounded-[6px] shrink-0" data-name="Button">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[14px] text-center w-[65.83px]">
+        <p className="leading-[20px]">Lumpsum</p>
+      </div>
+    </div>
+  );
+}
+
+function InvestmentModeToggle() {
+  return (
+    <div className="bg-[#f1f5f9] content-stretch flex items-center p-[4px] relative rounded-[8px] shrink-0" data-name="Investment Mode Toggle">
+      <Button3 />
+      <Button4 />
+    </div>
+  );
+}
+
+function Label() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Label">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#334155] text-[14px] w-full">
+        <p className="leading-[20px]">Mutual Fund Name</p>
+      </div>
+    </div>
+  );
+}
+
+function Svg4() {
+  return (
+    <div className="absolute h-[24.8px] left-[291px] top-[8.6px] w-[23.6px]" data-name="SVG">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 23.6 24.8">
+        <g id="SVG">
+          <path d="M7 10L11.8 14.8L16.6 10" id="Vector" stroke="var(--stroke-0, #6B7280)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function ImageFill() {
+  return (
+    <div className="absolute content-stretch flex flex-col h-[42px] items-start justify-center left-0 overflow-clip pl-[323px] pr-[9px] py-[9px] top-0 w-[356px]" data-name="image fill">
+      <Svg4 />
+    </div>
+  );
+}
+
+function Container92() {
+  return (
+    <div className="-translate-y-1/2 absolute content-stretch flex flex-col items-start left-[13px] overflow-clip right-[41px] top-1/2" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[24px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[16px] w-[249.22px]">
+        <p className="leading-[24px]">Bluechip Large Cap Growth Fund</p>
+      </div>
+    </div>
+  );
+}
+
+function Options() {
+  return (
+    <div className="bg-white h-[42px] relative rounded-[8px] shrink-0 w-full" data-name="Options">
+      <div aria-hidden="true" className="absolute border border-[#e2e8f0] border-solid inset-0 pointer-events-none rounded-[8px]" />
+      <ImageFill />
+      <Container92 />
+    </div>
+  );
+}
+
+function FundSelection() {
+  return (
+    <div className="col-1 content-stretch flex flex-col gap-[8px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Fund Selection">
+      <Label />
+      <Options />
+    </div>
+  );
+}
+
+function Label1() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Label">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#334155] text-[14px] w-full">
+        <p className="leading-[20px]">Scheme Name</p>
+      </div>
+    </div>
+  );
+}
+
+function Svg5() {
+  return (
+    <div className="absolute left-[295px] size-[24px] top-[9px]" data-name="SVG">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
+        <g id="SVG">
+          <path d="M7.2 9.6L12 14.4L16.8 9.6" id="Vector" stroke="var(--stroke-0, #6B7280)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function ImageFill1() {
+  return (
+    <div className="absolute content-stretch flex flex-col h-[42px] items-start justify-center left-0 overflow-clip pl-[323px] pr-[9px] py-[9px] top-0 w-[356px]" data-name="image fill">
+      <Svg5 />
+    </div>
+  );
+}
+
+function Container94() {
+  return (
+    <div className="-translate-y-1/2 absolute content-stretch flex flex-col items-start left-[13px] overflow-clip right-[41px] top-1/2" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[24px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[16px] w-[153.06px]">
+        <p className="leading-[24px]">Direct Plan - Growth</p>
+      </div>
+    </div>
+  );
+}
+
+function Options1() {
+  return (
+    <div className="bg-white h-[42px] relative rounded-[8px] shrink-0 w-full" data-name="Options">
+      <div aria-hidden="true" className="absolute border border-[#e2e8f0] border-solid inset-0 pointer-events-none rounded-[8px]" />
+      <ImageFill1 />
+      <Container94 />
+    </div>
+  );
+}
+
+function Container93() {
+  return (
+    <div className="col-2 content-stretch flex flex-col gap-[8px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
+      <Label1 />
+      <Options1 />
+    </div>
+  );
+}
+
+function Label2() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Label">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#334155] text-[14px] w-[136.27px]">
+        <p className="leading-[20px]">Monthly SIP Amount</p>
+      </div>
+    </div>
+  );
+}
+
+function Container99() {
+  return (
+    <div className="content-stretch flex flex-col items-end overflow-clip relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Semi_Bold',sans-serif] font-semibold h-[24px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[16px] text-right w-[48.98px]">
+        <p className="leading-[24px]">10000</p>
+      </div>
+    </div>
+  );
+}
+
+function Container98() {
+  return (
+    <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-name="Container">
+      <Container99 />
+    </div>
+  );
+}
+
+function RectangleAlignStretch() {
+  return (
+    <div className="content-stretch flex h-full items-start relative shrink-0" data-name="Rectangle:align-stretch">
+      <div className="h-full min-w-[15px] opacity-0 shrink-0 w-[15px]" data-name="Rectangle" />
+    </div>
+  );
+}
+
+function Container97() {
+  return (
+    <div className="flex-[1_0_0] min-w-px relative" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center relative size-full">
+        <Container98 />
+        <div className="flex flex-row items-center self-stretch">
+          <RectangleAlignStretch />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Input1() {
+  return (
+    <div className="bg-white relative rounded-[8px] shrink-0 w-[128px]" data-name="Input">
+      <div className="content-stretch flex items-start justify-center overflow-clip pl-[29px] pr-[13px] py-[9px] relative rounded-[inherit] size-full">
+        <Container97 />
+      </div>
+      <div aria-hidden="true" className="absolute border border-[#e2e8f0] border-solid inset-0 pointer-events-none rounded-[8px]" />
+    </div>
+  );
+}
+
+function Container100() {
+  return (
+    <div className="absolute bottom-[21.43%] content-stretch flex flex-col items-start left-[12px] top-[21.43%]" data-name="Container">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[24px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[16px] w-[8.83px]">
+        <p className="leading-[24px]">₹</p>
+      </div>
+    </div>
+  );
+}
+
+function Container96() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <Input1 />
+      <Container100 />
+    </div>
+  );
+}
+
+function Container95() {
+  return (
+    <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-name="Container">
+      <Label2 />
+      <Container96 />
+    </div>
+  );
+}
+
+function Container102() {
+  return <div className="flex-[1_0_0] h-[16px] min-w-px" data-name="Container" />;
+}
+
+function Container101() {
+  return (
+    <div className="absolute content-stretch flex items-center justify-center left-0 right-0 top-[-4px]" data-name="Container">
+      <Container102 />
+    </div>
+  );
+}
+
+function Input2() {
+  return (
+    <div className="bg-[#e2e8f0] h-[8px] relative rounded-[8px] shrink-0 w-full" data-name="Input">
+      <Container101 />
+    </div>
+  );
+}
+
+function Container104() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[12px] w-[28.77px]">
+        <p className="leading-[16px]">₹500</p>
+      </div>
+    </div>
+  );
+}
+
+function Container105() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[12px] w-[55.23px]">
+        <p className="leading-[16px]">₹1,00,000</p>
+      </div>
+    </div>
+  );
+}
+
+function Container103() {
+  return (
+    <div className="content-stretch flex h-[16px] items-start justify-between relative shrink-0 w-full" data-name="Container">
+      <Container104 />
+      <Container105 />
+    </div>
+  );
+}
+
+function InvestmentAmount() {
+  return (
+    <div className="col-[1/span_2] content-stretch flex flex-col gap-[16px] items-start justify-self-stretch pt-[8px] relative row-2 self-start shrink-0" data-name="Investment Amount">
+      <Container95 />
+      <Input2 />
+      <Container103 />
+    </div>
+  );
+}
+
+function Label3() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Label">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#334155] text-[14px] w-full">
+        <p className="leading-[20px]">Inception Date (Fund)</p>
+      </div>
+    </div>
+  );
+}
+
+function Container106() {
+  return (
+    <div className="flex-[1_0_0] min-w-px relative" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[inherit] size-full">
+        <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[16px] w-full">
+          <p className="leading-[24px]">12 Jan 2013</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Input3() {
+  return (
+    <div className="bg-[#f8fafc] relative rounded-[8px] shrink-0 w-full" data-name="Input">
+      <div className="flex flex-row justify-center overflow-clip rounded-[inherit] size-full">
+        <div className="content-stretch flex items-start justify-center px-[13px] py-[9px] relative size-full">
+          <Container106 />
+        </div>
+      </div>
+      <div aria-hidden="true" className="absolute border border-[#e2e8f0] border-solid inset-0 pointer-events-none rounded-[8px]" />
+    </div>
+  );
+}
+
+function DateSelection() {
+  return (
+    <div className="col-1 content-stretch flex flex-col gap-[8px] items-start justify-self-stretch relative row-3 self-start shrink-0" data-name="Date Selection">
+      <Label3 />
+      <Input3 />
+    </div>
+  );
+}
+
+function Label4() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Label">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#334155] text-[14px] w-full">
+        <p className="leading-[20px]">Start Date</p>
+      </div>
+    </div>
+  );
+}
+
+function Paragraph() {
+  return (
+    <div className="content-stretch flex font-['Inter:Regular',sans-serif] font-normal gap-px items-start leading-[0] not-italic px-px relative self-stretch shrink-0 text-[#0f172a] text-[16px]" data-name="Paragraph">
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[16.61px]">
+        <p className="leading-[24px]">01</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[5.77px]">
+        <p className="leading-[24px]">/</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[16.61px]">
+        <p className="leading-[24px]">01</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[5.77px]">
+        <p className="leading-[24px]">/</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[39.7px]">
+        <p className="leading-[24px]">2020</p>
+      </div>
+    </div>
+  );
+}
+
+function Container109() {
+  return (
+    <div className="content-stretch flex flex-[1_0_0] h-[24px] items-start min-w-px overflow-clip relative" data-name="Container">
+      <Paragraph />
+    </div>
+  );
+}
+
+function Svg6() {
+  return <div className="h-[15px] shrink-0 w-[16px]" data-name="SVG" />;
+}
+
+function ImageFill2() {
+  return (
+    <div className="content-stretch flex flex-col items-start overflow-clip pb-[3px] pt-[2px] px-[2px] relative shrink-0 size-[20px]" data-name="image fill">
+      <Svg6 />
+    </div>
+  );
+}
+
+function ButtonMenu() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 size-[20px]" data-name="Button menu">
+      <ImageFill2 />
+    </div>
+  );
+}
+
+function Container108() {
+  return (
+    <div className="flex-[1_0_0] min-w-px relative" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center relative size-full">
+        <Container109 />
+        <ButtonMenu />
+      </div>
+    </div>
+  );
+}
+
+function Input4() {
+  return (
+    <div className="bg-white relative rounded-[8px] shrink-0 w-full" data-name="Input">
+      <div className="flex flex-row justify-center overflow-clip rounded-[inherit] size-full">
+        <div className="content-stretch flex items-start justify-center px-[13px] py-[9px] relative size-full">
+          <Container108 />
+        </div>
+      </div>
+      <div aria-hidden="true" className="absolute border border-[#e2e8f0] border-solid inset-0 pointer-events-none rounded-[8px]" />
+    </div>
+  );
+}
+
+function Container107() {
+  return (
+    <div className="col-2 content-stretch flex flex-col gap-[8px] items-start justify-self-stretch relative row-3 self-start shrink-0" data-name="Container">
+      <Label4 />
+      <Input4 />
+    </div>
+  );
+}
+
+function Label5() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Label">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#334155] text-[14px] w-full">
+        <p className="leading-[20px]">End Date</p>
+      </div>
+    </div>
+  );
+}
+
+function Paragraph1() {
+  return (
+    <div className="content-stretch flex font-['Inter:Regular',sans-serif] font-normal gap-px items-start leading-[0] not-italic px-px relative self-stretch shrink-0 text-[#0f172a] text-[16px]" data-name="Paragraph">
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[16.61px]">
+        <p className="leading-[24px]">10</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[5.77px]">
+        <p className="leading-[24px]">/</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[19.98px]">
+        <p className="leading-[24px]">30</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[5.77px]">
+        <p className="leading-[24px]">/</p>
+      </div>
+      <div className="flex flex-col h-[24px] justify-center relative shrink-0 w-[41px]">
+        <p className="leading-[24px]">2023</p>
+      </div>
+    </div>
+  );
+}
+
+function Container112() {
+  return (
+    <div className="content-stretch flex flex-[1_0_0] h-[24px] items-start min-w-px overflow-clip relative" data-name="Container">
+      <Paragraph1 />
+    </div>
+  );
+}
+
+function Svg7() {
+  return <div className="h-[15px] shrink-0 w-[16px]" data-name="SVG" />;
+}
+
+function ImageFill3() {
+  return (
+    <div className="content-stretch flex flex-col items-start overflow-clip pb-[3px] pt-[2px] px-[2px] relative shrink-0 size-[20px]" data-name="image fill">
+      <Svg7 />
+    </div>
+  );
+}
+
+function ButtonMenu1() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 size-[20px]" data-name="Button menu">
+      <ImageFill3 />
+    </div>
+  );
+}
+
+function Container111() {
+  return (
+    <div className="flex-[1_0_0] min-w-px relative" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center relative size-full">
+        <Container112 />
+        <ButtonMenu1 />
+      </div>
+    </div>
+  );
+}
+
+function Input5() {
+  return (
+    <div className="bg-white relative rounded-[8px] shrink-0 w-full" data-name="Input">
+      <div className="flex flex-row justify-center overflow-clip rounded-[inherit] size-full">
+        <div className="content-stretch flex items-start justify-center px-[13px] py-[9px] relative size-full">
+          <Container111 />
+        </div>
+      </div>
+      <div aria-hidden="true" className="absolute border border-[#e2e8f0] border-solid inset-0 pointer-events-none rounded-[8px]" />
+    </div>
+  );
+}
+
+function Container110() {
+  return (
+    <div className="col-1 content-stretch flex flex-col gap-[8px] items-start justify-self-stretch relative row-4 self-start shrink-0" data-name="Container">
+      <Label5 />
+      <Input5 />
+    </div>
+  );
+}
+
+function Container91() {
+  return (
+    <div className="gap-x-[24px] gap-y-[24px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[____70px_106px_70px_70px] relative shrink-0 w-full" data-name="Container">
+      <FundSelection />
+      <Container93 />
+      <InvestmentAmount />
+      <DateSelection />
+      <Container107 />
+      <Container110 />
+    </div>
+  );
+}
+
+function Button5() {
+  return (
+    <div className="bg-[#105cab] flex-[1_0_0] min-w-px relative rounded-[12px]" data-name="Button">
+      <div className="flex flex-col items-center justify-center size-full">
+        <div className="content-stretch flex flex-col items-center justify-center px-[24px] py-[13px] relative size-full">
+          <div className="absolute bg-[rgba(255,255,255,0)] inset-[0_0.41px_0_0] rounded-[12px] shadow-[0px_10px_15px_-3px_#bfdbfe,0px_4px_6px_-4px_#bfdbfe]" data-name="Button:shadow" />
+          <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[24px] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-center text-white w-[136.88px]">
+            <p className="leading-[24px]">Calculate Returns</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Svg8() {
+  return (
+    <div className="relative shrink-0 size-[16px]" data-name="SVG">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 16 16">
+        <g id="SVG">
+          <path d={svgPaths.p11512400} id="Vector" stroke="var(--stroke-0, #475569)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.33333" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Button6() {
+  return (
+    <div className="content-stretch flex gap-[8px] items-center justify-center px-[25px] py-[13px] relative rounded-[12px] shrink-0" data-name="Button">
+      <div aria-hidden="true" className="absolute border border-[#e2e8f0] border-solid inset-0 pointer-events-none rounded-[12px]" />
+      <Svg8 />
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[24px] justify-center leading-[0] not-italic relative shrink-0 text-[#475569] text-[16px] text-center w-[90px]">
+        <p className="leading-[24px]">Reset Form</p>
+      </div>
+    </div>
+  );
+}
+
+function FormActions() {
+  return (
+    <div className="content-stretch flex gap-[16px] items-start pt-[16px] relative shrink-0 w-full" data-name="Form Actions">
+      <Button5 />
+      <Button6 />
+    </div>
+  );
+}
+
+function Form1() {
+  return (
+    <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full" data-name="Form">
+      <InvestmentModeToggle />
+      <Container91 />
+      <FormActions />
+    </div>
+  );
+}
+
+function Container90() {
+  return (
+    <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full" data-name="Container">
+      <Heading6 />
+      <Form1 />
+    </div>
+  );
+}
+
+function SectionCalculatorFormColumn() {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-start pb-[64px] pt-[32px] px-[32px] relative rounded-[16px] shrink-0 w-[742px]" data-name="Section - Calculator Form Column">
+      <div className="absolute bg-[rgba(255,255,255,0)] inset-0 rounded-[16px] shadow-[0px_4px_20px_-2px_rgba(15,23,42,0.08)]" data-name="Section - Calculator Form Column:shadow" />
+      <Container90 />
+    </div>
+  );
+}
+
+function Heading7() {
+  return (
+    <div className="content-stretch flex flex-col items-start pb-[17px] relative shrink-0 w-full" data-name="Heading 3">
+      <div aria-hidden="true" className="absolute border-[#334155] border-b border-solid inset-0 pointer-events-none" />
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[18px] w-[265px]">
+        <p className="leading-[28px]">Estimated Performance</p>
+      </div>
+    </div>
+  );
+}
+
+function Container115() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[12px] tracking-[0.6px] uppercase w-[152.02px]">
+        <p className="leading-[16px]">Investment Value (B)</p>
+      </div>
+    </div>
+  );
+}
+
+function Container114() {
+  return (
+    <div className="absolute bottom-[17px] content-stretch flex flex-col gap-[4px] items-start left-0" data-name="Container">
+      <Container115 />
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[36px] justify-center leading-[0] not-italic relative shrink-0 text-[30px] text-white w-[192px]">
+        <p className="leading-[36px]">₹14,82,492</p>
+      </div>
+    </div>
+  );
+}
+
+function Overlay() {
+  return (
+    <div className="bg-[rgba(16,185,129,0.2)] content-stretch flex items-start justify-end px-[8px] py-[3.5px] relative rounded-[9999px] shrink-0" data-name="Overlay">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#34d399] text-[12px] text-right w-[45.78px]">
+        <p className="leading-[16px]">+28.4%</p>
+      </div>
+    </div>
+  );
+}
+
+function Container116() {
+  return (
+    <div className="absolute bottom-[13px] content-stretch flex flex-col items-end left-[251px]" data-name="Container">
+      <Overlay />
+    </div>
+  );
+}
+
+function HorizontalBorder3() {
+  return (
+    <div className="h-[73px] relative shrink-0 w-full" data-name="HorizontalBorder">
+      <div aria-hidden="true" className="absolute border-[#334155] border-b border-solid inset-0 pointer-events-none" />
+      <Container114 />
+      <Container116 />
+    </div>
+  );
+}
+
+function Container119() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[12px] tracking-[0.6px] uppercase w-full">
+        <p className="leading-[16px]">Units Purchased</p>
+      </div>
+    </div>
+  );
+}
+
+function Container120() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[18px] text-white w-full">
+        <p className="leading-[28px]">1,244.82</p>
+      </div>
+    </div>
+  );
+}
+
+function Container118() {
+  return (
+    <div className="col-1 content-stretch flex flex-col gap-[4px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
+      <Container119 />
+      <Container120 />
+    </div>
+  );
+}
+
+function Container122() {
+  return (
+    <div className="content-stretch flex flex-col items-end relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[12px] text-right tracking-[0.6px] uppercase w-[154px]">
+        <p className="leading-[16px]">Total Invested (A)</p>
+      </div>
+    </div>
+  );
+}
+
+function Container123() {
+  return (
+    <div className="content-stretch flex flex-col items-end relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#cbd5e1] text-[18px] text-right w-[110px]">
+        <p className="leading-[28px]">₹11,50,000</p>
+      </div>
+    </div>
+  );
+}
+
+function Container121() {
+  return (
+    <div className="col-2 content-stretch flex flex-col gap-[4px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
+      <Container122 />
+      <Container123 />
+    </div>
+  );
+}
+
+function Container125() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[12px] tracking-[0.6px] uppercase w-full">
+        <p className="leading-[16px]">Total Profit</p>
+      </div>
+    </div>
+  );
+}
+
+function Container126() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#34d399] text-[18px] w-full">
+        <p className="leading-[28px]">₹3,32,492</p>
+      </div>
+    </div>
+  );
+}
+
+function Container124() {
+  return (
+    <div className="col-1 content-stretch flex flex-col gap-[4px] items-start justify-self-stretch relative row-2 self-start shrink-0" data-name="Container">
+      <Container125 />
+      <Container126 />
+    </div>
+  );
+}
+
+function Container128() {
+  return (
+    <div className="content-stretch flex flex-col items-end relative shrink-0 w-[149px]" data-name="Container">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[12px] text-right tracking-[0.6px] uppercase w-[132.17px]">
+        <p className="leading-[16px]">Annualized (CAGR)</p>
+      </div>
+    </div>
+  );
+}
+
+function Container129() {
+  return (
+    <div className="content-stretch flex flex-col items-end relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:SemiBold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#3b82f6] text-[18px] text-right w-[76px]">
+        <p className="leading-[28px]">14.82%</p>
+      </div>
+    </div>
+  );
+}
+
+function Container127() {
+  return (
+    <div className="col-2 content-stretch flex flex-col gap-[4px] items-start justify-self-stretch relative row-2 self-start shrink-0" data-name="Container">
+      <Container128 />
+      <Container129 />
+    </div>
+  );
+}
+
+function Container117() {
+  return (
+    <div className="gap-x-[16px] gap-y-[24px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[__48px_48px] relative shrink-0 w-full" data-name="Container">
+      <Container118 />
+      <Container121 />
+      <Container124 />
+      <Container127 />
+    </div>
+  );
+}
+
+function Container131() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[14px] w-[78.97px]">
+        <p className="leading-[20px]">Market NAV</p>
+      </div>
+    </div>
+  );
+}
+
+function Container132() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-white w-[66px]">
+        <p className="leading-[20px]">₹1,190.92</p>
+      </div>
+    </div>
+  );
+}
+
+function Container130() {
+  return (
+    <div className="relative shrink-0 w-full" data-name="Container">
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex items-center justify-between relative size-full">
+          <Container131 />
+          <Container132 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Container134() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[14px] w-[116px]">
+        <p className="leading-[20px]">Last Updated</p>
+      </div>
+    </div>
+  );
+}
+
+function Container135() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[14px] w-[82.75px]">
+        <p className="leading-[20px]">27 Oct 2023</p>
+      </div>
+    </div>
+  );
+}
+
+function Container133() {
+  return (
+    <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-name="Container">
+      <Container134 />
+      <Container135 />
+    </div>
+  );
+}
+
+function Overlay1() {
+  return (
+    <div className="bg-[rgba(30,41,59,0.5)] relative rounded-[12px] shrink-0 w-full" data-name="Overlay">
+      <div className="content-stretch flex flex-col gap-[8px] items-start p-[16px] relative size-full">
+        <Container130 />
+        <Container133 />
+      </div>
+    </div>
+  );
+}
+
+function Container113() {
+  return (
+    <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full" data-name="Container">
+      <HorizontalBorder3 />
+      <Container117 />
+      <Overlay1 />
+    </div>
+  );
+}
+
+function Background() {
+  return (
+    <div className="bg-[#0f172a] relative rounded-[16px] shrink-0 w-full" data-name="Background">
+      <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
+        <Heading7 />
+        <Container113 />
+      </div>
+    </div>
+  );
+}
+
+function AsideResultsSummaryColumn() {
+  return (
+    <div className="content-stretch flex flex-col items-start pb-[256px] relative shrink-0 w-[361px]" data-name="Aside - Results Summary Column">
+      <Background />
+    </div>
+  );
+}
+
+function CalculatorSection() {
+  return (
+    <div className="absolute content-stretch flex gap-[24px] items-start left-[79px] right-[-15px] top-[335px]" data-name="CalculatorSection">
+      <SectionCalculatorFormColumn />
+      <AsideResultsSummaryColumn />
+    </div>
+  );
+}
+
+export default function MutualFundGraph() {
+  return (
+    <div className="bg-white relative size-full" data-name="mutual fund graph">
+      <Component />
+      <Component1 />
+      <Container52 />
+      <CalculatorSection />
+    </div>
+  );
+}
