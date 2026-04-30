@@ -10,9 +10,9 @@ export function Footer() {
       <div className="max-w-[1280px] mx-auto px-4 md:px-8 pt-10 pb-5">
 
         {/* ── Main Grid ── */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 items-start mb-8">
+        <div className="grid grid-cols-2 lg:grid-cols-12 gap-10 items-start mb-8">
           {/* Brand Column */}
-          <div className="flex flex-col gap-4 lg:col-span-3">
+          <div className="flex flex-col gap-4 col-span-2 lg:col-span-3">
             <img src={logo} alt="Bluechip Logo" className="h-8 md:h-10 w-auto object-contain object-left" />
             <p className="font-sans text-[13px] text-[#94a3b8] leading-relaxed m-0">
               Bluechip Corporate Investment Centre Private Limited is one of India's largest and most respected financial product distributors. Serving millions since 1989.
@@ -33,7 +33,7 @@ export function Footer() {
           </div>
 
           {/* Company */}
-          <div className="flex flex-col gap-4 lg:col-span-2">
+          <div className="flex flex-col gap-4 col-span-1 lg:col-span-2">
             <p className="font-sans text-[13px] font-bold text-white m-0">Company</p>
             <div className="flex flex-col gap-2.5">
               {["About Us", "Mutual Funds", "FD & Bonds", "Equity", "Careers", "Branch Locator"].map((item) => (
@@ -45,7 +45,7 @@ export function Footer() {
           </div>
 
           {/* Useful Links 1 */}
-          <div className="flex flex-col gap-4 lg:col-span-2">
+          <div className="flex flex-col gap-4 col-span-1 lg:col-span-2">
             <p className="font-sans text-[13px] font-bold text-white m-0">Markets</p>
             <div className="flex flex-col gap-2.5">
               {["NSE", "BSE", "CDSL", "NCDEX", "MCX"].map((item) => (
@@ -57,7 +57,7 @@ export function Footer() {
           </div>
 
           {/* Useful Links 2 */}
-          <div className="flex flex-col gap-4 lg:col-span-2">
+          <div className="flex flex-col gap-4 col-span-1 lg:col-span-2">
             <p className="font-sans text-[13px] font-bold text-white m-0">Regulatory</p>
             <div className="flex flex-col gap-2.5">
               {["SEBI", "RBI", "RIDA", "AMFI"].map((item) => (
@@ -69,7 +69,7 @@ export function Footer() {
           </div>
 
           {/* Contact Us */}
-          <div className="flex flex-col gap-4 lg:col-span-3">
+          <div className="flex flex-col gap-4 col-span-2 md:col-span-1 lg:col-span-3">
             <p className="font-sans text-[13px] font-bold text-white m-0">Contact Us</p>
             <div className="flex flex-col gap-2.5">
               <div className="flex gap-2 items-start">
