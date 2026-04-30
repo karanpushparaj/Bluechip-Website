@@ -219,7 +219,7 @@ export function EquityPage() {
   return (
     <div style={{ background: "#f8f9fb", minHeight: "100vh" }}>
       {/* Breadcrumb */}
-      <div className="max-w-[1200px] mx-auto px-8 pt-6 pb-2">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-2">
         <div className="flex items-center gap-2">
           <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8" }}>EQUITY</span>
           <span style={{ color: "#94a3b8" }}>›</span>
@@ -229,14 +229,14 @@ export function EquityPage() {
         </div>
       </div>
 
-      <div className="max-w-[1200px] mx-auto px-8 pb-4">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-4">
         <h1 style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 30, fontWeight: 700, color: "#0f172a", marginBottom: 4 }}>
           Equity
         </h1>
       </div>
 
       {/* Tabs */}
-      <div className="max-w-[1200px] mx-auto px-8 mb-6">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 mb-6 overflow-x-auto whitespace-nowrap">
         <div className="flex items-center gap-1 border-b border-gray-200">
           {tabs.map((tab) => (
             <button
@@ -263,9 +263,9 @@ export function EquityPage() {
       </div>
 
       {activeTab === "summary" && (
-        <div className="max-w-[1200px] mx-auto px-8 pb-12">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-12">
           {/* Market Cards Grid */}
-          <div className="grid grid-cols-2 gap-6 mb-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
             {marketCards.map((card) => (
               <div
                 key={card.label}
@@ -303,7 +303,7 @@ export function EquityPage() {
           </div>
 
           {/* Bottom Row */}
-          <div className="grid grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {/* Gainers / Losers */}
             <div
               className="col-span-1 rounded-xl"
@@ -454,7 +454,7 @@ export function EquityPage() {
       )}
 
       {activeTab === "priceAnalysis" && (
-        <div className="max-w-[1200px] mx-auto px-8 pb-12">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-12">
           {/* Filter */}
           <div className="mb-4">
             <div className="relative inline-block">
@@ -482,21 +482,23 @@ export function EquityPage() {
 
           {/* Stats Banner */}
           <div
-            className="rounded-xl p-4 mb-6 flex items-center gap-8"
+            className="rounded-xl p-4 md:p-6 mb-6 flex flex-col md:flex-row md:items-center gap-6 md:gap-8"
             style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)" }}
           >
-            {[
-              { label: "NIFTY 50", value: "22,345.10", change: "+0.46%" },
-              { label: "SENSEX", value: "73,461.35", change: "+0.72%" },
-              { label: "BANK NIFTY", value: "47,820.50", change: "+1.13%" },
-            ].map((s, i) => (
-              <div key={i} className={i > 0 ? "border-l border-gray-200 pl-8" : ""}>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#94a3b8", marginBottom: 2 }}>{s.label}</p>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 18, fontWeight: 700, color: "#0f172a" }}>{s.value}</p>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#059669", fontWeight: 500 }}>{s.change}</p>
-              </div>
-            ))}
-            <div className="ml-auto flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-6 md:gap-8">
+              {[
+                { label: "NIFTY 50", value: "22,345.10", change: "+0.46%" },
+                { label: "SENSEX", value: "73,461.35", change: "+0.72%" },
+                { label: "BANK NIFTY", value: "47,820.50", change: "+1.13%" },
+              ].map((s, i) => (
+                <div key={i} className={i > 0 ? "md:border-l md:border-gray-200 md:pl-8" : ""}>
+                  <p style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#94a3b8", marginBottom: 2 }}>{s.label}</p>
+                  <p className="font-sans text-base md:text-lg font-bold text-[#0f172a]">{s.value}</p>
+                  <p style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#059669", fontWeight: 500 }}>{s.change}</p>
+                </div>
+              ))}
+            </div>
+            <div className="md:ml-auto flex items-center gap-2">
               <div className="w-2 h-2 rounded-full" style={{ background: "#059669" }} />
               <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 700, color: "#059669" }}>LIVE MARKET</span>
             </div>
@@ -564,37 +566,39 @@ export function EquityPage() {
                 </div>
               </div>
 
-              <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "Inter, sans-serif" }}>
-                <thead>
-                  <tr style={{ borderBottom: "2px solid #e2e8f0" }}>
-                    {["COMPANY NAME", "LAST PRICE", "PREV PRICE", "CHANGE (₹)", "CHANGE (%)", "VOLUME"].map((h) => (
-                      <th key={h} style={{ padding: "10px 12px", textAlign: "left", fontSize: 10, fontWeight: 700, color: "#94a3b8", letterSpacing: 0.5 }}>
-                        {h}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {tableData.map((row, i) => (
-                    <tr key={i} style={{ borderBottom: "1px solid #f1f5f9" }}>
-                      <td style={{ padding: "14px 12px" }}>
-                        <p style={{ fontSize: 13, fontWeight: 600, color: "#0f172a", margin: 0 }}>{row.company}</p>
-                        <p style={{ fontSize: 10, color: "#94a3b8", margin: 0 }}>{row.ticker}</p>
-                      </td>
-                      <td style={{ padding: "14px 12px", fontSize: 13, fontWeight: 600, color: "#0f172a" }}>{row.ltp}</td>
-                      <td style={{ padding: "14px 12px", fontSize: 13, color: "#94a3b8" }}>{row.prev}</td>
-                      <td style={{ padding: "14px 12px", fontSize: 13, fontWeight: 600, color: row.positive ? "#059669" : "#ef4444" }}>{row.change}</td>
-                      <td style={{ padding: "14px 12px" }}>
-                        <div className="flex items-center gap-1">
-                          {row.positive ? <TrendingUp size={13} color="#059669" /> : <TrendingDown size={13} color="#ef4444" />}
-                          <span style={{ fontSize: 13, fontWeight: 600, color: row.positive ? "#059669" : "#ef4444" }}>{row.pct}</span>
-                        </div>
-                      </td>
-                      <td style={{ padding: "14px 12px", fontSize: 13, color: "#64748b" }}>{row.vol}</td>
+              <div className="overflow-x-auto">
+                <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "Inter, sans-serif", minWidth: 600 }}>
+                  <thead>
+                    <tr style={{ borderBottom: "2px solid #e2e8f0" }}>
+                      {["COMPANY NAME", "LAST PRICE", "PREV PRICE", "CHANGE (₹)", "CHANGE (%)", "VOLUME"].map((h) => (
+                        <th key={h} style={{ padding: "10px 12px", textAlign: "left", fontSize: 10, fontWeight: 700, color: "#94a3b8", letterSpacing: 0.5 }}>
+                          {h}
+                        </th>
+                      ))}
                     </tr>
-                  ))}
-                </tbody>
-              </table>
+                  </thead>
+                  <tbody>
+                    {tableData.map((row, i) => (
+                      <tr key={i} style={{ borderBottom: "1px solid #f1f5f9" }}>
+                        <td style={{ padding: "14px 12px" }}>
+                          <p style={{ fontSize: 13, fontWeight: 600, color: "#0f172a", margin: 0 }}>{row.company}</p>
+                          <p style={{ fontSize: 10, color: "#94a3b8", margin: 0 }}>{row.ticker}</p>
+                        </td>
+                        <td style={{ padding: "14px 12px", fontSize: 13, fontWeight: 600, color: "#0f172a" }}>{row.ltp}</td>
+                        <td style={{ padding: "14px 12px", fontSize: 13, color: "#94a3b8" }}>{row.prev}</td>
+                        <td style={{ padding: "14px 12px", fontSize: 13, fontWeight: 600, color: row.positive ? "#059669" : "#ef4444" }}>{row.change}</td>
+                        <td style={{ padding: "14px 12px" }}>
+                          <div className="flex items-center gap-1">
+                            {row.positive ? <TrendingUp size={13} color="#059669" /> : <TrendingDown size={13} color="#ef4444" />}
+                            <span style={{ fontSize: 13, fontWeight: 600, color: row.positive ? "#059669" : "#ef4444" }}>{row.pct}</span>
+                          </div>
+                        </td>
+                        <td style={{ padding: "14px 12px", fontSize: 13, color: "#64748b" }}>{row.vol}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
               {/* Pagination */}
               <div className="flex items-center justify-between mt-4">

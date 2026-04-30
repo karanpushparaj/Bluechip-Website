@@ -35,7 +35,7 @@ export function PortfolioPage() {
   return (
     <div style={{ background: "#f8f9fb", minHeight: "100vh" }}>
       {/* Breadcrumb */}
-      <div className="max-w-[1200px] mx-auto px-8 pt-6 pb-2">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-2">
         <div className="flex items-center gap-2">
           <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8" }}>MUTUAL FUND</span>
           <span style={{ color: "#94a3b8" }}>›</span>
@@ -43,7 +43,7 @@ export function PortfolioPage() {
         </div>
       </div>
 
-      <div className="max-w-[1200px] mx-auto px-8 pb-4">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-4">
         <h1 style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 30, fontWeight: 700, color: "#0f172a", marginBottom: 6 }}>
           Portfolio Performance
         </h1>
@@ -53,12 +53,12 @@ export function PortfolioPage() {
       </div>
 
       {/* Filters */}
-      <div className="max-w-[1200px] mx-auto px-8 mb-6">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 mb-6">
         <div
           className="rounded-xl p-4"
           style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)" }}
         >
-          <div className="flex items-center gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:flex items-center gap-4">
             {["Category", "Sub-Category", "Type", "Mutual Fund Name", "Scheme"].map((f) => (
               <div key={f} className="flex-1">
                 <label style={{ fontFamily: "Inter, sans-serif", fontSize: 10, fontWeight: 600, color: "#94a3b8", display: "block", marginBottom: 4, textTransform: "uppercase", letterSpacing: 0.5 }}>
@@ -91,21 +91,21 @@ export function PortfolioPage() {
       </div>
 
       {/* Fund Header Card */}
-      <div className="max-w-[1200px] mx-auto px-8 mb-6">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 mb-6">
         <div
-          className="rounded-xl p-5"
+          className="rounded-xl p-5 md:p-6"
           style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)", boxShadow: "0 2px 12px rgba(0,0,0,0.04)" }}
         >
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-4">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
+            <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left w-full lg:w-auto">
               <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center"
+                className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0"
                 style={{ background: "linear-gradient(135deg, #1e40af, #3b82f6)" }}
               >
                 <TrendingUp size={20} color="white" />
               </div>
-              <div>
-                <div className="flex items-center gap-2 mb-1">
+              <div className="flex-1">
+                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-1">
                   <h3 style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 17, fontWeight: 700, color: "#0f172a", margin: 0 }}>
                     360 ONE Dynamic Bond Fund
                   </h3>
@@ -122,18 +122,18 @@ export function PortfolioPage() {
                 <p style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#22c55e", fontWeight: 500, marginTop: 2 }}>+1.24%</p>
               </div>
             </div>
-            <div className="grid grid-cols-3 gap-8 text-right">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 text-center sm:text-right w-full lg:w-auto">
               <div>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#94a3b8", marginBottom: 4 }}>CURRENT NAV</p>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 20, fontWeight: 700, color: "#0f172a" }}>₹42.84</p>
+                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 10, color: "#94a3b8", marginBottom: 4 }}>CURRENT NAV</p>
+                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 18, md: 20, fontWeight: 700, color: "#0f172a" }}>₹42.84</p>
               </div>
               <div>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#94a3b8", marginBottom: 4 }}>AUM</p>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 20, fontWeight: 700, color: "#0f172a" }}>₹2,410 Cr</p>
+                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 10, color: "#94a3b8", marginBottom: 4 }}>AUM</p>
+                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 18, md: 20, fontWeight: 700, color: "#0f172a" }}>₹2,410 Cr</p>
               </div>
-              <div>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#94a3b8", marginBottom: 4 }}>RETURNS (3Y)</p>
-                <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 24, fontWeight: 800, color: "#0f172a" }}>7.82%</p>
+              <div className="col-span-2 sm:col-span-1">
+                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 10, color: "#94a3b8", marginBottom: 4 }}>RETURNS (3Y)</p>
+                <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 20, md: 24, fontWeight: 800, color: "#0f172a" }}>7.82%</p>
               </div>
             </div>
           </div>
@@ -141,8 +141,8 @@ export function PortfolioPage() {
       </div>
 
       {/* Main Grid */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-12">
-        <div className="grid grid-cols-[1fr_320px] gap-6">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-6">
           {/* Left Column */}
           <div className="flex flex-col gap-6">
             {/* Top Holdings */}
@@ -161,35 +161,37 @@ export function PortfolioPage() {
                   VIEW ALL →
                 </button>
               </div>
-              <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "Inter, sans-serif" }}>
-                <thead>
-                  <tr style={{ background: "#f8fafc" }}>
-                    {["COMPANY NAME", "ASSET TYPE", "ALLOCATION"].map((h) => (
-                      <th key={h} style={{ padding: "10px 20px", textAlign: "left", fontSize: 10, fontWeight: 700, color: "#94a3b8", letterSpacing: 0.5 }}>
-                        {h}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {topHoldings.map((h, i) => (
-                    <tr key={i} style={{ borderBottom: "1px solid #f1f5f9" }}>
-                      <td style={{ padding: "12px 20px", fontSize: 13, color: "#0f172a" }}>{h.name}</td>
-                      <td style={{ padding: "12px 20px", fontSize: 13, color: "#64748b" }}>{h.type}</td>
-                      <td style={{ padding: "12px 20px" }}>
-                        <div className="flex items-center gap-2">
-                          <span style={{ fontSize: 13, fontWeight: 600, color: "#0f172a" }}>{h.allocation}</span>
-                          <span style={{ fontSize: 13, color: "#059669" }}>↑</span>
-                        </div>
-                      </td>
+              <div className="overflow-x-auto">
+                <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "Inter, sans-serif", minWidth: 500 }}>
+                  <thead>
+                    <tr style={{ background: "#f8fafc" }}>
+                      {["COMPANY NAME", "ASSET TYPE", "ALLOCATION"].map((h) => (
+                        <th key={h} style={{ padding: "10px 20px", textAlign: "left", fontSize: 10, fontWeight: 700, color: "#94a3b8", letterSpacing: 0.5 }}>
+                          {h}
+                        </th>
+                      ))}
                     </tr>
-                  ))}
-                </tbody>
-              </table>
+                  </thead>
+                  <tbody>
+                    {topHoldings.map((h, i) => (
+                      <tr key={i} style={{ borderBottom: "1px solid #f1f5f9" }}>
+                        <td style={{ padding: "12px 20px", fontSize: 13, color: "#0f172a" }}>{h.name}</td>
+                        <td style={{ padding: "12px 20px", fontSize: 13, color: "#64748b" }}>{h.type}</td>
+                        <td style={{ padding: "12px 20px" }}>
+                          <div className="flex items-center gap-2">
+                            <span style={{ fontSize: 13, fontWeight: 600, color: "#0f172a" }}>{h.allocation}</span>
+                            <span style={{ fontSize: 13, color: "#059669" }}>↑</span>
+                          </div>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             </div>
 
             {/* Sector Allocation + Asset Allocation */}
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div
                 className="rounded-xl p-5"
                 style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)" }}
@@ -262,7 +264,7 @@ export function PortfolioPage() {
             </div>
 
             {/* Credit Rating + Instrument Breakup */}
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div
                 className="rounded-xl p-5"
                 style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)" }}

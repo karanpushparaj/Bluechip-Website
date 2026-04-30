@@ -67,7 +67,7 @@ export function AboutUsPage() {
     <div style={{ background: "#f8f9fb", minHeight: "100vh" }}>
 
       {/* ── Breadcrumb ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pt-6 pb-4">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-4">
         <div className="flex items-center gap-2">
           <span
             style={{
@@ -100,7 +100,7 @@ export function AboutUsPage() {
       </div>
 
       {/* ── Hero Card ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-8">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-8">
         <div
           className="relative rounded-[24px] overflow-hidden"
           style={{
@@ -147,16 +147,9 @@ export function AboutUsPage() {
             {/* Heading + subtitle */}
             <div>
               <h1
-                style={{
-                  fontFamily: "Plus Jakarta Sans, sans-serif",
-                  fontSize: 48,
-                  fontWeight: 700,
-                  color: "#0f172a",
-                  lineHeight: "1.1",
-                  marginBottom: 16,
-                }}
+                className="font-sans text-[32px] md:text-[48px] font-bold text-[#0f172a] leading-[1.1] mb-4"
               >
-                Elevating Financial<br />Distinction
+                Elevating Financial<br className="hidden md:block" />Distinction
               </h1>
               <p
                 style={{
@@ -177,12 +170,12 @@ export function AboutUsPage() {
       </div>
 
       {/* ── Three Decades of Financial Stewardship + Stats ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-8">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-8">
         <div
-          className="rounded-2xl p-10"
+          className="rounded-2xl p-6 md:p-10"
           style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)" }}
         >
-          <div className="grid grid-cols-2 gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             {/* Left – text */}
             <div>
               <div
@@ -285,8 +278,8 @@ export function AboutUsPage() {
       </div>
 
       {/* ── Our Vision + Our Strength ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-8">
-        <div className="grid grid-cols-2 gap-6">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* Vision */}
           <div
             className="rounded-2xl p-8"
@@ -372,9 +365,9 @@ export function AboutUsPage() {
       </div>
 
       {/* ── Our Core Services ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-8">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-8">
         <div
-          className="rounded-2xl p-10"
+          className="rounded-2xl p-6 md:p-10"
           style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)" }}
         >
           {/* Header */}
@@ -415,7 +408,7 @@ export function AboutUsPage() {
           </div>
 
           {/* 3 × 2 grid */}
-          <div className="grid grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((svc, i) => (
               <div
                 key={i}
@@ -448,9 +441,9 @@ export function AboutUsPage() {
       </div>
 
       {/* ── Uncompromising Confidentiality (dark blue gradient) ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-8">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-8">
         <div
-          className="rounded-2xl py-16 px-12 text-center"
+          className="rounded-2xl py-10 md:py-16 px-6 md:px-12 text-center"
           style={{ background: "linear-gradient(135deg, #1e1b4b 0%, #1e40af 100%)" }}
         >
           <div
@@ -490,9 +483,9 @@ export function AboutUsPage() {
       </div>
 
       {/* ── Legacy of Excellence ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-16">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-16">
         <div
-          className="rounded-2xl py-16 px-12 text-center"
+          className="rounded-2xl py-10 md:py-16 px-6 md:px-12 text-center"
           style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)" }}
         >
           <div
@@ -515,16 +508,9 @@ export function AboutUsPage() {
             </span>
           </div>
           <h2
-            style={{
-              fontFamily: "Plus Jakarta Sans, sans-serif",
-              fontSize: 40,
-              fontWeight: 700,
-              color: "#0f172a",
-              lineHeight: 1.2,
-              marginBottom: 36,
-            }}
+            className="font-sans text-[24px] md:text-[40px] font-bold text-[#0f172a] leading-tight mb-8"
           >
-            A benchmark of stability in India's<br />financial sector for over 35 years.
+            A benchmark of stability in India's<br className="hidden md:block" />financial sector for over 35 years.
           </h2>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <button

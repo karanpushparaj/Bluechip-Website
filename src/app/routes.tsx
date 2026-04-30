@@ -10,12 +10,12 @@ import { PolicyPage } from "./pages/PolicyPage";
 
 function NotFound() {
   return (
-    <div className="flex flex-col items-center justify-center py-32 px-8 text-center">
-      <h1 style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 48, fontWeight: 800, color: "#0f172a", marginBottom: 16 }}>
+    <div className="flex flex-col items-center justify-center py-20 md:py-32 px-4 md:px-8 text-center">
+      <h1 className="font-sans text-[32px] md:text-[48px] font-extrabold text-[#0f172a] mb-4">
         404
       </h1>
       <p style={{ fontFamily: "Inter, sans-serif", fontSize: 16, color: "#64748b", marginBottom: 24 }}>
-        Page not found
+        Oops! The page you're looking for doesn't exist.
       </p>
       <a
         href="/"

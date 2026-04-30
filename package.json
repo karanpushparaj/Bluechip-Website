@@ -1,5 +1,5 @@
 {
-  "name": "@figma/my-make-file",
+  "name": "bluechip-website",
   "private": true,
   "version": "0.0.1",
   "type": "module",
@@ -68,6 +68,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.1.12",
+    "@types/node": "^25.6.0",
     "@types/react": "^18.3.1",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "4.7.0",

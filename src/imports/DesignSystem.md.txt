@@ -200,7 +200,7 @@ These are applied via inline `style` props where needed and are not globally dec
 
 ### 4.3 Type Scale
 
-All font sizes and weights are set via inline `style` props to maintain pixel-perfect Figma fidelity. **Tailwind font-size/weight classes are intentionally not used.**
+All font sizes and weights are set via inline `style` props to maintain pixel-perfect Bluechip fidelity. **Tailwind font-size/weight classes are intentionally not used.**
 
 | Role                 | Size     | Weight  |
 |----------------------|----------|---------|

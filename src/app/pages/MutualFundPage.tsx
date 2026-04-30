@@ -112,7 +112,7 @@ export function MutualFundPage() {
   return (
     <div style={{ background: "#f8f9fb", minHeight: "100vh" }}>
       {/* Breadcrumb */}
-      <div className="max-w-[1200px] mx-auto px-8 pt-6 pb-2">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-2">
         <div className="flex items-center gap-2">
           <span
             style={{
@@ -137,7 +137,7 @@ export function MutualFundPage() {
         </div>
       </div>
 
-      <div className="max-w-[1200px] mx-auto px-8 pb-4">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-4">
         <h1
           style={{
             fontFamily: "Plus Jakarta Sans, sans-serif",
@@ -162,8 +162,8 @@ export function MutualFundPage() {
       </div>
 
       {/* Main Content */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-12">
-        <div className="grid grid-cols-[1fr_340px] gap-6">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-[1fr_340px] gap-6">
           {/* Calculator Form */}
           <div
             className="rounded-2xl p-6"
@@ -223,7 +223,7 @@ export function MutualFundPage() {
             </div>
 
             {/* Fund & Scheme Selection */}
-            <div className="grid grid-cols-2 gap-4 mb-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
               <div>
                 <label
                   style={{
@@ -408,7 +408,7 @@ export function MutualFundPage() {
             </div>
 
             {/* Dates */}
-            <div className="grid grid-cols-3 gap-4 mb-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mb-6">
               <div>
                 <label
                   style={{
@@ -842,6 +842,7 @@ export function MutualFundPage() {
                     width: "100%",
                     borderCollapse: "collapse",
                     fontFamily: "Inter, sans-serif",
+                    minWidth: 800,
                   }}
                 >
                   <thead>

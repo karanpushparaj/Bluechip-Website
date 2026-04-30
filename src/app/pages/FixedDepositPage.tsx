@@ -75,7 +75,7 @@ export function FixedDepositPage() {
   return (
     <div style={{ background: "#f8f9fb", minHeight: "100vh" }}>
       {/* Breadcrumb */}
-      <div className="max-w-[1200px] mx-auto px-8 pt-6 pb-2">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-2">
         <div className="flex items-center gap-2">
           <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8" }}>FD & BONDS</span>
           <span style={{ color: "#94a3b8" }}>›</span>
@@ -84,7 +84,7 @@ export function FixedDepositPage() {
       </div>
 
       {/* Page Header */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-4 text-center">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-4 text-center">
         <h1 style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 28, fontWeight: 800, color: "#0f172a", marginBottom: 8 }}>
           Fixed <span style={{ background: "linear-gradient(90deg, #1e40af, #f97316)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>Deposits</span>
         </h1>
@@ -101,53 +101,55 @@ export function FixedDepositPage() {
       </div>
 
       {/* Main Content */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-12">
-        <div className="grid grid-cols-[260px_1fr] gap-6">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-6">
           {/* Scheme List */}
-          <div className="flex flex-col gap-2">
-            <h3 style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 14, fontWeight: 700, color: "#0f172a", marginBottom: 8 }}>
+          <div className="flex flex-col gap-2 overflow-x-auto pb-2 md:pb-0 lg:overflow-visible">
+            <h3 className="font-sans text-sm font-bold text-[#0f172a] mb-2 px-1">
               Available Schemes
             </h3>
-            {schemes.map((s, i) => (
-              <button
-                key={s.id}
-                onClick={() => setSelectedScheme(i)}
-                className="flex items-center justify-between p-4 rounded-xl text-left transition-all"
-                style={{
-                  border: selectedScheme === i ? "none" : "1px solid #e2e8f0",
-                  background: selectedScheme === i
-                    ? "linear-gradient(135deg, #1e40af 0%, #1e1b4b 100%)"
-                    : "white",
-                  cursor: "pointer",
-                }}
-              >
-                <div>
-                  <p
-                    style={{
-                      fontFamily: "Plus Jakarta Sans, sans-serif",
-                      fontSize: 13,
-                      fontWeight: 700,
-                      color: selectedScheme === i ? "white" : "#0f172a",
-                      margin: 0,
-                    }}
-                  >
-                    {s.name}
-                  </p>
-                  <p
-                    style={{
-                      fontFamily: "Inter, sans-serif",
-                      fontSize: 10,
-                      color: selectedScheme === i ? "rgba(255,255,255,0.6)" : "#94a3b8",
-                      margin: 0,
-                      marginTop: 2,
-                    }}
-                  >
-                    {s.rating}
-                  </p>
-                </div>
-                <ChevronRight size={16} color={selectedScheme === i ? "white" : "#94a3b8"} />
-              </button>
-            ))}
+            <div className="flex lg:flex-col gap-2 min-w-max lg:min-w-0">
+              {schemes.map((s, i) => (
+                <button
+                  key={s.id}
+                  onClick={() => setSelectedScheme(i)}
+                  className="flex items-center justify-between p-3 md:p-4 rounded-xl text-left transition-all min-w-[200px] lg:min-w-0"
+                  style={{
+                    border: selectedScheme === i ? "none" : "1px solid #e2e8f0",
+                    background: selectedScheme === i
+                      ? "linear-gradient(135deg, #1e40af 0%, #1e1b4b 100%)"
+                      : "white",
+                    cursor: "pointer",
+                  }}
+                >
+                  <div className="mr-3">
+                    <p
+                      style={{
+                        fontFamily: "Plus Jakarta Sans, sans-serif",
+                        fontSize: 13,
+                        fontWeight: 700,
+                        color: selectedScheme === i ? "white" : "#0f172a",
+                        margin: 0,
+                      }}
+                    >
+                      {s.name}
+                    </p>
+                    <p
+                      style={{
+                        fontFamily: "Inter, sans-serif",
+                        fontSize: 10,
+                        color: selectedScheme === i ? "rgba(255,255,255,0.6)" : "#94a3b8",
+                        margin: 0,
+                        marginTop: 2,
+                      }}
+                    >
+                      {s.rating}
+                    </p>
+                  </div>
+                  <ChevronRight size={16} color={selectedScheme === i ? "white" : "#94a3b8"} className="hidden sm:block" />
+                </button>
+              ))}
+            </div>
           </div>
 
           {/* Rate Table */}
@@ -174,37 +176,39 @@ export function FixedDepositPage() {
                     Regular Citizens
                   </span>
                 </div>
-                <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "Inter, sans-serif" }}>
-                  <thead>
-                    <tr style={{ background: "#f8fafc", borderRadius: 8 }}>
-                      <th style={{ padding: "10px 16px", textAlign: "left", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>Period (Months)</th>
-                      <th colSpan={4} style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>
-                        Non-Cumulative Payout
-                      </th>
-                      <th style={{ padding: "10px 16px", textAlign: "right", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>Cumulative Interest</th>
-                    </tr>
-                    <tr style={{ background: "#f8fafc" }}>
-                      <th style={{ padding: "6px 16px", textAlign: "left", fontSize: 10, color: "#94a3b8" }}></th>
-                      <th style={{ padding: "6px 16px", textAlign: "center", fontSize: 10, color: "#94a3b8" }}>MONTHLY</th>
-                      <th style={{ padding: "6px 16px", textAlign: "center", fontSize: 10, color: "#94a3b8" }}>QUARTERLY</th>
-                      <th style={{ padding: "6px 16px", textAlign: "center", fontSize: 10, color: "#94a3b8" }}>HALF-YEARLY</th>
-                      <th style={{ padding: "6px 16px", textAlign: "center", fontSize: 10, color: "#94a3b8" }}>YEARLY</th>
-                      <th style={{ padding: "6px 16px", textAlign: "right", fontSize: 10, color: "#94a3b8" }}></th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {scheme.regular.map((row, i) => (
-                      <tr key={i} style={{ borderBottom: "1px solid #f1f5f9" }}>
-                        <td style={{ padding: "14px 16px", fontSize: 14, color: "#0f172a" }}>{row.period}</td>
-                        <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.monthly}</td>
-                        <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.quarterly}</td>
-                        <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>–</td>
-                        <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.yearly}</td>
-                        <td style={{ padding: "14px 16px", textAlign: "right", fontSize: 14, fontWeight: 700, color: "#0f172a" }}>{row.cumulative}</td>
+                <div className="overflow-x-auto">
+                  <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "Inter, sans-serif", minWidth: 600 }}>
+                    <thead>
+                      <tr style={{ background: "#f8fafc", borderRadius: 8 }}>
+                        <th style={{ padding: "10px 16px", textAlign: "left", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>Period (Months)</th>
+                        <th colSpan={4} style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>
+                          Non-Cumulative Payout
+                        </th>
+                        <th style={{ padding: "10px 16px", textAlign: "right", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>Cumulative Interest</th>
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
+                      <tr style={{ background: "#f8fafc" }}>
+                        <th style={{ padding: "6px 16px", textAlign: "left", fontSize: 10, color: "#94a3b8" }}></th>
+                        <th style={{ padding: "6px 16px", textAlign: "center", fontSize: 10, color: "#94a3b8" }}>MONTHLY</th>
+                        <th style={{ padding: "6px 16px", textAlign: "center", fontSize: 10, color: "#94a3b8" }}>QUARTERLY</th>
+                        <th style={{ padding: "6px 16px", textAlign: "center", fontSize: 10, color: "#94a3b8" }}>HALF-YEARLY</th>
+                        <th style={{ padding: "6px 16px", textAlign: "center", fontSize: 10, color: "#94a3b8" }}>YEARLY</th>
+                        <th style={{ padding: "6px 16px", textAlign: "right", fontSize: 10, color: "#94a3b8" }}></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {scheme.regular.map((row, i) => (
+                        <tr key={i} style={{ borderBottom: "1px solid #f1f5f9" }}>
+                          <td style={{ padding: "14px 16px", fontSize: 14, color: "#0f172a" }}>{row.period}</td>
+                          <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.monthly}</td>
+                          <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.quarterly}</td>
+                          <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>–</td>
+                          <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.yearly}</td>
+                          <td style={{ padding: "14px 16px", textAlign: "right", fontSize: 14, fontWeight: 700, color: "#0f172a" }}>{row.cumulative}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </div>
 
               {/* Senior Citizens */}
@@ -215,30 +219,32 @@ export function FixedDepositPage() {
                     Senior Citizens*
                   </span>
                 </div>
-                <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "Inter, sans-serif" }}>
-                  <thead>
-                    <tr style={{ background: "#fff7ed" }}>
-                      <th style={{ padding: "10px 16px", textAlign: "left", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>Period (Months)</th>
-                      <th style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>MONTHLY</th>
-                      <th style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>QUARTERLY</th>
-                      <th style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>HALF-YEARLY</th>
-                      <th style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>YEARLY</th>
-                      <th style={{ padding: "10px 16px", textAlign: "right", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>Cumulative Interest</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {scheme.senior.map((row, i) => (
-                      <tr key={i} style={{ borderBottom: "1px solid #fef3e2" }}>
-                        <td style={{ padding: "14px 16px", fontSize: 14, color: "#0f172a" }}>{row.period}</td>
-                        <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.monthly}</td>
-                        <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.quarterly}</td>
-                        <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>–</td>
-                        <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.yearly}</td>
-                        <td style={{ padding: "14px 16px", textAlign: "right", fontSize: 14, fontWeight: 700, color: "#0f172a" }}>{row.cumulative}</td>
+                <div className="overflow-x-auto">
+                  <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "Inter, sans-serif", minWidth: 600 }}>
+                    <thead>
+                      <tr style={{ background: "#fff7ed" }}>
+                        <th style={{ padding: "10px 16px", textAlign: "left", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>Period (Months)</th>
+                        <th style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>MONTHLY</th>
+                        <th style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>QUARTERLY</th>
+                        <th style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>HALF-YEARLY</th>
+                        <th style={{ padding: "10px 16px", textAlign: "center", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>YEARLY</th>
+                        <th style={{ padding: "10px 16px", textAlign: "right", fontSize: 11, fontWeight: 600, color: "#94a3b8" }}>Cumulative Interest</th>
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody>
+                      {scheme.senior.map((row, i) => (
+                        <tr key={i} style={{ borderBottom: "1px solid #fef3e2" }}>
+                          <td style={{ padding: "14px 16px", fontSize: 14, color: "#0f172a" }}>{row.period}</td>
+                          <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.monthly}</td>
+                          <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.quarterly}</td>
+                          <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>–</td>
+                          <td style={{ padding: "14px 16px", textAlign: "center", fontSize: 14, color: "#334155" }}>{row.yearly}</td>
+                          <td style={{ padding: "14px 16px", textAlign: "right", fontSize: 14, fontWeight: 700, color: "#0f172a" }}>{row.cumulative}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </div>
 
               {/* Important Guidelines */}

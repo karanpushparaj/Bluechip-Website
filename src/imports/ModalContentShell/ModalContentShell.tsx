@@ -31,7 +31,7 @@ function Overlay() {
 function Heading() {
   return (
     <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Heading 1">
-      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[24.597px] justify-center leading-[0] not-italic relative shrink-0 text-[#191c1e] text-[17.569px] tracking-[-0.4392px] w-[155.486px]">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[24.597px] justify-center leading-[0] not-italic relative shrink-0 text-[#191c1e] text-[17.569px] tracking-[-0.4392px]">
         <p className="leading-[24.597px]">Returns Calculator</p>
       </div>
     </div>
@@ -78,7 +78,7 @@ function HeaderSection() {
     <div className="relative shrink-0 w-full" data-name="Header Section">
       <div aria-hidden="true" className="absolute border-[rgba(194,198,214,0.2)] border-b-[0.878px] border-solid inset-0 pointer-events-none" />
       <div className="flex flex-row items-center w-full">
-        <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center pb-[21.961px] pt-[21.083px] px-[28.11px] relative w-full">
+        <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center pb-[21.961px] pt-[21.083px] px-5 md:px-[28.11px] relative w-full">
           <Container />
         </div>
       </div>
@@ -100,7 +100,7 @@ function Svg() {
 
 function ImageFill() {
   return (
-    <div className="absolute content-stretch flex flex-col h-[42.166px] items-start justify-center left-0 overflow-clip pl-[187.989px] pr-[7.906px] py-[10.541px] top-0 w-[216.978px]" data-name="image fill">
+    <div className="absolute right-0 top-0 h-[42.166px] flex items-center pr-4" data-name="image fill">
       <Svg />
     </div>
   );
@@ -108,7 +108,7 @@ function ImageFill() {
 
 function Container5() {
   return (
-    <div className="-translate-y-1/2 absolute content-stretch flex flex-col items-start left-[14.93px] overflow-clip right-[36.02px] top-1/2" data-name="Container">
+    <div className="-translate-y-1/2 absolute content-stretch flex flex-col items-start left-[14.93px] overflow-clip right-[40px] top-1/2" data-name="Container">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[21.083px] justify-center leading-[0] not-italic relative shrink-0 text-[#191c1e] text-[14.055px] w-full">
         <p className="leading-[21.083px]">Select Fund House</p>
       </div>
@@ -136,8 +136,8 @@ function Container4() {
 
 function Container3() {
   return (
-    <div className="col-1 content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
-      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase w-[126.418px]">
+    <div className="content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative self-start shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase">
         <p className="leading-[15.812px]">Mutual Fund House</p>
       </div>
       <Container4 />
@@ -159,7 +159,7 @@ function Svg1() {
 
 function ImageFill1() {
   return (
-    <div className="absolute content-stretch flex flex-col h-[42.166px] items-start justify-center left-0 overflow-clip pl-[187.989px] pr-[7.906px] py-[10.541px] top-0 w-[216.978px]" data-name="image fill">
+    <div className="absolute right-0 top-0 h-[42.166px] flex items-center pr-4" data-name="image fill">
       <Svg1 />
     </div>
   );
@@ -167,7 +167,7 @@ function ImageFill1() {
 
 function Container8() {
   return (
-    <div className="-translate-y-1/2 absolute content-stretch flex flex-col items-start left-[14.93px] overflow-clip right-[36.02px] top-1/2" data-name="Container">
+    <div className="-translate-y-1/2 absolute content-stretch flex flex-col items-start left-[14.93px] overflow-clip right-[40px] top-1/2" data-name="Container">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[21.083px] justify-center leading-[0] not-italic relative shrink-0 text-[#191c1e] text-[14.055px] w-full">
         <p className="leading-[21.083px]">Select Scheme</p>
       </div>
@@ -195,8 +195,8 @@ function Container7() {
 
 function Container6() {
   return (
-    <div className="col-2 content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
-      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase w-[84.753px]">
+    <div className="content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative self-start shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase">
         <p className="leading-[15.812px]">Scheme Name</p>
       </div>
       <Container7 />
@@ -206,9 +206,13 @@ function Container6() {
 
 function MutualFundScheme() {
   return (
-    <div className="col-1 gap-x-[14.055249214172363px] gap-y-[14.055249214172363px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[_63.25px] justify-self-stretch relative row-1 self-start shrink-0" data-name="Mutual Fund & Scheme">
-      <Container3 />
-      <Container6 />
+    <div className="flex flex-col sm:flex-row gap-4 justify-self-stretch relative shrink-0 w-full" data-name="Mutual Fund & Scheme">
+      <div className="flex-1">
+        <Container3 />
+      </div>
+      <div className="flex-1">
+        <Container6 />
+      </div>
     </div>
   );
 }
@@ -271,8 +275,8 @@ function Container9() {
 
 function InvestmentAmount() {
   return (
-    <div className="col-1 content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative row-2 self-start shrink-0" data-name="Investment Amount">
-      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase w-[164.71px]">
+    <div className="content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative self-start shrink-0 w-full" data-name="Investment Amount">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase">
         <p className="leading-[15.812px]">Investment Amount (INR)</p>
       </div>
       <Container9 />
@@ -336,8 +340,8 @@ function Input1() {
 
 function Container13() {
   return (
-    <div className="col-1 content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
-      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase w-[62.265px]">
+    <div className="content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative self-start shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase">
         <p className="leading-[15.812px]">Inception</p>
       </div>
       <Input1 />
@@ -401,8 +405,8 @@ function Input2() {
 
 function Container16() {
   return (
-    <div className="col-2 content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
-      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase w-[69.011px]">
+    <div className="content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative self-start shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase">
         <p className="leading-[15.812px]">Start Date</p>
       </div>
       <Input2 />
@@ -466,8 +470,8 @@ function Input3() {
 
 function Container19() {
   return (
-    <div className="col-3 content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
-      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase w-[55.984px]">
+    <div className="content-stretch flex flex-col gap-[5.71px] items-start justify-self-stretch relative self-start shrink-0 w-full" data-name="Container">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[15.812px] justify-center leading-[0] not-italic relative shrink-0 text-[#424653] text-[10.541px] tracking-[0.5271px] uppercase">
         <p className="leading-[15.812px]">End Date</p>
       </div>
       <Input3 />
@@ -477,10 +481,16 @@ function Container19() {
 
 function DateConfiguration() {
   return (
-    <div className="col-1 gap-x-[14.055249214172363px] gap-y-[14.055249214172363px] grid grid-cols-[repeat(3,minmax(0,1fr))] grid-rows-[_63.25px] justify-self-stretch relative row-3 self-start shrink-0" data-name="Date Configuration">
-      <Container13 />
-      <Container16 />
-      <Container19 />
+    <div className="flex flex-col sm:flex-row gap-4 justify-self-stretch relative shrink-0 w-full" data-name="Date Configuration">
+      <div className="flex-1">
+        <Container13 />
+      </div>
+      <div className="flex-1">
+        <Container16 />
+      </div>
+      <div className="flex-1">
+        <Container19 />
+      </div>
     </div>
   );
 }
@@ -536,9 +546,13 @@ function Button2() {
 
 function Actions() {
   return (
-    <div className="col-1 content-stretch flex gap-[14.055px] h-[56.221px] items-center justify-self-stretch pt-[7.028px] relative row-4 shrink-0" data-name="Actions">
-      <Button1 />
-      <Button2 />
+    <div className="flex flex-col sm:flex-row gap-[14.055px] items-stretch sm:items-center justify-self-stretch pt-[7.028px] relative shrink-0 w-full" data-name="Actions">
+      <div className="flex-1">
+        <Button1 />
+      </div>
+      <div className="flex-shrink-0 flex justify-center">
+        <Button2 />
+      </div>
     </div>
   );
 }
@@ -546,7 +560,7 @@ function Actions() {
 function FormSection() {
   return (
     <div className="relative shrink-0 w-full" data-name="Form Section">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid gap-x-[17.569061279296875px] gap-y-[17.569061279296875px] grid grid-cols-[repeat(1,minmax(0,1fr))] grid-rows-[____63.25px_63.25px_63.25px_56.22px] py-[28.11px] px-[28.11px] relative w-full">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid flex flex-col gap-5 py-6 px-5 md:px-[28.11px] relative w-full">
         <MutualFundScheme />
         <InvestmentAmount />
         <DateConfiguration />
@@ -601,7 +615,7 @@ function Container27() {
 function Container29() {
   return (
     <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
-      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[24.597px] justify-center leading-[0] not-italic relative shrink-0 text-[#004baf] text-[15.812px] w-[105.414px]">
+      <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[24.597px] justify-center leading-[0] not-italic relative shrink-0 text-[#004baf] text-[15.812px]">
         <p>
           <span className="leading-[24.597px]">+</span>
           <span className="font-['Plus_Jakarta_Sans:Bold',sans-serif] leading-[24.597px] not-italic">₹</span>
@@ -615,7 +629,7 @@ function Container29() {
 function Overlay1() {
   return (
     <div className="bg-[rgba(0,75,175,0.1)] content-stretch flex flex-col items-start px-[5.271px] py-[1.757px] relative rounded-[5.271px] shrink-0" data-name="Overlay">
-      <div className="bg-clip-text bg-gradient-to-r flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] from-[#1e40af] h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[9.136px] text-[transparent] to-[#f97316] w-[35px]">
+      <div className="bg-clip-text bg-gradient-to-r flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] from-[#1e40af] h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[9.136px] text-[transparent] to-[#f97316]">
         <p className="leading-[13.704px]">+16.8%</p>
       </div>
     </div>
@@ -671,11 +685,17 @@ function AnnualizedXirr() {
 
 function Container24() {
   return (
-    <div className="h-[69.398px] relative shrink-0 w-full" data-name="Container">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid gap-x-[21.082874298095703px] gap-y-[21.082874298095703px] grid grid-cols-[repeat(3,minmax(0,1fr))] grid-rows-[_42.87px] pb-[14.046px] relative size-full">
-        <TotalInvestment />
-        <AbsoluteReturns />
-        <AnnualizedXirr />
+    <div className="relative shrink-0 w-full" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid flex flex-col sm:flex-row gap-6 pb-[14.046px] relative size-full">
+        <div className="flex-1">
+          <TotalInvestment />
+        </div>
+        <div className="flex-1">
+          <AbsoluteReturns />
+        </div>
+        <div className="flex-1">
+          <AnnualizedXirr />
+        </div>
       </div>
     </div>
   );
@@ -694,7 +714,7 @@ function ContextualPerformanceGraphSubtleAccent() {
 function Container33() {
   return (
     <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
-      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[14.055px] justify-center leading-[0] not-italic relative shrink-0 text-[#737785] text-[9.136px] w-[102.515px]">
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium h-[14.055px] justify-center leading-[0] not-italic relative shrink-0 text-[#737785] text-[9.136px]">
         <p className="leading-[13.704px]">Benchmark Perf: 10.2%</p>
       </div>
     </div>
@@ -704,7 +724,7 @@ function Container33() {
 function Container34() {
   return (
     <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="Container">
-      <div className="bg-clip-text bg-gradient-to-r flex flex-col font-['Inter:Semi_Bold',sans-serif] font-semibold from-[#1e40af] h-[14.055px] justify-center leading-[0] not-italic relative shrink-0 text-[9.136px] text-[transparent] to-[#f97316] w-[109.754px]">
+      <div className="bg-clip-text bg-gradient-to-r flex flex-col font-['Inter:Semi_Bold',sans-serif] font-semibold from-[#1e40af] h-[14.055px] justify-center leading-[0] not-italic relative shrink-0 text-[9.136px] text-[transparent] to-[#f97316]">
         <p className="leading-[13.704px]">Outperforming by 2.25%</p>
       </div>
     </div>
@@ -713,8 +733,8 @@ function Container34() {
 
 function Container32() {
   return (
-    <div className="h-[14.055px] relative shrink-0 w-full" data-name="Container">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-start justify-between relative size-full">
+    <div className="relative shrink-0 w-full" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 relative size-full">
         <Container33 />
         <Container34 />
       </div>
@@ -726,7 +746,7 @@ function ResultsSectionHighImpact() {
   return (
     <div className="bg-[#f2f4f6] relative shrink-0 w-full" data-name="Results Section (High Impact)">
       <div aria-hidden="true" className="absolute border-[rgba(194,198,214,0.1)] border-solid border-t-[0.878px] inset-0 pointer-events-none" />
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col gap-[7.028px] items-start pb-[28.11px] pt-[28.988px] px-[28.11px] relative size-full">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col gap-[7.028px] items-start pb-[28.11px] pt-[28.988px] px-5 md:px-[28.11px] relative size-full">
         <Container24 />
         <ContextualPerformanceGraphSubtleAccent />
         <Container32 />
@@ -752,7 +772,7 @@ function Container36() {
 function Container37() {
   return (
     <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal h-[14.055px] justify-center leading-[0] not-italic relative shrink-0 text-[#737785] text-[9.136px] tracking-[-0.2284px] uppercase w-[142.547px]">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal h-[14.055px] justify-center leading-[0] not-italic relative shrink-0 text-[#737785] text-[9.136px] tracking-[-0.2284px] uppercase">
         <p className="leading-[13.704px]">Fiduciary Grade Calculation</p>
       </div>
     </div>
@@ -774,7 +794,7 @@ function Container38() {
   return (
     <div className="relative shrink-0" data-name="Container">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-        <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#737785] text-[9.136px] w-[119px]">
+        <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal h-[14px] justify-center leading-[0] not-italic relative shrink-0 text-[#737785] text-[9.136px]">
           <p className="leading-[13.704px]">Last Updated: Oct 24, 2023</p>
         </div>
       </div>
@@ -787,7 +807,7 @@ function FooterLegal() {
     <div className="bg-[rgba(255,255,255,0.5)] relative shrink-0 w-full" data-name="Footer / Legal">
       <div aria-hidden="true" className="absolute border-[rgba(194,198,214,0.1)] border-solid border-t-[0.878px] inset-0 pointer-events-none" />
       <div className="flex flex-row items-center size-full">
-        <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-between pb-[14.055px] pt-[14.933px] px-[28.11px] relative size-full">
+        <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col sm:flex-row gap-4 items-center justify-between pb-[14.055px] pt-[14.933px] px-5 md:px-[28.11px] relative size-full">
           <Container35 />
           <Container38 />
         </div>

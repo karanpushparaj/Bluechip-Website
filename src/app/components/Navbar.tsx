@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router";
 import { useState, useRef } from "react";
-import logo from "figma:asset/5bb936a66bc42067f91fc1840bd6756920bbe0d8.png";
+import { Menu, X, ChevronDown } from "lucide-react";
+import logo from "../../assets/5bb936a66bc42067f91fc1840bd6756920bbe0d8.png";
 
 type NavLink = {
   label: string;
@@ -45,6 +46,7 @@ const navLinks: NavLink[] = [
 export function Navbar() {
   const location = useLocation();
   const [openMenu, setOpenMenu] = useState<string | null>(null);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const timeoutRef = useRef<ReturnType<
     typeof setTimeout
   > | null>(null);
@@ -63,15 +65,17 @@ export function Navbar() {
 
   return (
     <div className="w-full bg-white shadow-sm relative z-50">
-      <div className="max-w-[1280px] mx-auto px-8 h-[80px] flex items-center justify-between">
+      <div className="max-w-[1280px] mx-auto px-4 md:px-8 h-[80px] flex items-center justify-between">
         <Link to="/" className="flex-shrink-0">
           <img
             src={logo}
             alt="Bluechip Logo"
-            style={{ height: 40, width: "auto" }}
+            className="h-8 md:h-10 w-auto"
           />
         </Link>
-        <nav className="flex items-center gap-6">
+
+        {/* Desktop Nav */}
+        <nav className="hidden lg:flex items-center gap-6">
           {navLinks.map((link) => {
             const isActive =
               location.pathname === link.path ||
@@ -171,7 +175,64 @@ export function Navbar() {
             );
           })}
         </nav>
+
+        {/* Mobile Menu Toggle */}
+        <button 
+          className="lg:hidden p-2 text-[#0f172a] hover:bg-gray-100 rounded-lg transition-colors"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+        >
+          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </button>
       </div>
+
+      {/* Mobile Menu Overlay */}
+      {isMobileMenuOpen && (
+        <div className="lg:hidden fixed inset-0 top-[80px] bg-white z-[100] overflow-y-auto border-t border-gray-100">
+          <div className="p-4 space-y-2">
+            {navLinks.map((link) => (
+              <div key={link.path}>
+                <div 
+                  className="flex items-center justify-between p-3 rounded-lg hover:bg-gray-50 cursor-pointer"
+                  onClick={() => {
+                    if (!link.dropdown) {
+                      setIsMobileMenuOpen(false);
+                    } else {
+                      setOpenMenu(openMenu === link.label ? null : link.label);
+                    }
+                  }}
+                >
+                  <Link 
+                    to={link.path}
+                    className="font-semibold text-[#0f172a] no-underline"
+                    onClick={(e) => {
+                      if (link.dropdown) e.preventDefault();
+                    }}
+                  >
+                    {link.label}
+                  </Link>
+                  {link.dropdown && (
+                    <ChevronDown size={18} className={`transition-transform ${openMenu === link.label ? 'rotate-180' : ''}`} />
+                  )}
+                </div>
+                {link.dropdown && openMenu === link.label && (
+                  <div className="ml-4 pl-4 border-l-2 border-gray-100 space-y-1 my-1">
+                    {link.dropdown.map((sub) => (
+                      <Link
+                        key={sub.path}
+                        to={sub.path}
+                        className="block p-2 text-sm text-[#475569] no-underline hover:text-blue-600"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                      >
+                        {sub.label}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

@@ -1,5 +1,5 @@
 import svgPaths from "./svg-hln3mtpqar";
-import imgBluechipLogo11 from "./5bb936a66bc42067f91fc1840bd6756920bbe0d8.png";
+import imgBluechipLogo11 from "../../assets/5bb936a66bc42067f91fc1840bd6756920bbe0d8.png";
 
 function Container3() {
   return (

@@ -498,14 +498,12 @@ export function HomePage() {
 
       {/* ══════════ 1. HERO SECTION ══════════ */}
       <section
-        className="relative overflow-hidden"
+        className="relative overflow-hidden pt-10 pb-12 lg:pt-[60px] lg:pb-[80px]"
         style={{
           backgroundImage: "linear-gradient(56.98deg, #ffffff 22.6%, #e1edff 100%)",
-          paddingTop: 60,
-          paddingBottom: 80,
         }}
       >
-        <div className="max-w-[1200px] mx-auto px-8 grid grid-cols-2 gap-12 items-start">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 
           {/* Left: Copy */}
           <div>
@@ -523,30 +521,22 @@ export function HomePage() {
             </div>
 
             {/* Headline */}
-            <div style={{ marginBottom: 16 }}>
+            <div className="mb-6 md:mb-10">
               <span
+                className="text-[32px] md:text-[54px] font-extrabold leading-[1.1] block"
                 style={{
                   fontFamily: "Plus Jakarta Sans, sans-serif",
-                  fontSize: 54,
-                  fontWeight: 800,
                   background: "linear-gradient(90deg, #1E40AF 0%, #F97316 100%)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
-                  display: "block",
-                  lineHeight: 1.1,
                 }}
               >
                 Bluechip
               </span>
               <h1
+                className="text-[32px] md:text-[54px] font-extrabold text-[#0f172a] tracking-tight leading-[1.1] md:leading-[60px] m-0"
                 style={{
                   fontFamily: "Plus Jakarta Sans, sans-serif",
-                  fontSize: 54,
-                  fontWeight: 800,
-                  color: "#0f172a",
-                  letterSpacing: -1.5,
-                  lineHeight: "60px",
-                  margin: 0,
                 }}
               >
                 36 Years of Trust &<br />Excellence.
@@ -554,7 +544,7 @@ export function HomePage() {
             </div>
 
             {/* Description */}
-            <p style={{ fontFamily: "Inter, sans-serif", fontSize: 17, color: "#475569", lineHeight: 1.7, marginBottom: 40, maxWidth: 520 }}>
+            <p className="font-sans text-base md:text-[17px] text-[#475569] leading-relaxed mb-8 md:mb-10 max-w-[520px]">
               Invest in your future with India's most trusted financial distributor.
               Access curated Mutual Funds, Corporate FDs, and Government Bonds with expert guidance.
             </p>
@@ -594,11 +584,11 @@ export function HomePage() {
 
           {/* Right: Market Snapshot Mini Card */}
           <div
-            className="rounded-[10px] p-[22px] flex flex-col gap-5"
+            className="rounded-[10px] p-4 md:p-[22px] flex flex-col gap-5 w-full max-w-[520px] mx-auto lg:mx-0"
             style={{
               background: "white",
               border: "1px solid #f1f5f9",
-              boxShadow: "0 3.5px 21px rgba(16,92,171,0.24)",
+              boxShadow: "0 4px 60px rgba(0,0,0,0.05)",
             }}
           >
             {/* Card header */}
@@ -675,8 +665,8 @@ export function HomePage() {
         className="py-16"
         style={{ backgroundImage: "linear-gradient(0deg, #e1edff 16%, #ffffff 100%)" }}
       >
-        <div className="max-w-[1200px] mx-auto px-8">
-          <div className="grid grid-cols-4 gap-6">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {features.map((f) => (
               <div
                 key={f.title}
@@ -724,12 +714,12 @@ export function HomePage() {
 
       {/* ══════════ 3. TRACK REAL-TIME PERFORMANCE ══════════ */}
       <section className="py-20" style={{ background: "white" }}>
-        <div className="max-w-[1200px] mx-auto px-8">
-          <div className="flex items-center justify-between gap-12">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 text-center lg:text-left">
             {/* Left: Text */}
-            <div style={{ width: "55%" }}>
+            <div className="w-full lg:w-[55%]">
               <div
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 mx-auto lg:mx-0"
                 style={{ background: "linear-gradient(90deg, #105CAB 0%, #F97316 100%)" }}
               >
                 <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 11, fontWeight: 800, color: "white", letterSpacing: "1px", textTransform: "uppercase" }}>
@@ -737,25 +727,20 @@ export function HomePage() {
                 </span>
               </div>
               <h2
+                className="text-[32px] md:text-[48px] font-extrabold text-[#0f172a] mb-5 tracking-tight leading-[1.1]"
                 style={{
                   fontFamily: "Plus Jakarta Sans, sans-serif",
-                  fontSize: 48,
-                  fontWeight: 800,
-                  color: "#0f172a",
-                  marginBottom: 20,
-                  lineHeight: 1.1,
-                  letterSpacing: "-1.5px"
                 }}
               >
                 Track Real-Time Performance
               </h2>
-              <p style={{ fontFamily: "Inter, sans-serif", fontSize: 18, color: "#64748b", lineHeight: 1.6, maxWidth: 540 }}>
+              <p className="font-sans text-base md:text-lg text-[#64748b] leading-relaxed mx-auto lg:mx-0 max-w-[540px]">
                 Compare the best-performing funds and calculate potential returns for your portfolio with institutional-grade precision tools.
               </p>
             </div>
 
             {/* Right: Buttons */}
-            <div className="flex flex-col gap-4" style={{ width: "35%" }}>
+            <div className="flex flex-col gap-4 w-full lg:w-[35%]">
               <button
                 onClick={() => setActiveModal("consultation")}
                 className="flex items-center justify-center gap-3 rounded-xl px-8 py-5 transition-all duration-300 hover:scale-[1.02] hover:brightness-110 active:scale-[0.98]"
@@ -807,7 +792,7 @@ export function HomePage() {
             className="rounded-[24px] overflow-hidden"
             style={{ background: "white", border: "1px solid #e2e8f0", boxShadow: "0 1px 40px rgba(31,101,214,0.24)" }}
           >
-            <div className="flex">
+            <div className="flex flex-col xl:flex-row">
 
               {/* Chart Column */}
               <div className="flex-1 p-6 border-r border-[#f1f5f9]">
@@ -854,7 +839,7 @@ export function HomePage() {
               </div>
 
               {/* Stats Column */}
-              <div className="flex flex-col gap-2 px-6 py-10 bg-white" style={{ width: 195 }}>
+              <div className="flex flex-col gap-2 px-6 py-6 xl:py-10 bg-white border-b xl:border-b-0 xl:border-r border-[#f1f5f9] w-full xl:w-[195px]">
                 {marketStats.slice(0, 5).map((s, i) => (
                   <div
                     key={i}
@@ -877,7 +862,7 @@ export function HomePage() {
               </div>
 
               {/* Other Key Indices */}
-              <div className="flex flex-col gap-4 px-6 py-10 rounded-br-[24px] rounded-tr-[24px]" style={{ background: "white", width: 340, boxShadow: "0 1px 2px rgba(0,0,0,0.05)" }}>
+              <div className="flex flex-col gap-4 px-6 py-10 bg-white w-full xl:w-[340px]">
                 <div className="flex items-center gap-2">
                   <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
                     <defs>
@@ -917,8 +902,8 @@ export function HomePage() {
 
       {/* ══════════ 5. BOOK APPOINTMENT + BULLETIN + NEWS ══════════ */}
       <section className="py-16" style={{ background: "#f8f9fb" }}>
-        <div className="max-w-[1200px] mx-auto px-8">
-          <div className="grid grid-cols-3 gap-6 items-stretch">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
 
             {/* ── Book Appointment ── */}
             <div className="relative rounded-[14px] p-[29px] flex flex-col" style={{ background: "white", border: "1px solid #f1f5f9", boxShadow: "0 22px 44px -10px rgba(226,232,240,0.5)" }}>
@@ -1087,11 +1072,11 @@ export function HomePage() {
 
       {/* ══════════ 6. MOBILE APP CTA ══════════ */}
       <section className="py-16" style={{ background: "white" }}>
-        <div className="max-w-[1200px] mx-auto px-8">
-          <div className="flex items-center gap-12">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8">
+          <div className="flex flex-col lg:flex-row items-center gap-12">
 
             {/* Left: Copy */}
-            <div className="flex flex-col gap-7 shrink-0" style={{ width: 370 }}>
+            <div className="flex flex-col gap-7 w-full lg:w-[370px]">
               {/* Badge */}
               <div className="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full" style={{ background: "rgba(30,64,175,0.1)" }}>
                 <svg width="10" height="12" viewBox="0 0 9.33333 11.6667" fill="none">
@@ -1140,9 +1125,9 @@ export function HomePage() {
             </div>
 
             {/* Right: Phone mockups */}
-            <div className="flex-1 flex items-center justify-center">
+            <div className="w-full lg:flex-1 flex items-center justify-center">
               <div
-                className="relative flex items-center justify-center"
+                className="relative flex items-center justify-center scale-[0.6] sm:scale-[0.8] lg:scale-100"
                 style={{ background: "rgba(241,245,249,0.75)", borderRadius: 120, width: 590, height: 320, padding: "0 30px" }}
               >
                 {/* Left phone */}
@@ -1188,10 +1173,9 @@ export function HomePage() {
           onClick={() => setActiveModal(null)}
         >
           <div
-            className="relative rounded-3xl shadow-2xl overflow-auto"
+            className="relative rounded-3xl shadow-2xl overflow-auto w-full"
             style={{
-              width: activeModal === "calculator" ? 520 : activeModal === "bulletin" ? 720 : 1110,
-              maxWidth: "calc(100vw - 48px)",
+              maxWidth: activeModal === "calculator" ? 520 : activeModal === "bulletin" ? 720 : 1110,
               maxHeight: "calc(100vh - 48px)",
             }}
             onClick={(e) => e.stopPropagation()}

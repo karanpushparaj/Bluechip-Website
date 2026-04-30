@@ -87,7 +87,7 @@ export function PolicyPage() {
     <div style={{ background: "#f8f9fb", minHeight: "100vh" }}>
 
       {/* ── Breadcrumb ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pt-6 pb-4">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-4">
         <div className="flex items-center gap-2">
           <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 700, color: "#94a3b8", textTransform: "uppercase", letterSpacing: "0.6px" }}>
             Home
@@ -102,7 +102,7 @@ export function PolicyPage() {
       </div>
 
       {/* ── Hero Card ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-8">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-8">
         <div
           className="relative rounded-[24px] overflow-hidden"
           style={{
@@ -118,16 +118,9 @@ export function PolicyPage() {
             </svg>
           </div>
 
-          <div className="relative flex flex-col gap-5 p-12">
+          <div className="relative flex flex-col gap-5 p-6 md:p-12">
             <h1
-              style={{
-                fontFamily: "Plus Jakarta Sans, sans-serif",
-                fontSize: 48,
-                fontWeight: 700,
-                color: "#0f172a",
-                lineHeight: "1.1",
-                marginBottom: 4,
-              }}
+              className="font-sans text-[32px] md:text-[48px] font-bold text-[#0f172a] leading-[1.1] mb-2"
             >
               Corporate Social
               <br />
@@ -163,8 +156,8 @@ export function PolicyPage() {
         className="w-full"
         style={{ background: "linear-gradient(227.74deg, #ffffff 74.99%, #ecf3ff 98.37%)" }}
       >
-        <div className="max-w-[1200px] mx-auto px-8 py-14">
-          <div className="grid grid-cols-2 gap-16 items-start">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-10 md:py-14">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-start">
 
             {/* Left – Scope text + 2% stat */}
             <div className="flex flex-col gap-6">
@@ -347,7 +340,7 @@ export function PolicyPage() {
         className="w-full"
         style={{ background: "linear-gradient(191.71deg, #ffffff 50.47%, #ecf3ff 86.64%)" }}
       >
-        <div className="max-w-[1200px] mx-auto px-8 py-14">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-10 md:py-14">
 
           {/* Policy Focus Areas */}
           <div className="mb-12">
@@ -374,7 +367,7 @@ export function PolicyPage() {
             </p>
 
             {/* 3×2 grid */}
-            <div className="grid grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {focusAreas.map((area, i) => (
                 <div
                   key={i}
@@ -423,7 +416,7 @@ export function PolicyPage() {
           </div>
 
           {/* Implementation & Governance */}
-          <div className="grid grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* Implementation */}
             <div
               className="rounded-[24px] p-[33px]"
@@ -488,9 +481,9 @@ export function PolicyPage() {
       </div>
 
       {/* ── Constitution of the Committee (dark) ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-8">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-8">
         <div
-          className="relative rounded-[24px] overflow-hidden p-12"
+          className="relative rounded-[24px] overflow-hidden p-6 md:p-12"
           style={{ background: "#0f172a" }}
         >
           {/* Decorative glow */}
@@ -517,7 +510,7 @@ export function PolicyPage() {
             Constitution of the Committee
           </h2>
 
-          <div className="grid grid-cols-3 gap-6 relative">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 relative">
             {committeeMembers.map((m, i) => (
               <div
                 key={i}
@@ -571,18 +564,18 @@ export function PolicyPage() {
       </div>
 
       {/* ── Functions of the Committee ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-8">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-8">
         <div
-          className="rounded-[24px] p-12"
+          className="rounded-[24px] p-6 md:p-12"
           style={{
             background: "white",
             border: "1px solid #e2e8f0",
             boxShadow: "0px 4px 40px 0px rgba(16,92,171,0.24)",
           }}
         >
-          <div className="flex gap-12 items-start">
+          <div className="flex flex-col lg:flex-row gap-12 items-start">
             {/* Left */}
-            <div className="shrink-0 w-[258px]">
+            <div className="shrink-0 w-full lg:w-[258px] text-center lg:text-left">
               <h2
                 style={{
                   fontFamily: "Plus Jakarta Sans, sans-serif",
@@ -668,9 +661,9 @@ export function PolicyPage() {
       </div>
 
       {/* ── Footer CTA ── */}
-      <div className="max-w-[1200px] mx-auto px-8 pb-16">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-16">
         <div
-          className="rounded-[24px] p-12 text-center"
+          className="rounded-[24px] p-8 md:p-12 text-center"
           style={{
             background: "linear-gradient(154.5deg, #105cab 0%, #1e1b4b 100%)",
           }}
