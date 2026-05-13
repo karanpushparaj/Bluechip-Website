@@ -1,8 +1,33 @@
 import { useState, useId } from "react";
 import { Link } from "react-router";
 import svgPaths from "../../imports/Home-2/svg-dv1glotrjh";
-import appSvgPaths from "../../imports/9/svg-ig9iup1og0";
-import { BarChart2, Calculator, X, LayoutGrid } from "lucide-react";
+import {
+  BarChart2,
+  Calculator,
+  X,
+  LayoutGrid,
+  TrendingUp,
+  TrendingDown,
+  Download,
+  ChevronDown,
+  Award,
+  Users,
+  MapPin,
+  Activity,
+  ArrowRight,
+  Wallet,
+  ShieldCheck,
+  Building2,
+  PieChart,
+  Info,
+  ChevronRight,
+  Newspaper,
+  Smartphone,
+  ChevronLeft,
+  Eye,
+  Plus,
+  Check
+} from "lucide-react";
 import MutualFundSection from "../../imports/MutualFundSection/MutualFundSection";
 import ModalContentShell from "../../imports/ModalContentShell/ModalContentShell";
 import MainModalContent from "../../imports/MainModalContent/MainModalContent";
@@ -39,19 +64,19 @@ function MiniNiftyChart() {
     const rect = e.currentTarget.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
-    
+
     // Simple logic to show a value based on X position
     const percent = x / rect.width;
     const baseValue = 23300;
     const range = 200;
     const val = (baseValue + percent * range).toFixed(2);
-    
+
     setHoverData({ x, y, value: val });
   };
 
   return (
-    <div 
-      className="relative w-full bg-[#f8fafc] py-2 rounded-[2px] border border-[#f1f5f9] group cursor-crosshair" 
+    <div
+      className="relative w-full bg-[#f8fafc] py-2 rounded-[2px] border border-[#f1f5f9] group cursor-crosshair"
       style={{ height: 178 }}
       onMouseMove={handleMouseMove}
       onMouseLeave={() => setHoverData(null)}
@@ -93,11 +118,11 @@ function MiniNiftyChart() {
               [245.191, 37.17],
               [319.044, 4.467],
             ] as [number, number][]).map(([cx, cy], i) => (
-              <div 
-                key={i} 
+              <div
+                key={i}
                 className="absolute flex items-center justify-center animate-pop"
-                style={{ 
-                  left: `${(cx / 325.255) * 100}%`, 
+                style={{
+                  left: `${(cx / 325.255) * 100}%`,
                   top: `${(cy / 125.994) * 100}%`,
                   transform: "translate(-50%, -50%)",
                   animationDelay: `${0.8 + i * 0.2}s`
@@ -114,80 +139,18 @@ function MiniNiftyChart() {
       {/* Hover Indicator Line and Tooltip */}
       {hoverData && (
         <>
-          {/* Vertical Line (To Bottom Side) */}
-          <div 
-            className="absolute border-l border-dashed border-[#105CAB] pointer-events-none" 
-            style={{ 
-              left: hoverData.x, 
-              top: hoverData.y, 
-              bottom: 0,
-              zIndex: 20 
-            }}
+          <div
+            className="absolute border-l border-dashed border-[#105CAB] pointer-events-none"
+            style={{ left: hoverData.x, top: 0, bottom: 0, zIndex: 20 }}
           />
-          {/* Horizontal Line (To Left Side) */}
-          <div 
-            className="absolute border-t border-dashed border-[#105CAB] pointer-events-none" 
-            style={{ 
-              left: 0, 
-              width: hoverData.x, 
-              top: hoverData.y,
-              zIndex: 20 
-            }}
-          />
-          {/* Y-Axis Value Badge (Left) */}
-          <div 
-            className="absolute left-[-35px] bg-[#105CAB] text-white text-[8px] px-1 py-0.5 rounded font-bold shadow-md z-30 pointer-events-none"
-            style={{ top: hoverData.y - 6 }}
+          <div
+            className="absolute bg-[#1e293b] text-white px-2 py-1 rounded text-[10px] font-bold pointer-events-none shadow-lg"
+            style={{ left: hoverData.x + 8, top: hoverData.y - 10, zIndex: 30 }}
           >
             {hoverData.value}
           </div>
-          {/* X-Axis Value Badge (Bottom) */}
-          {(() => {
-            const totalMinutes = 375;
-            const currentMinutes = (hoverData.x / (325 * (178/125))) * totalMinutes; // Rough scaling check
-            const h = Math.floor(9 + (currentMinutes + 15) / 60);
-            const m = Math.floor((currentMinutes + 15) % 60);
-            const timeStr = `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}`;
-            return (
-              <div 
-                className="absolute bottom-[-18px] bg-[#105CAB] text-white text-[8px] px-1 py-0.5 rounded font-bold shadow-md z-30 pointer-events-none"
-                style={{ left: hoverData.x - 15 }}
-              >
-                {timeStr}
-              </div>
-            );
-          })()}
-
-          <div 
-            className="absolute w-3 h-3 rounded-full bg-[#105CAB] border border-white shadow-md pointer-events-none flex items-center justify-center"
-            style={{ 
-              left: hoverData.x - 6, 
-              top: hoverData.y - 6,
-              zIndex: 40 
-            }}
-          >
-            <div className="w-1 h-1 rounded-full bg-white opacity-40" />
-          </div>
-
-          <div 
-            className="absolute bg-[#1e293b] text-white px-2 py-1 rounded text-[10px] font-bold pointer-events-none shadow-lg whitespace-nowrap"
-            style={{ 
-              left: hoverData.x + 10, 
-              top: Math.max(10, hoverData.y - 30),
-              zIndex: 30
-            }}
-          >
-            NIFTY: {hoverData.value}
-          </div>
         </>
       )}
-
-      {/* X-axis labels */}
-      <div className="absolute bottom-0 left-8 right-1 flex justify-between text-[7px] text-[#94a3b8] pb-1">
-        {["09:15", "10:30", "12:00", "13:30", "15:30"].map((t) => (
-          <span key={t}>{t}</span>
-        ))}
-      </div>
     </div>
   );
 }
@@ -200,37 +163,32 @@ function MainNiftyChart() {
     const rect = e.currentTarget.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
-    
-    // Simple logic to show a value based on X position
+
     const percent = x / rect.width;
     const baseValue = 23300;
     const range = 250;
     const val = (baseValue + percent * range).toFixed(2);
-    
+
     setHoverData({ x, y, value: val });
   };
 
   return (
-    <div 
-      className="relative ml-12 bg-[#f8fafc] rounded-[16px] border border-[#f1f5f9] group cursor-crosshair" 
+    <div
+      className="relative ml-12 bg-[#f8fafc] rounded-[16px] border border-[#f1f5f9] group cursor-crosshair"
       style={{ height: 256, width: 'calc(100% - 48px)' }}
     >
-      {/* Grid lines */}
       <div className="absolute inset-0 flex flex-col justify-between py-2 pointer-events-none">
         {[0, 1, 2, 3, 4].map((i) => (
           <div key={i} className="w-full border-t border-[rgba(226,232,240,0.5)]" />
         ))}
       </div>
-      {/* Y-axis labels */}
       <div className="absolute left-0 top-0 h-full flex flex-col justify-between pb-8 pt-2 text-[10px] text-[#94a3b8] z-10" style={{ width: 50, paddingLeft: 6 }}>
         {["23,500", "23,450", "23,400", "23,350", "23,300"].map((v) => (
           <span key={v} className="leading-none">{v}</span>
         ))}
       </div>
-      {/* Chart area with padding */}
       <div className="absolute inset-0 pl-12 pt-4 pb-8 pr-1">
-        {/* Relative wrapper to synchronize SVG and absolute-positioned dots/pointers */}
-        <div 
+        <div
           className="relative w-full h-full"
           onMouseMove={handleMouseMove}
           onMouseLeave={() => setHoverData(null)}
@@ -242,33 +200,19 @@ function MainNiftyChart() {
                 <stop offset="100%" stopColor="#BBFFD4" stopOpacity="0.6" />
               </linearGradient>
             </defs>
-            {/* Filled Area */}
-            <path 
-              d={svgPaths.p2716bd00} 
-              fill={`url(#${gradId})`} 
-              className="animate-fade-area"
-            />
-            {/* Main Trend Line */}
-            <path 
-              d={svgPaths.p31f45400} 
-              stroke="#22C55E" 
-              strokeWidth="2.5" 
-              strokeLinecap="round" 
-              strokeLinejoin="round" 
-              className="animate-draw"
-            />
+            <path d={svgPaths.p2716bd00} fill={`url(#${gradId})`} className="animate-fade-area" />
+            <path d={svgPaths.p31f45400} stroke="#22C55E" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="animate-draw" />
           </svg>
 
-          {/* Milestone Dots - High Fidelity circles */}
           <div className="absolute inset-0 pointer-events-none">
             {[
               [0.34, 181.2], [65.6, 147.2], [104.2, 142.7], [186.7, 98.5], [267.3, 80.4], [310.8, 53.2], [490.1, 4.8]
             ].map(([cx, cy], i) => (
-              <div 
-                key={i} 
+              <div
+                key={i}
                 className="absolute flex items-center justify-center animate-pop"
-                style={{ 
-                  left: `${(cx / 491) * 100}%`, 
+                style={{
+                  left: `${(cx / 491) * 100}%`,
                   top: `${(cy / 182) * 100}%`,
                   transform: "translate(-50%, -50%)",
                   animationDelay: `${0.8 + i * 0.15}s`
@@ -280,84 +224,18 @@ function MainNiftyChart() {
             ))}
           </div>
 
-          {/* Hover Indicators - Full Crosshair (X and Y lines) */}
           {hoverData && (
             <>
-            {/* Vertical Line (To Bottom Side) */}
-            <div 
-              className="absolute border-l-2 border-dashed border-[#105CAB] pointer-events-none" 
-              style={{ 
-                left: hoverData.x, 
-                top: hoverData.y, 
-                bottom: 0,
-                zIndex: 20 
-              }}
-            />
-            {/* Horizontal Line (To Left Side) */}
-            <div 
-              className="absolute border-t-2 border-dashed border-[#105CAB] pointer-events-none" 
-              style={{ 
-                left: 0, 
-                width: hoverData.x, 
-                top: hoverData.y,
-                zIndex: 20 
-              }}
-            />
-            {/* Y-Axis Value Badge (Left) */}
-            <div 
-              className="absolute left-[-48px] bg-[#105CAB] text-white text-[10px] px-1.5 py-0.5 rounded font-bold shadow-md z-30 pointer-events-none"
-              style={{ top: hoverData.y - 10 }}
-            >
-              {hoverData.value}
-            </div>
-            {/* X-Axis Value Badge (Bottom) */}
-            {(() => {
-              // Time calculation logic: 09:15 to 15:30 (375 minutes total)
-              const totalMinutes = 375;
-              const currentMinutes = (hoverData.x / 491) * totalMinutes;
-              const h = Math.floor(9 + (currentMinutes + 15) / 60);
-              const m = Math.floor((currentMinutes + 15) % 60);
-              const timeStr = `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}`;
-              return (
-                <div 
-                  className="absolute bottom-[-24px] bg-[#105CAB] text-white text-[10px] px-1.5 py-0.5 rounded font-bold shadow-md z-30 pointer-events-none"
-                  style={{ left: hoverData.x - 20 }}
-                >
-                  {timeStr}
-                </div>
-              );
-            })()}
-              {/* Tracking Dot - High fidelity circle */}
-              <div 
-                className="absolute w-4 h-4 rounded-full bg-[#105CAB] border-2 border-white shadow-lg pointer-events-none flex items-center justify-center"
-                style={{ 
-                  left: hoverData.x - 8, 
-                  top: hoverData.y - 8,
-                  zIndex: 40 
-                }}
-              >
-                <div className="w-1.5 h-1.5 rounded-full bg-white opacity-40" />
+              <div className="absolute border-l-2 border-dashed border-[#105CAB] pointer-events-none" style={{ left: hoverData.x, top: 0, bottom: 0, zIndex: 20 }} />
+              <div className="absolute left-[-48px] bg-[#105CAB] text-white text-[10px] px-1.5 py-0.5 rounded font-bold shadow-md z-30 pointer-events-none" style={{ top: hoverData.y - 10 }}>
+                {hoverData.value}
               </div>
-              <div 
-                className="absolute bg-[#1e293b] text-white px-3 py-1.5 rounded-lg text-xs font-bold pointer-events-none shadow-xl whitespace-nowrap"
-                style={{ 
-                  left: hoverData.x + 15, 
-                  top: Math.max(0, hoverData.y - 45),
-                  zIndex: 30
-                }}
-              >
-                NIFTY: {hoverData.value}
+              <div className="absolute bg-[#1e293b] text-white px-3 py-1.5 rounded-lg text-xs font-bold pointer-events-none shadow-xl whitespace-nowrap" style={{ left: hoverData.x + 15, top: Math.max(0, hoverData.y - 45), zIndex: 40 }}>
+                NIFTY 50: {hoverData.value}
               </div>
             </>
           )}
         </div>
-      </div>
-
-      {/* X-axis */}
-      <div className="absolute bottom-0 left-12 right-2 flex justify-between text-[10px] text-[#94a3b8] pb-1">
-        {["09:15", "10:30", "12:00", "13:30", "15:30"].map((t) => (
-          <span key={t}>{t}</span>
-        ))}
       </div>
     </div>
   );
@@ -366,32 +244,28 @@ function MainNiftyChart() {
 /* ─────────── Feature Cards ─────────── */
 const features = [
   {
-    iconPath: svgPaths.p2e510380,
-    viewBox: "0 0 27.5 21.25",
+    icon: PieChart,
     title: "Mutual Funds",
     desc: "Diversified portfolios managed by experts.",
     link: "/mutual-fund",
     linkText: "Start Investing",
   },
   {
-    iconPath: svgPaths.pc0b5000,
-    viewBox: "0 0 23.75 22.5",
+    icon: Wallet,
     title: "Fixed Deposits",
     desc: "Secure returns with competitive rates.",
     link: "/fd-bonds",
     linkText: "Learn more",
   },
   {
-    iconPath: svgPaths.p15aec574,
-    viewBox: "0 0 16 20",
+    icon: ShieldCheck,
     title: "Insurance",
     desc: "Protect what matters most to you.",
     link: "#",
     linkText: "Secure now",
   },
   {
-    iconPath: svgPaths.p12614000,
-    viewBox: "0 0 21 21",
+    icon: Building2,
     title: "Home advice",
     desc: "Expert guidance for property investments.",
     link: "#",
@@ -409,12 +283,10 @@ function AppPhoneMockup() {
         <div style={{ padding: "18px 8px 4px 8px", display: "flex", alignItems: "flex-start", justifyContent: "space-between" }}>
           <div>
             <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 5, color: "#94a3b8", margin: 0 }}>Total Balance</p>
-            <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 9, fontWeight: 700, color: "#0f172a", margin: 0 }}>$45,230.80</p>
+            <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 9, fontWeight: 700, color: "#0f172a", margin: 0 }}>₹45,230.80</p>
           </div>
           <div style={{ background: "#f1f5f9", borderRadius: 999, width: 17, height: 17, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-            <svg width="10" height="10" viewBox="0 0 16 16" fill="none">
-              <path d={appSvgPaths.p1e1bc980} stroke="#105CAB" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
+            <Eye size={10} color="#105CAB" />
           </div>
         </div>
         {/* Blue profit card */}
@@ -425,10 +297,7 @@ function AppPhoneMockup() {
               <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 8, fontWeight: 700, color: "white", margin: 0 }}>+12.4%</p>
             </div>
             <div style={{ background: "rgba(255,255,255,0.2)", borderRadius: 3, padding: 3, display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <svg width="8" height="5" viewBox="0 0 7 4.33333" fill="none">
-                <path d={appSvgPaths.p2b3f5f80} stroke="white" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M5.16667 0.5H6.5V1.83333" stroke="white" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
+              <TrendingUp size={8} color="white" />
             </div>
           </div>
           <div style={{ display: "flex", alignItems: "flex-end", gap: 2, height: 27 }}>
@@ -445,41 +314,34 @@ function AppPhoneMockup() {
           </div>
           <div style={{ background: "#f8fafc", borderRadius: 5, padding: 5, display: "flex", alignItems: "center", gap: 4, marginBottom: 4 }}>
             <div style={{ background: "rgba(249,115,22,0.2)", borderRadius: 3, width: 16, height: 16, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-              <svg width="11" height="11" viewBox="0 0 16 16" fill="none">
-                <path clipRule="evenodd" d={appSvgPaths.p3217780} fill="#FF6700" fillRule="evenodd" />
-              </svg>
+              <TrendingUp size={11} color="#FF6700" />
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
               <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 6, fontWeight: 700, color: "#0f172a", margin: 0 }}>Growth Fund</p>
               <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 4, color: "#64748b", margin: 0 }}>Mutual Fund</p>
             </div>
             <div style={{ textAlign: "right", flexShrink: 0 }}>
-              <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 6, fontWeight: 700, color: "#0f172a", margin: 0 }}>$12,400</p>
+              <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 6, fontWeight: 700, color: "#0f172a", margin: 0 }}>₹12,400</p>
               <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 4, color: "#10b981", margin: 0 }}>+2.5%</p>
             </div>
           </div>
           <div style={{ background: "#f8fafc", borderRadius: 5, padding: 5, display: "flex", alignItems: "center", gap: 4 }}>
             <div style={{ background: "rgba(30,64,175,0.2)", borderRadius: 3, width: 16, height: 16, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-              <svg width="11" height="11" viewBox="0 0 16 16" fill="none">
-                <path d={appSvgPaths.p228d2a00} fill="#0046FF" />
-              </svg>
+              <TrendingUp size={11} color="#0046FF" />
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
               <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 6, fontWeight: 700, color: "#0f172a", margin: 0 }}>Index Tracker</p>
               <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 4, color: "#64748b", margin: 0 }}>Equity</p>
             </div>
             <div style={{ textAlign: "right", flexShrink: 0 }}>
-              <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 6, fontWeight: 700, color: "#0f172a", margin: 0 }}>$8,200</p>
+              <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 6, fontWeight: 700, color: "#0f172a", margin: 0 }}>₹8,200</p>
               <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 4, color: "#f43f5e", margin: 0 }}>-0.4%</p>
             </div>
           </div>
         </div>
-        {/* Bottom bar + FAB */}
         <div style={{ height: 28, borderTop: "0.5px solid #f1f5f9", position: "relative", display: "flex", alignItems: "center", justifyContent: "center" }}>
           <div style={{ position: "absolute", top: -9, left: "50%", transform: "translateX(-50%)", width: 17, height: 17, background: "#f97316", borderRadius: 999, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 6px -1px rgba(249,115,22,0.3)" }}>
-            <svg width="10" height="10" viewBox="0 0 16 16" fill="none">
-              <path d={appSvgPaths.p34141100} fill="white" />
-            </svg>
+            <Plus size={10} color="white" />
           </div>
         </div>
       </div>
@@ -495,6 +357,14 @@ export function HomePage() {
 
   return (
     <div style={{ background: "#f8f9fb" }}>
+
+      {/* Gradient for Icons */}
+      <svg width="0" height="0" style={{ position: "absolute" }}>
+        <linearGradient id="icon-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stopColor="#1E40AF" />
+          <stop offset="100%" stopColor="#F97316" />
+        </linearGradient>
+      </svg>
 
       {/* ══════════ 1. HERO SECTION ══════════ */}
       <section
@@ -512,9 +382,7 @@ export function HomePage() {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6"
               style={{ background: "rgba(16, 92, 171, 0.1)" }}
             >
-              <svg width="13" height="12" viewBox="0 0 12.833 12.25" fill="none">
-                <path d={svgPaths.p26f9d500} fill="#105CAB" />
-              </svg>
+              <Award size={14} color="#105CAB" />
               <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 13, fontWeight: 600, color: "#1e40af" }}>
                 ESTABLISHED 1989
               </span>
@@ -556,9 +424,7 @@ export function HomePage() {
                 style={{ background: "white", boxShadow: "0 1px 40px rgba(37,119,250,0.2)", border: "1px solid #f1f5f9" }}
               >
                 <div className="w-12 h-12 rounded-full flex items-center justify-center" style={{ background: "#eff6ff" }}>
-                  <svg width="30" height="15" viewBox="0 0 30 15" fill="none">
-                    <path d={svgPaths.p1d03b200} fill="#0D3068" />
-                  </svg>
+                  <Users size={24} color="#0D3068" />
                 </div>
                 <div>
                   <p style={{ fontFamily: "Inter, sans-serif", fontSize: 20, fontWeight: 700, color: "#0f172a", margin: 0 }}>5M+</p>
@@ -570,9 +436,7 @@ export function HomePage() {
                 style={{ background: "white", boxShadow: "0 1px 40px rgba(37,119,250,0.2)", border: "1px solid #f1f5f9" }}
               >
                 <div className="w-12 h-12 rounded-full flex items-center justify-center" style={{ background: "#fff7ed" }}>
-                  <svg width="25" height="25" viewBox="0 0 25 25" fill="none">
-                    <path d={svgPaths.p34a70300} fill="#F97316" />
-                  </svg>
+                  <MapPin size={24} color="#F97316" />
                 </div>
                 <div>
                   <p style={{ fontFamily: "Inter, sans-serif", fontSize: 20, fontWeight: 700, color: "#0f172a", margin: 0 }}>500+</p>
@@ -594,9 +458,7 @@ export function HomePage() {
             {/* Card header */}
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <svg width="16" height="18" viewBox="0 0 18 18" fill="none">
-                  <path d={svgPaths.p30837e80} fill="#0D3068" />
-                </svg>
+                <Activity size={20} color="#0D3068" />
                 <span style={{ fontFamily: "Inter, sans-serif", fontSize: 17, fontWeight: 700, color: "#0f172a" }}>Market Snapshot</span>
               </div>
               <div className="flex bg-[#f1f5f9] p-0.5 rounded-full">
@@ -628,9 +490,7 @@ export function HomePage() {
               <div className="text-right">
                 <p style={{ fontFamily: "Inter, sans-serif", fontSize: 17, fontWeight: 700, color: "#0f172a" }}>23,454.05</p>
                 <div className="flex items-center gap-1 justify-end">
-                  <svg width="7" height="9" viewBox="0 0 9.33 9.33" fill="none">
-                    <path d={svgPaths.p1f49bc80} fill="#059669" />
-                  </svg>
+                  <TrendingUp size={12} color="#059669" />
                   <span style={{ fontFamily: "Inter, sans-serif", fontSize: 10, color: "#059669", fontWeight: 500 }}>102.30 (0.44%)</span>
                 </div>
               </div>
@@ -678,15 +538,7 @@ export function HomePage() {
                   className="flex items-center justify-center rounded-[16px] mb-6"
                   style={{ background: "rgba(43,108,238,0.1)", width: 56, height: 56 }}
                 >
-                  <svg width={f.viewBox.split(" ")[2]} height={f.viewBox.split(" ")[3]} viewBox={f.viewBox} fill="none">
-                    <defs>
-                      <linearGradient id={`iconGrad-${f.title.replace(/\s+/g, "-")}`} x1="0" x2={f.viewBox.split(" ")[2]} y1="0" y2="0" gradientUnits="userSpaceOnUse">
-                        <stop offset="0.3" stopColor="#105CAB" />
-                        <stop offset="1" stopColor="#F47734" />
-                      </linearGradient>
-                    </defs>
-                    <path d={f.iconPath} fill={`url(#iconGrad-${f.title.replace(/\s+/g, "-")})`} />
-                  </svg>
+                  <f.icon size={24} stroke="url(#icon-gradient)" />
                 </div>
                 <h3 style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 20, fontWeight: 700, color: "#111318", marginBottom: 12 }}>
                   {f.title}
@@ -696,15 +548,13 @@ export function HomePage() {
                 </p>
                 <Link
                   to={f.link}
-                  className="flex items-center gap-2 pt-3"
+                  className="flex items-center gap-2 pt-3 group"
                   style={{ textDecoration: "none" }}
                 >
                   <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 14, fontWeight: 700, color: "#4b5563" }}>
                     {f.linkText}
                   </span>
-                  <svg width="11" height="11" viewBox="0 0 10.667 10.667" fill="none">
-                    <path d={svgPaths.p2b41a9d0} fill="#4B5563" />
-                  </svg>
+                  <ArrowRight size={16} className="text-[#4b5563] transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>
             ))}
@@ -780,7 +630,7 @@ export function HomePage() {
             </div>
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full" style={{ background: "#d1fae5" }}>
               <div className="relative flex items-center justify-center w-2 h-2">
-                <div className="absolute inset-0 rounded-full opacity-75" style={{ background: "#34d399" }} />
+                <div className="absolute inset-0 rounded-full opacity-75 animate-ping" style={{ background: "#34d399" }} />
                 <div className="rounded-full w-2 h-2" style={{ background: "#10b981" }} />
               </div>
               <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 500, color: "#047857" }}>LIVE MARKET</span>
@@ -803,16 +653,14 @@ export function HomePage() {
                     <div className="flex items-center gap-2 mt-1">
                       <p style={{ fontFamily: "Inter, sans-serif", fontSize: 24, fontWeight: 700, color: "#0f172a" }}>23,454.05</p>
                       <div className="flex items-center gap-1">
-                        <svg width="9" height="9" viewBox="0 0 9.33 9.33" fill="none">
-                          <path d={svgPaths.p1f49bc80} fill="#059669" />
-                        </svg>
+                        <TrendingUp size={14} color="#059669" />
                         <span style={{ fontFamily: "Inter, sans-serif", fontSize: 14, color: "#059669", fontWeight: 500 }}>102.30 (0.44%)</span>
                       </div>
                     </div>
                   </div>
                   <div className="flex flex-col items-end gap-2">
                     <button
-                      className="px-4 py-2 rounded-[16px] text-white"
+                      className="px-4 py-2 rounded-[16px] text-white transition-opacity hover:opacity-90"
                       style={{
                         backgroundImage: "linear-gradient(153deg, #105cab, #1e1b4b)",
                         fontFamily: "Inter, sans-serif",
@@ -864,15 +712,7 @@ export function HomePage() {
               {/* Other Key Indices */}
               <div className="flex flex-col gap-4 px-6 py-10 bg-white w-full xl:w-[340px]">
                 <div className="flex items-center gap-2">
-                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                    <defs>
-                      <linearGradient id="indicesIcon2" x1="0" x2="18" y1="9" y2="9" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#1E40AF" />
-                        <stop offset="1" stopColor="#F97316" />
-                      </linearGradient>
-                    </defs>
-                    <path d={svgPaths.p4c2b800} fill="url(#indicesIcon2)" />
-                  </svg>
+                  <Activity size={20} className="text-[#105CAB]" />
                   <p style={{ fontFamily: "Inter, sans-serif", fontSize: 16, fontWeight: 700, color: "#0f172a" }}>Other Key Indices</p>
                 </div>
                 {keyIndices.map((idx, j) => (
@@ -890,9 +730,7 @@ export function HomePage() {
 
           {/* Disclaimer */}
           <div className="flex items-center justify-center gap-2 mt-4">
-            <svg width="13" height="12" viewBox="0 0 12.833 12.25" fill="none">
-              <path d={svgPaths.p26f9d500} fill="#94A3B8" />
-            </svg>
+            <Info size={12} color="#94A3B8" />
             <p style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#64748b", textAlign: "center" }}>
               Market data is delayed by 15 minutes. Data provided for informational purposes only.
             </p>
@@ -928,7 +766,7 @@ export function HomePage() {
                 </div>
 
                 {/* Mobile + City */}
-                <div className="grid grid-cols-2" style={{ gap: 17 }}>
+                <div className="grid grid-cols-1 sm:grid-cols-2" style={{ gap: 17 }}>
                   <div className="relative" style={{ height: 70 }}>
                     <span style={{ position: "absolute", top: 8, left: 3, fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 12, fontWeight: 600, color: "#334155", zIndex: 1 }}>Mobile Number</span>
                     <input
@@ -954,9 +792,7 @@ export function HomePage() {
                   <span style={{ position: "absolute", top: 8, left: 3, fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 12, fontWeight: 600, color: "#334155", zIndex: 1 }}>Investment Interest</span>
                   <div className="absolute flex items-center justify-between" style={{ top: 23, left: 0, right: 0, height: 47, borderRadius: 21, border: "0.87px solid #e2e8f0", background: "white", padding: "0 15px", cursor: "pointer" }}>
                     <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 14, color: "#0f172a" }}>Select an option</span>
-                    <svg width="21" height="21" viewBox="0 0 20.88 20.88" fill="none">
-                      <path d={svgPaths.p279da680} stroke="#6B7280" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.57" />
-                    </svg>
+                    <ChevronDown size={18} color="#6B7280" />
                   </div>
                 </div>
 
@@ -985,7 +821,7 @@ export function HomePage() {
               <div className="relative flex flex-col gap-5 flex-1">
                 {/* badge */}
                 <div className="inline-flex items-center gap-2 self-start rounded-full px-3 py-1" style={{ background: "rgba(255,255,255,0.2)" }}>
-                  <div className="rounded-full shrink-0" style={{ background: "#f97316", width: 8, height: 8 }} />
+                  <div className="rounded-full shrink-0 animate-pulse" style={{ background: "#f97316", width: 8, height: 8 }} />
                   <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 12, fontWeight: 700, color: "white", letterSpacing: "1.2px", textTransform: "uppercase" }}>New Edition Available</span>
                 </div>
 
@@ -1002,18 +838,10 @@ export function HomePage() {
               <div className="relative mt-5">
                 <button
                   onClick={() => setActiveModal("bulletin")}
-                  className="w-full flex items-center justify-center gap-2 rounded-[24px]"
+                  className="w-full flex items-center justify-center gap-2 rounded-[24px] group"
                   style={{ background: "white", border: "none", height: 64, cursor: "pointer", boxShadow: "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1)" }}
                 >
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <defs>
-                      <linearGradient id="dlBtnGrad" x1="0" x2="16" y1="8" y2="8" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#1E40AF" />
-                        <stop offset="1" stopColor="#F97316" />
-                      </linearGradient>
-                    </defs>
-                    <path d={svgPaths.p1c92c780} fill="url(#dlBtnGrad)" />
-                  </svg>
+                  <Download size={20} className="text-[#105CAB] group-hover:scale-110 transition-transform" />
                   <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 16, fontWeight: 700, background: "linear-gradient(90deg, #1e40af, #f97316)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
                     Download Copy
                   </span>
@@ -1022,8 +850,8 @@ export function HomePage() {
 
               {/* View Previous Editions */}
               <div className="py-5 text-center">
-                <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 14, fontWeight: 700, color: "white", cursor: "pointer" }}>
-                  View Previous Editions
+                <span className="flex items-center justify-center gap-1 group" style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 14, fontWeight: 700, color: "white", cursor: "pointer" }}>
+                  View Previous Editions <ChevronRight size={14} className="group-hover:translate-x-0.5 transition-transform" />
                 </span>
               </div>
             </div>
@@ -1032,15 +860,7 @@ export function HomePage() {
             <div className="rounded-[24px] flex flex-col gap-4" style={{ background: "white", border: "1px solid #e2e8f0", padding: 25 }}>
               {/* header */}
               <div className="flex items-center gap-2">
-                <svg width="17" height="17" viewBox="0 0 17 17" fill="none">
-                  <defs>
-                    <linearGradient id="newsIconGrad" x1="0" x2="17" y1="8.5" y2="8.5" gradientUnits="userSpaceOnUse">
-                      <stop stopColor="#1E40AF" />
-                      <stop offset="1" stopColor="#F97316" />
-                    </linearGradient>
-                  </defs>
-                  <path d={svgPaths.p26742100} fill="url(#newsIconGrad)" />
-                </svg>
+                <Newspaper size={20} className="text-[#105CAB]" />
                 <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 14, fontWeight: 700, color: "#0f172a" }}>Market News</span>
               </div>
 
@@ -1079,9 +899,8 @@ export function HomePage() {
             <div className="flex flex-col gap-7 w-full lg:w-[370px]">
               {/* Badge */}
               <div className="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full" style={{ background: "rgba(30,64,175,0.1)" }}>
-                <svg width="10" height="12" viewBox="0 0 9.33333 11.6667" fill="none">
-                  <path d={appSvgPaths.pf270e00} fill="#105CAB" />
-                </svg>
+                <ShieldCheck size={14} color="#105CAB" />
+
                 <span style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 10, fontWeight: 600, color: "#105cab" }}>
                   Secure. Fast. Global.
                 </span>
@@ -1140,16 +959,12 @@ export function HomePage() {
                   <div style={{ position: "absolute", bottom: 58, left: -70, background: "white", borderRadius: 7, padding: "7px 10px", boxShadow: "0 10px 20px -5px rgba(0,0,0,0.22)", border: "0.4px solid #f1f5f9", zIndex: 10, minWidth: 80 }}>
                     <div style={{ display: "flex", alignItems: "center", gap: 5, marginBottom: 3 }}>
                       <div style={{ background: "#d1fae5", borderRadius: 3, padding: 3, display: "flex", alignItems: "center", justifyContent: "center" }}>
-                        <svg width="8" height="8" viewBox="0 0 7 5.66667" fill="none">
-                          <path d={appSvgPaths.p24e9d700} stroke="#00AF56" strokeLinecap="round" strokeLinejoin="round" />
-                          <path d={appSvgPaths.p3ebf5d80} stroke="#00AF56" strokeLinecap="round" strokeLinejoin="round" />
-                          <path d={appSvgPaths.p33d3fa00} stroke="#00AF56" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
+                        <Check size={8} color="#00AF56" />
                       </div>
                       <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 5, fontWeight: 700, color: "#0f172a", margin: 0 }}>Dividend Paid</p>
                     </div>
                     <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 5, color: "#64748b", margin: 0, lineHeight: "7px" }}>
-                      You just received <span style={{ fontWeight: 700, color: "#10b981" }}>$142.50</span>
+                      You just received <span style={{ fontWeight: 700, color: "#10b981" }}>₹142.50</span>
                     </p>
                     <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 4, color: "#94a3b8", margin: "2px 0 0" }}>Tap your NFT today.</p>
                   </div>

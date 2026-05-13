@@ -190,7 +190,7 @@ function Heading1() {
   return (
     <div className="content-stretch flex flex-col items-start relative shrink-0 w-[61.635px]" data-name="Heading 3">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[11.582px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[8.273px] w-full">
-        <p className="leading-[11.582px]">$45,230.80</p>
+        <p className="leading-[11.582px]">₹45,230.80</p>
       </div>
     </div>
   );
@@ -433,7 +433,7 @@ function Container27() {
   return (
     <div className="content-stretch flex flex-col items-end relative shrink-0 w-[32.265px]" data-name="Container">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[8.273px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[5.791px] text-right w-[32.265px]">
-        <p className="leading-[8.273px]">$12,400</p>
+        <p className="leading-[8.273px]">₹12,400</p>
       </div>
     </div>
   );
@@ -533,7 +533,7 @@ function Container34() {
   return (
     <div className="content-stretch flex flex-col items-end relative shrink-0 w-full" data-name="Container">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[8.273px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[5.791px] text-right w-full">
-        <p className="leading-[8.273px]">$8,200</p>
+        <p className="leading-[8.273px]">₹8,200</p>
       </div>
     </div>
   );
@@ -729,7 +729,7 @@ function BackgroundBorder() {
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] h-[13.237px] justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[4.964px] w-[60.311px]">
         <p className="mb-0">
           <span className="leading-[6.618px]">{`You just received `}</span>
-          <span className="font-['Plus_Jakarta_Sans:Bold',sans-serif] leading-[6.618px] not-italic text-[#10b981]">$142.50</span>
+          <span className="font-['Plus_Jakarta_Sans:Bold',sans-serif] leading-[6.618px] not-italic text-[#10b981]">₹142.50</span>
         </p>
         <p className="leading-[6.618px]">from your Tech Index.</p>
       </div>
@@ -760,7 +760,7 @@ function Heading4() {
   return (
     <div className="content-stretch flex flex-col items-start relative shrink-0 w-[46.829px]" data-name="Heading 3">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[8.8px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[6.286px] w-full">
-        <p className="leading-[8.8px]">$45,230.80</p>
+        <p className="leading-[8.8px]">₹45,230.80</p>
       </div>
     </div>
   );
@@ -1003,7 +1003,7 @@ function Container56() {
   return (
     <div className="content-stretch flex flex-col items-end relative shrink-0 w-[24.514px]" data-name="Container">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[6.286px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[4.4px] text-right w-[24.514px]">
-        <p className="leading-[6.286px]">$12,400</p>
+        <p className="leading-[6.286px]">₹12,400</p>
       </div>
     </div>
   );
@@ -1103,7 +1103,7 @@ function Container63() {
   return (
     <div className="content-stretch flex flex-col items-end relative shrink-0 w-full" data-name="Container">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[6.286px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[4.4px] text-right w-full">
-        <p className="leading-[6.286px]">$8,200</p>
+        <p className="leading-[6.286px]">₹8,200</p>
       </div>
     </div>
   );
@@ -1259,7 +1259,7 @@ function Heading7() {
   return (
     <div className="content-stretch flex flex-col items-start relative shrink-0 w-[46.829px]" data-name="Heading 3">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[8.8px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[6.286px] w-full">
-        <p className="leading-[8.8px]">$45,230.80</p>
+        <p className="leading-[8.8px]">₹45,230.80</p>
       </div>
     </div>
   );
@@ -1502,7 +1502,7 @@ function Container83() {
   return (
     <div className="content-stretch flex flex-col items-end relative shrink-0 w-[24.514px]" data-name="Container">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[6.286px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[4.4px] text-right w-[24.514px]">
-        <p className="leading-[6.286px]">$12,400</p>
+        <p className="leading-[6.286px]">₹12,400</p>
       </div>
     </div>
   );
@@ -1602,7 +1602,7 @@ function Container90() {
   return (
     <div className="content-stretch flex flex-col items-end relative shrink-0 w-full" data-name="Container">
       <div className="flex flex-col font-['Plus_Jakarta_Sans:Bold',sans-serif] h-[6.286px] justify-center leading-[0] not-italic relative shrink-0 text-[#0f172a] text-[4.4px] text-right w-full">
-        <p className="leading-[6.286px]">$8,200</p>
+        <p className="leading-[6.286px]">₹8,200</p>
       </div>
     </div>
   );

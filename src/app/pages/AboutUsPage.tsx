@@ -1,3 +1,16 @@
+import { 
+  BarChart3, 
+  Wallet, 
+  Heart, 
+  Activity, 
+  Landmark, 
+  Home, 
+  ShieldCheck, 
+  History, 
+  Users, 
+  Globe,
+  ChevronRight
+} from "lucide-react";
 import svgPaths from "../../imports/AboutUs-1-1/svg-l0tlhtsrg9";
 
 /* ─── Data ─── */
@@ -10,38 +23,32 @@ const stats = [
 
 const services = [
   {
-    iconPath: svgPaths.p16cee90,
-    viewBox: "0 0 20 22.5",
+    icon: BarChart3,
     title: "Fixed Income",
     desc: "Diversified portfolio solutions and securities with controlled outcomes on Net.",
   },
   {
-    iconPath: svgPaths.p1430df00,
-    viewBox: "0 0 25 15",
+    icon: Wallet,
     title: "Mutual Funds",
     desc: "Critical selection of funds of great quality in equity and debt funds aligned with your specific risk/time.",
   },
   {
-    iconPath: svgPaths.p1f8309a0,
-    viewBox: "0 0 20 25",
+    icon: Heart,
     title: "Life Insurance",
     desc: "Manages protection plans and wealth to ensure premiums, and policy, and protection plans.",
   },
   {
-    iconPath: svgPaths.p30b4c680,
-    viewBox: "0 0 20 25",
+    icon: Activity,
     title: "Health Insurance",
     desc: "Premium medical coverage solutions for individuals and families from India's leading health providers.",
   },
   {
-    iconPath: svgPaths.p34a70300,
-    viewBox: "0 0 25 25",
+    icon: Landmark,
     title: "GOI Bonds",
     desc: "Direct access to Government of India's various bond and capital plus investments for maximum security.",
   },
   {
-    iconPath: svgPaths.p28f65780,
-    viewBox: "0 0 25 22.5",
+    icon: Home,
     title: "Real Estate Advice",
     desc: "Institutional grade insights on property investments and strategic portfolio advisory.",
   },
@@ -81,9 +88,7 @@ export function AboutUsPage() {
           >
             Home
           </span>
-          <svg width="5" height="9" viewBox="0 0 5.697 9.131" fill="none">
-            <path d={svgPaths.p2ef38080} stroke="#94a3b8" strokeWidth="1.6" />
-          </svg>
+          <ChevronRight size={14} color="#94a3b8" />
           <span
             style={{
               fontFamily: "Inter, sans-serif",
@@ -128,6 +133,7 @@ export function AboutUsPage() {
                 backdropFilter: "blur(2px)",
               }}
             >
+              <History size={14} className="mr-2 text-[#105cab]" />
               <span
                 style={{
                   fontFamily: "Plus Jakarta Sans, sans-serif",
@@ -182,6 +188,7 @@ export function AboutUsPage() {
                 className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full mb-5"
                 style={{ background: "#dcfce7" }}
               >
+                <Users size={12} className="text-[#15803d]" />
                 <span
                   style={{
                     fontFamily: "Inter, sans-serif",
@@ -290,15 +297,7 @@ export function AboutUsPage() {
                 className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
                 style={{ background: "#eff6ff" }}
               >
-                <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
-                  <defs>
-                    <linearGradient id="visionGrad" x1="0" y1="0" x2="1" y2="0">
-                      <stop stopColor="#1e40af" />
-                      <stop offset="1" stopColor="#f97316" />
-                    </linearGradient>
-                  </defs>
-                  <path d={svgPaths.p1f8309a0} fill="url(#visionGrad)" />
-                </svg>
+                <Globe size={22} className="text-[#1e40af]" />
               </div>
               <h3
                 style={{
@@ -331,15 +330,7 @@ export function AboutUsPage() {
                 className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
                 style={{ background: "#eff6ff" }}
               >
-                <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
-                  <defs>
-                    <linearGradient id="strengthGrad" x1="0" y1="0" x2="1" y2="0">
-                      <stop stopColor="#1e40af" />
-                      <stop offset="1" stopColor="#f97316" />
-                    </linearGradient>
-                  </defs>
-                  <path d={svgPaths.p30b4c680} fill="url(#strengthGrad)" />
-                </svg>
+                <ShieldCheck size={22} className="text-[#1e40af]" />
               </div>
               <h3
                 style={{
@@ -416,7 +407,12 @@ export function AboutUsPage() {
                 style={{ background: "#f8fafc", border: "1px solid rgba(194,198,214,0.2)" }}
               >
                 <div className="mb-4">
-                  <GradIcon pathD={svc.iconPath} viewBox={svc.viewBox} uid={`svc${i}`} />
+                  <div
+                    className="w-11 h-11 rounded-xl flex items-center justify-center shrink-0"
+                    style={{ background: "white", border: "1px solid #e2e8f0" }}
+                  >
+                    <svc.icon size={22} className="text-[#105cab]" />
+                  </div>
                 </div>
                 <h3
                   style={{
@@ -450,9 +446,7 @@ export function AboutUsPage() {
             className="w-16 h-16 rounded-full mx-auto flex items-center justify-center mb-6"
             style={{ background: "rgba(255,255,255,0.1)" }}
           >
-            <svg width="24" height="31.5" viewBox="0 0 24 31.5" fill="none">
-              <path d={svgPaths.p415fb40} fill="white" />
-            </svg>
+            <ShieldCheck size={32} color="white" />
           </div>
           <h2
             style={{

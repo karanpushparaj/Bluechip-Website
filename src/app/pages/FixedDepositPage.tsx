@@ -78,7 +78,7 @@ export function FixedDepositPage() {
       <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-2">
         <div className="flex items-center gap-2">
           <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8" }}>FD & BONDS</span>
-          <span style={{ color: "#94a3b8" }}>›</span>
+          <ChevronRight size={12} color="#94a3b8" />
           <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 600, color: "#94a3b8" }}>FIXED DEPOSIT</span>
         </div>
       </div>

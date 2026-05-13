@@ -14,6 +14,7 @@ import {
   Download,
   TrendingUp,
   ChevronDown,
+  ChevronRight,
 } from "lucide-react";
 import { Link } from "react-router";
 
@@ -80,13 +81,22 @@ const mutualFunds = [
   "Bluechip Small Cap Fund",
   "Bluechip Flexi Cap Fund",
   "Bluechip ELSS Fund",
+  "Bluechip Multi Cap Fund",
+  "Bluechip Value Fund",
+  "Bluechip Focused Fund",
+  "Bluechip Banking & Financial Services Fund",
+  "Bluechip Technology Fund",
+  "Bluechip Liquid Fund",
+  "Bluechip Corporate Bond Fund",
 ];
 
 const schemes = [
   "Direct Plan - Growth",
   "Regular Plan - Growth",
-  "Direct Plan - IDCW",
-  "Regular Plan - IDCW",
+  "Direct Plan - IDCW (Payout)",
+  "Regular Plan - IDCW (Payout)",
+  "Direct Plan - IDCW (Reinvestment)",
+  "Regular Plan - IDCW (Reinvestment)",
 ];
 
 export function MutualFundPage() {
@@ -114,26 +124,11 @@ export function MutualFundPage() {
       {/* Breadcrumb */}
       <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-2">
         <div className="flex items-center gap-2">
-          <span
-            style={{
-              fontFamily: "Inter, sans-serif",
-              fontSize: 12,
-              color: "#94a3b8",
-            }}
-          >
-            MUTUAL FUND
-          </span>
-          <span style={{ color: "#94a3b8" }}>›</span>
-          <span
-            style={{
-              fontFamily: "Inter, sans-serif",
-              fontSize: 12,
-              color: "#94a3b8",
-              fontWeight: 600,
-            }}
-          >
-            RETURN CALCULATOR
-          </span>
+          <Link to="/" style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8", textDecoration: "none" }}>HOME</Link>
+          <ChevronRight size={12} color="#94a3b8" />
+          <Link to="/mutual-fund" style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8", textDecoration: "none" }}>MUTUAL FUND</Link>
+          <ChevronRight size={12} color="#94a3b8" />
+          <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 600, color: "#1e40af" }}>RETURN CALCULATOR</span>
         </div>
       </div>
 
@@ -163,7 +158,7 @@ export function MutualFundPage() {
 
       {/* Main Content */}
       <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-12">
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_340px] gap-6">
+        <div className={`grid grid-cols-1 ${calculated ? "lg:grid-cols-[1fr_340px]" : "lg:grid-cols-1 max-w-3xl mx-auto"} gap-6`}>
           {/* Calculator Form */}
           <div
             className="rounded-2xl p-6"
@@ -542,8 +537,9 @@ export function MutualFundPage() {
           </div>
 
           {/* Estimated Performance Card */}
-          <div
-            className="rounded-2xl p-5 flex flex-col"
+          {calculated && (
+            <div
+              className="rounded-2xl p-5 flex flex-col animate-fade-in"
             style={{
               background:
                 "#0F172A",
@@ -585,7 +581,7 @@ export function MutualFundPage() {
                   ₹14,82,492
                 </p>
                 <span
-                  className="px-2 py-1 rounded-md"
+                  className="px-2 py-1 rounded-md flex items-center gap-1"
                   style={{
                     background: "#22c55e",
                     fontFamily: "Inter, sans-serif",
@@ -594,6 +590,7 @@ export function MutualFundPage() {
                     color: "white",
                   }}
                 >
+                  <TrendingUp size={12} />
                   +28.4%
                 </span>
               </div>
@@ -749,12 +746,15 @@ export function MutualFundPage() {
               </div>
             </div>
           </div>
+          )}
         </div>
 
         {/* Results Table Section */}
-        <div
-          className="mt-6 rounded-2xl"
-          style={{
+        {calculated && (
+          <div className="animate-fade-in">
+            <div
+              className="mt-6 rounded-2xl"
+              style={{
             background: "white",
             border: "1px solid rgba(194,198,214,0.2)",
             boxShadow: "0 2px 12px rgba(0,0,0,0.04)",
@@ -1079,7 +1079,9 @@ export function MutualFundPage() {
               </div>
             </div>
           )}
-        </div>
+          </div>
+          </div>
+        )}
       </div>
     </div>
   );

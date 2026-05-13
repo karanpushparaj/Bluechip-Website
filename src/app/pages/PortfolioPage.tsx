@@ -1,5 +1,7 @@
+import React from "react";
 import { PieChart, Pie, Cell, BarChart, Bar, XAxis, YAxis, ResponsiveContainer, Tooltip } from "recharts";
-import { Download, ChevronDown, TrendingUp } from "lucide-react";
+import { Download, ChevronDown, TrendingUp, ChevronRight } from "lucide-react";
+import { Link } from "react-router";
 
 const assetAllocationData = [
   { name: "Corporate", value: 72.4, color: "#1e40af" },
@@ -31,15 +33,29 @@ const sectorAllocation = [
   { name: "Energy", value: 18, color: "#93c5fd" },
 ];
 
+const CATEGORIES = ["Equity", "Debt", "Hybrid", "Solution Oriented", "Other"];
+const SUB_CATEGORIES = ["Large Cap", "Mid Cap", "Small Cap", "Flexi Cap", "ELSS", "Dynamic Bond", "Liquid", "Corporate Bond", "Money Market"];
+const TYPES = ["Open Ended", "Close Ended", "Interval"];
+const AMCS = ["360 ONE Mutual Fund", "Abakkus Mutual Fund", "Axis Mutual Fund", "Nippon India Mutual Fund", "SBI Mutual Fund", "Tata Mutual Fund", "UTI Mutual Fund", "ICICI Prudential Mutual Fund"];
+const SCHEMES = ["Growth-Plan", "Dividend-Plan", "Direct Plan - Growth", "Regular Plan - Growth", "Direct Plan - IDCW", "Regular Plan - IDCW"];
+
 export function PortfolioPage() {
+  const [showResults, setShowResults] = React.useState(false);
+  const [selectedCategory, setSelectedCategory] = React.useState("Debt");
+  const [selectedSubCategory, setSelectedSubCategory] = React.useState("Dynamic Bond");
+  const [selectedType, setSelectedType] = React.useState("Open Ended");
+  const [selectedAMC, setSelectedAMC] = React.useState("360 ONE Mutual Fund");
+  const [selectedScheme, setSelectedScheme] = React.useState("Growth-Plan");
+
   return (
     <div style={{ background: "#f8f9fb", minHeight: "100vh" }}>
-      {/* Breadcrumb */}
       <div className="max-w-[1200px] mx-auto px-4 md:px-8 pt-6 pb-2">
         <div className="flex items-center gap-2">
-          <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8" }}>MUTUAL FUND</span>
-          <span style={{ color: "#94a3b8" }}>›</span>
-          <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 600, color: "#94a3b8" }}>PORTFOLIO</span>
+          <Link to="/" style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8", textDecoration: "none" }}>HOME</Link>
+          <ChevronRight size={12} color="#94a3b8" />
+          <Link to="/mutual-fund" style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8", textDecoration: "none" }}>MUTUAL FUND</Link>
+          <ChevronRight size={12} color="#94a3b8" />
+          <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 600, color: "#1e40af" }}>PORTFOLIO</span>
         </div>
       </div>
 
@@ -58,14 +74,22 @@ export function PortfolioPage() {
           className="rounded-xl p-4"
           style={{ background: "white", border: "1px solid rgba(194,198,214,0.2)" }}
         >
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:flex items-center gap-4">
-            {["Category", "Sub-Category", "Type", "Mutual Fund Name", "Scheme"].map((f) => (
-              <div key={f} className="flex-1">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 items-center gap-4">
+            {[
+              { label: "Category", options: CATEGORIES, value: selectedCategory, setter: setSelectedCategory },
+              { label: "Sub-Category", options: SUB_CATEGORIES, value: selectedSubCategory, setter: setSelectedSubCategory },
+              { label: "Type", options: TYPES, value: selectedType, setter: setSelectedType },
+              { label: "Mutual Fund Name", options: AMCS, value: selectedAMC, setter: setSelectedAMC },
+              { label: "Scheme", options: SCHEMES, value: selectedScheme, setter: setSelectedScheme }
+            ].map((f) => (
+              <div key={f.label} className="flex-1">
                 <label style={{ fontFamily: "Inter, sans-serif", fontSize: 10, fontWeight: 600, color: "#94a3b8", display: "block", marginBottom: 4, textTransform: "uppercase", letterSpacing: 0.5 }}>
-                  {f}
+                  {f.label}
                 </label>
                 <div className="relative">
                   <select
+                    value={f.value}
+                    onChange={(e) => f.setter(e.target.value)}
                     style={{
                       width: "100%",
                       padding: "7px 30px 7px 10px",
@@ -80,17 +104,43 @@ export function PortfolioPage() {
                       outline: "none",
                     }}
                   >
-                    <option>{f === "Category" ? "Debt" : f === "Sub-Category" ? "Dynamic Bond" : f === "Type" ? "Open Ended" : f === "Mutual Fund Name" ? "360 ONE Dynamic Bond Fund" : "Growth-Plan"}</option>
+                    {f.options.map(opt => <option key={opt} value={opt}>{opt}</option>)}
                   </select>
                   <ChevronDown size={13} color="#6b7280" className="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none" />
                 </div>
               </div>
             ))}
           </div>
+          <div className="mt-4 flex justify-end gap-3">
+            <button
+              onClick={() => setShowResults(true)}
+              className="text-white px-6 py-2 rounded-lg font-bold text-xs hover:opacity-90 transition-all uppercase tracking-widest"
+              style={{
+                background: "linear-gradient(90deg, #105cab, #3b82f6)",
+                border: "none",
+                cursor: "pointer",
+                boxShadow: "0 4px 12px rgba(16, 92, 171, 0.3)"
+              }}
+            >
+              Get Portfolio
+            </button>
+            <button
+              onClick={() => setShowResults(false)}
+              className="px-6 py-2 rounded-lg font-bold text-xs hover:bg-gray-50 transition-all uppercase tracking-widest text-[#64748b]"
+              style={{
+                background: "transparent",
+                border: "1px solid #e2e8f0",
+                cursor: "pointer",
+              }}
+            >
+              Reset
+            </button>
+          </div>
         </div>
       </div>
 
-      {/* Fund Header Card */}
+      {showResults && (
+        <div className="animate-fade-in">
       <div className="max-w-[1200px] mx-auto px-4 md:px-8 mb-6">
         <div
           className="rounded-xl p-5 md:p-6"
@@ -125,15 +175,15 @@ export function PortfolioPage() {
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 text-center sm:text-right w-full lg:w-auto">
               <div>
                 <p style={{ fontFamily: "Inter, sans-serif", fontSize: 10, color: "#94a3b8", marginBottom: 4 }}>CURRENT NAV</p>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 18, md: 20, fontWeight: 700, color: "#0f172a" }}>₹42.84</p>
+                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 18, fontWeight: 700, color: "#0f172a" }}>₹42.84</p>
               </div>
               <div>
                 <p style={{ fontFamily: "Inter, sans-serif", fontSize: 10, color: "#94a3b8", marginBottom: 4 }}>AUM</p>
-                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 18, md: 20, fontWeight: 700, color: "#0f172a" }}>₹2,410 Cr</p>
+                <p style={{ fontFamily: "Inter, sans-serif", fontSize: 18, fontWeight: 700, color: "#0f172a" }}>₹2,410 Cr</p>
               </div>
               <div className="col-span-2 sm:col-span-1">
                 <p style={{ fontFamily: "Inter, sans-serif", fontSize: 10, color: "#94a3b8", marginBottom: 4 }}>RETURNS (3Y)</p>
-                <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 20, md: 24, fontWeight: 800, color: "#0f172a" }}>7.82%</p>
+                <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 20, fontWeight: 800, color: "#0f172a" }}>7.82%</p>
               </div>
             </div>
           </div>
@@ -156,9 +206,10 @@ export function PortfolioPage() {
                   <p style={{ fontFamily: "Inter, sans-serif", fontSize: 12, color: "#94a3b8", margin: 0 }}>Consolidated view across major search</p>
                 </div>
                 <button
+                  className="flex items-center gap-1 group"
                   style={{ background: "transparent", border: "none", cursor: "pointer", fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 600, color: "#105cab" }}
                 >
-                  VIEW ALL →
+                  VIEW ALL <ChevronRight size={14} className="transition-transform group-hover:translate-x-0.5" />
                 </button>
               </div>
               <div className="overflow-x-auto">
@@ -180,7 +231,7 @@ export function PortfolioPage() {
                         <td style={{ padding: "12px 20px" }}>
                           <div className="flex items-center gap-2">
                             <span style={{ fontSize: 13, fontWeight: 600, color: "#0f172a" }}>{h.allocation}</span>
-                            <span style={{ fontSize: 13, color: "#059669" }}>↑</span>
+                            <TrendingUp size={12} color="#059669" />
                           </div>
                         </td>
                       </tr>
@@ -407,7 +458,9 @@ export function PortfolioPage() {
             </div>
           </div>
         </div>
-      </div>
+        </div>
+        </div>
+      )}
     </div>
   );
 }

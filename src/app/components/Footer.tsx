@@ -1,6 +1,14 @@
 import { useState } from "react";
 import logo from "../../assets/5bb936a66bc42067f91fc1840bd6756920bbe0d8.png";
-import svgPaths from "../../imports/13/svg-hln3mtpqar";
+import { 
+  Twitter, 
+  Instagram, 
+  Linkedin, 
+  MapPin, 
+  Phone, 
+  Mail, 
+  Send 
+} from "lucide-react";
 
 export function Footer() {
   const [email, setEmail] = useState("");
@@ -19,14 +27,12 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-3">
               {[
-                { id: "tw", path: svgPaths.p330a0740, vb: "0 0 20 20" },
-                { id: "ig", path: svgPaths.p198ba080, vb: "0 0 20 20" },
-                { id: "li", path: svgPaths.p213de800, vb: "0 0 20 20" },
+                { id: "tw", Icon: Twitter },
+                { id: "ig", Icon: Instagram },
+                { id: "li", Icon: Linkedin },
               ].map((s) => (
-                <a key={s.id} href="#" className="flex items-center justify-center rounded-full shrink-0 bg-slate-800/60 w-8 h-8">
-                  <svg width="15" height="15" viewBox={s.vb} fill="none">
-                    <path d={s.path} fill="white" />
-                  </svg>
+                <a key={s.id} href="#" className="flex items-center justify-center rounded-full shrink-0 bg-slate-800/60 w-8 h-8 transition-colors hover:bg-[#105cab]">
+                  <s.Icon size={16} color="white" />
                 </a>
               ))}
             </div>
@@ -73,23 +79,17 @@ export function Footer() {
             <p className="font-sans text-[13px] font-bold text-white m-0">Contact Us</p>
             <div className="flex flex-col gap-2.5">
               <div className="flex gap-2 items-start">
-                <svg width="12" height="14" viewBox="0 0 13.3594 16.377" fill="none" className="shrink-0 mt-0.5">
-                  <path d={svgPaths.p34411a80} fill="#105CAB" />
-                </svg>
+                <MapPin size={14} color="#105CAB" className="shrink-0 mt-0.5" />
                 <p className="font-sans text-xs text-[#94a3b8] leading-relaxed m-0">
                   101, 1st Floor, Majithia Chambers, Abdul Razzak Allana Marg, Fort, Mumbai MH 400001.
                 </p>
               </div>
               <div className="flex gap-2 items-center text-[#94a3b8] text-xs">
-                <svg width="13" height="13" viewBox="0 0 14.9663 14.9663" fill="none" className="shrink-0">
-                  <path d={svgPaths.p6c85c00} fill="#105CAB" />
-                </svg>
+                <Phone size={14} color="#105CAB" className="shrink-0" />
                 <span>+1 (800) 555-INVEST</span>
               </div>
               <div className="flex gap-2 items-center text-[#94a3b8] text-xs">
-                <svg width="14" height="12" viewBox="0 0 16.6406 13.3594" fill="none" className="shrink-0">
-                  <path d={svgPaths.p1308f500} fill="#105CAB" />
-                </svg>
+                <Mail size={14} color="#105CAB" className="shrink-0" />
                 <span>support@bluechip.com</span>
               </div>
             </div>
@@ -107,10 +107,8 @@ export function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                 />
-                <button className="bg-[#105cab] border-none rounded-r-md px-3 cursor-pointer flex items-center justify-center shrink-0">
-                  <svg width="13" height="11" viewBox="0 0 14.5811 12.7103" fill="none">
-                    <path d={svgPaths.p383c8b00} fill="white" />
-                  </svg>
+                <button className="bg-[#105cab] border-none rounded-r-md px-3 cursor-pointer flex items-center justify-center shrink-0 transition-opacity hover:opacity-90">
+                  <Send size={14} color="white" />
                 </button>
               </div>
             </div>
@@ -133,12 +131,21 @@ export function Footer() {
 
         {/* ── AMFI Banner ── */}
         <div
-          className="flex items-center justify-center rounded-[6px]"
+          className="flex items-center justify-center rounded-[6px] mb-4"
           style={{ background: "rgba(15,23,42,0.5)", border: "1px solid rgba(30,41,59,0.5)", padding: "10px 24px" }}
         >
           <p style={{ fontFamily: "Plus Jakarta Sans, sans-serif", fontSize: 11, color: "#64748b", textAlign: "center", margin: 0 }}>
             AMFI Registered Mutual Fund Distributor. Register Number - ARN-0016, Date of initial Registration - 19/02/2002, Valid upto - 18/02/2027
           </p>
+        </div>
+
+        {/* ── Data Partners ── */}
+        <div className="flex flex-col items-center gap-2 mb-4">
+          <p style={{ fontFamily: "Inter, sans-serif", fontSize: 10, color: "#475569", fontWeight: 600 }}>Data Partners</p>
+          <div className="flex items-center gap-6 opacity-60 grayscale hover:grayscale-0 transition-all">
+            <span style={{ color: "white", fontSize: 12, fontWeight: 800 }}>ACCORD FINTECH</span>
+            <span style={{ color: "white", fontSize: 12, fontWeight: 800 }}>ICRA ANALYTICS</span>
+          </div>
         </div>
 
       </div>

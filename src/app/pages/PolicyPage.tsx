@@ -1,40 +1,46 @@
+import { 
+  GraduationCap, 
+  HeartPulse, 
+  Scale, 
+  Leaf, 
+  Library, 
+  Award, 
+  ChevronRight,
+  ShieldCheck,
+  Building2,
+  Download
+} from "lucide-react";
 import svgPaths from "../../imports/Policy-1/svg-2u8qmkuznz";
 
 /* ─── Data ─── */
 const focusAreas = [
   {
-    iconPath: svgPaths.p15d8a000,
-    viewBox: "0 0 18.333 15",
+    icon: GraduationCap,
     title: "a. Education & Literacy",
     desc: "Promoting education and vocational skills for children and elderly.",
   },
   {
-    iconPath: svgPaths.p32d8f180,
-    viewBox: "0 0 13.333 16.667",
+    icon: HeartPulse,
     title: "b. Health & Sanitation",
     desc: "Eradicating hunger and poverty; promoting preventive health care.",
   },
   {
-    iconPath: svgPaths.p37ecf00,
-    viewBox: "0 0 18.333 13.333",
+    icon: Scale,
     title: "c. Gender Equality",
     desc: "Empowering women and orphans; reducing group inequalities.",
   },
   {
-    iconPath: svgPaths.p15d6e300,
-    viewBox: "0 0 14.163 14.16",
+    icon: Leaf,
     title: "d. Environment",
     desc: "Ensuring sustainability, ecological balance, and animal welfare.",
   },
   {
-    iconPath: svgPaths.p2c28580,
-    viewBox: "0 0 16.667 16.667",
+    icon: Library,
     title: "e. National Heritage",
     desc: "Protection of heritage, art, and historical site restoration.",
   },
   {
-    iconPath: svgPaths.p1b3bf500,
-    viewBox: "0 0 8.333 16.667",
+    icon: Award,
     title: "f. Armed Forces",
     desc: "Support for veterans, war widows and their dependents.",
   },
@@ -55,32 +61,7 @@ const committeeFunctions = [
   "Ensure transparent reporting of CSR activities in the Board's Report and on the company website.",
 ];
 
-/* ─── Gradient Icon Helper ─── */
-function GradIcon({
-  pathD,
-  viewBox,
-  uid,
-  w = 20,
-  h = 20,
-}: {
-  pathD: string;
-  viewBox: string;
-  uid: string;
-  w?: number;
-  h?: number;
-}) {
-  return (
-    <svg width={w} height={h} viewBox={viewBox} fill="none">
-      <defs>
-        <linearGradient id={`gp-${uid}`} x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
-          <stop stopColor="#1E40AF" />
-          <stop offset="1" stopColor="#F97316" />
-        </linearGradient>
-      </defs>
-      <path d={pathD} fill={`url(#gp-${uid})`} />
-    </svg>
-  );
-}
+
 
 export function PolicyPage() {
   return (
@@ -92,9 +73,7 @@ export function PolicyPage() {
           <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 700, color: "#94a3b8", textTransform: "uppercase", letterSpacing: "0.6px" }}>
             Home
           </span>
-          <svg width="5" height="9" viewBox="0 0 5.697 9.131" fill="none">
-            <path d={svgPaths.p2ef38080} stroke="#94a3b8" strokeWidth="1.6" />
-          </svg>
+          <ChevronRight size={14} color="#94a3b8" />
           <span style={{ fontFamily: "Inter, sans-serif", fontSize: 12, fontWeight: 700, color: "#0f172a", textTransform: "uppercase", letterSpacing: "0.6px" }}>
             CSR Policy
           </span>
@@ -254,13 +233,7 @@ export function PolicyPage() {
                   className="flex items-center justify-center rounded-[20px] mb-4"
                   style={{ background: "#eff6ff", width: 48, height: 48 }}
                 >
-                  <GradIcon
-                    pathD={svgPaths.p41beb00}
-                    viewBox="0 0 25 23.75"
-                    uid="ethical"
-                    w={24}
-                    h={23}
-                  />
+                  <ShieldCheck size={24} className="text-[#105cab]" />
                 </div>
                 <h3
                   style={{
@@ -299,13 +272,7 @@ export function PolicyPage() {
                   className="flex items-center justify-center rounded-[20px] mb-4"
                   style={{ background: "#eff6ff", width: 48, height: 48 }}
                 >
-                  <GradIcon
-                    pathD={svgPaths.p411d2c0}
-                    viewBox="0 0 30 15"
-                    uid="social"
-                    w={28}
-                    h={14}
-                  />
+                  <Building2 size={24} className="text-[#105cab]" />
                 </div>
                 <h3
                   style={{
@@ -378,13 +345,7 @@ export function PolicyPage() {
                     className="flex items-center justify-center rounded-[8px] shrink-0"
                     style={{ background: "#f8fafc", width: 40, height: 40 }}
                   >
-                    <GradIcon
-                      pathD={area.iconPath}
-                      viewBox={area.viewBox}
-                      uid={`area${i}`}
-                      w={18}
-                      h={16}
-                    />
+                    <area.icon size={20} className="text-[#105cab]" />
                   </div>
                   <div>
                     <p
@@ -606,15 +567,7 @@ export function PolicyPage() {
                   className="rounded-full flex items-center justify-center"
                   style={{ background: "#f1f5f9", width: 192, height: 192 }}
                 >
-                  <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
-                    <defs>
-                      <linearGradient id="funcGrad" x1="0" y1="0" x2="80" y2="0" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#1E40AF" />
-                        <stop offset="1" stopColor="#F97316" />
-                      </linearGradient>
-                    </defs>
-                    <path d={svgPaths.pf0bc800} fill="url(#funcGrad)" />
-                  </svg>
+                  <Building2 size={80} className="text-[#105cab] opacity-80" />
                 </div>
               </div>
             </div>
@@ -703,9 +656,7 @@ export function PolicyPage() {
                 boxShadow: "0px 10px 15px -3px rgba(0,0,0,0.1), 0px 4px 6px -4px rgba(0,0,0,0.1)",
               }}
             >
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d={svgPaths.p1c92c780} fill="#1f65d6" />
-              </svg>
+              <Download size={18} className="text-[#1f65d6]" />
               <span
                 style={{
                   fontFamily: "Plus Jakarta Sans, sans-serif",
